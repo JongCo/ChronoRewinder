@@ -1,0 +1,14 @@
+{
+  "name": "stable-baseline",
+  "kind": "ledger",
+  "seed": 60,
+  "output": "docs/results/CR-08/stable-baseline",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": false,
+  "pluginRoot": ".lab/variants/static",
+  "stableLedger": true,
+  "ledgerForce": false,
+  "delivery": "receipt",
+  "requireRead": true
+}

@@ -1,0 +1,597 @@
+{
+  "spec": {
+    "name": "recovered-stable-baseline",
+    "kind": "ledger",
+    "seed": 60,
+    "output": "docs/results/CR-08/recovered-stable-baseline",
+    "requestTimeoutMs": 600000,
+    "turnTimeoutMs": 720000,
+    "pluginRoot": ".lab/variants/static",
+    "requireRead": true,
+    "plugin": false,
+    "stableLedger": true,
+    "delivery": "receipt"
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 2227,
+      "usage": {
+        "prompt_tokens": 1104,
+        "completion_tokens": 47,
+        "total_tokens": 1151,
+        "input_tokens": 1104,
+        "output_tokens": 47,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 13
+        },
+        "time_to_first_token": 1.65,
+        "time_to_first_visible_token": 1.65,
+        "total_time": 2.2,
+        "prompt_eval_duration": 1.65,
+        "generation_duration": 0.55,
+        "prompt_tokens_per_second": 667.73,
+        "generation_tokens_per_second": 85.6
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-uDAfxt/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 27149,
+      "usage": {
+        "prompt_tokens": 13498,
+        "completion_tokens": 368,
+        "total_tokens": 13866,
+        "input_tokens": 13498,
+        "output_tokens": 368,
+        "prompt_tokens_details": {
+          "cached_tokens": 1100
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 346
+        },
+        "time_to_first_token": 21.19,
+        "time_to_first_visible_token": 21.19,
+        "total_time": 27.13,
+        "prompt_eval_duration": 21.19,
+        "generation_duration": 5.93,
+        "prompt_tokens_per_second": 584.98,
+        "generation_tokens_per_second": 62.03
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 2,
+      "elapsedMs": 2129,
+      "usage": {
+        "prompt_tokens": 13898,
+        "completion_tokens": 83,
+        "total_tokens": 13981,
+        "input_tokens": 13898,
+        "output_tokens": 83,
+        "prompt_tokens_details": {
+          "cached_tokens": 13494
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 61
+        },
+        "time_to_first_token": 1.05,
+        "time_to_first_visible_token": 1.05,
+        "total_time": 2.06,
+        "prompt_eval_duration": 1.05,
+        "generation_duration": 1.02,
+        "prompt_tokens_per_second": 386.48,
+        "generation_tokens_per_second": 81.55
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 3,
+      "elapsedMs": 1339,
+      "usage": {
+        "prompt_tokens": 14013,
+        "completion_tokens": 53,
+        "total_tokens": 14066,
+        "input_tokens": 14013,
+        "output_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 13894
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.63,
+        "time_to_first_visible_token": 0.63,
+        "total_time": 1.24,
+        "prompt_eval_duration": 0.63,
+        "generation_duration": 0.61,
+        "prompt_tokens_per_second": 188.45,
+        "generation_tokens_per_second": 86.47
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 4,
+      "elapsedMs": 1296,
+      "usage": {
+        "prompt_tokens": 14098,
+        "completion_tokens": 53,
+        "total_tokens": 14151,
+        "input_tokens": 14098,
+        "output_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 14009
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.55,
+        "time_to_first_visible_token": 0.55,
+        "total_time": 1.19,
+        "prompt_eval_duration": 0.55,
+        "generation_duration": 0.63,
+        "prompt_tokens_per_second": 161,
+        "generation_tokens_per_second": 83.51
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 5,
+      "elapsedMs": 1219,
+      "usage": {
+        "prompt_tokens": 14183,
+        "completion_tokens": 53,
+        "total_tokens": 14236,
+        "input_tokens": 14183,
+        "output_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 14094
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.55,
+        "time_to_first_visible_token": 0.55,
+        "total_time": 1.19,
+        "prompt_eval_duration": 0.55,
+        "generation_duration": 0.64,
+        "prompt_tokens_per_second": 163.04,
+        "generation_tokens_per_second": 82.32
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 6,
+      "elapsedMs": 1251,
+      "usage": {
+        "prompt_tokens": 14268,
+        "completion_tokens": 51,
+        "total_tokens": 14319,
+        "input_tokens": 14268,
+        "output_tokens": 51,
+        "prompt_tokens_details": {
+          "cached_tokens": 14179
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30
+        },
+        "time_to_first_token": 0.55,
+        "time_to_first_visible_token": 0.56,
+        "total_time": 1.2,
+        "prompt_eval_duration": 0.55,
+        "generation_duration": 0.64,
+        "prompt_tokens_per_second": 160.51,
+        "generation_tokens_per_second": 79.49
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 7,
+      "elapsedMs": 1305,
+      "usage": {
+        "prompt_tokens": 14351,
+        "completion_tokens": 53,
+        "total_tokens": 14404,
+        "input_tokens": 14351,
+        "output_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 14264
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.61,
+        "time_to_first_visible_token": 0.61,
+        "total_time": 1.24,
+        "prompt_eval_duration": 0.61,
+        "generation_duration": 0.63,
+        "prompt_tokens_per_second": 142.91,
+        "generation_tokens_per_second": 83.62
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 8,
+      "elapsedMs": 1261,
+      "usage": {
+        "prompt_tokens": 14436,
+        "completion_tokens": 53,
+        "total_tokens": 14489,
+        "input_tokens": 14436,
+        "output_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 14347
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.56,
+        "time_to_first_visible_token": 0.56,
+        "total_time": 1.23,
+        "prompt_eval_duration": 0.56,
+        "generation_duration": 0.68,
+        "prompt_tokens_per_second": 159.9,
+        "generation_tokens_per_second": 78.38
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 9,
+      "elapsedMs": 1220,
+      "usage": {
+        "prompt_tokens": 14521,
+        "completion_tokens": 53,
+        "total_tokens": 14574,
+        "input_tokens": 14521,
+        "output_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 14432
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.56,
+        "time_to_first_visible_token": 0.56,
+        "total_time": 1.19,
+        "prompt_eval_duration": 0.56,
+        "generation_duration": 0.64,
+        "prompt_tokens_per_second": 159.8,
+        "generation_tokens_per_second": 83.42
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 10,
+      "elapsedMs": 1298,
+      "usage": {
+        "prompt_tokens": 14606,
+        "completion_tokens": 53,
+        "total_tokens": 14659,
+        "input_tokens": 14606,
+        "output_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 14517
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.55,
+        "time_to_first_visible_token": 0.55,
+        "total_time": 1.18,
+        "prompt_eval_duration": 0.55,
+        "generation_duration": 0.63,
+        "prompt_tokens_per_second": 161.48,
+        "generation_tokens_per_second": 83.86
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 11,
+      "elapsedMs": 1140,
+      "usage": {
+        "prompt_tokens": 14691,
+        "completion_tokens": 53,
+        "total_tokens": 14744,
+        "input_tokens": 14691,
+        "output_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 14602
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.54,
+        "time_to_first_visible_token": 0.54,
+        "total_time": 1.11,
+        "prompt_eval_duration": 0.54,
+        "generation_duration": 0.57,
+        "prompt_tokens_per_second": 165.09,
+        "generation_tokens_per_second": 92.51
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 12,
+      "elapsedMs": 1309,
+      "usage": {
+        "prompt_tokens": 14776,
+        "completion_tokens": 51,
+        "total_tokens": 14827,
+        "input_tokens": 14776,
+        "output_tokens": 51,
+        "prompt_tokens_details": {
+          "cached_tokens": 14687
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30
+        },
+        "time_to_first_token": 0.56,
+        "time_to_first_visible_token": 0.56,
+        "total_time": 1.21,
+        "prompt_eval_duration": 0.56,
+        "generation_duration": 0.65,
+        "prompt_tokens_per_second": 159.34,
+        "generation_tokens_per_second": 78.75
+      },
+      "finish": "stop",
+      "calls": []
+    }
+  ],
+  "turns": [
+    {
+      "prompt": "Read current.txt. Remember the active records for later. For JOB-11200, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11200\", \"delay\": 1440}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11200",
+          "delay": 1440
+        }
+      },
+      "startRequest": 0,
+      "endRequest": 2,
+      "elapsedMs": 31716
+    },
+    {
+      "prompt": "For JOB-11201, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11201\", \"delay\": 2275}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11201",
+          "delay": 2275
+        }
+      },
+      "startRequest": 2,
+      "endRequest": 3,
+      "elapsedMs": 4275
+    },
+    {
+      "prompt": "For JOB-11202, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11202\", \"delay\": 1058}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11202",
+          "delay": 1058
+        }
+      },
+      "startRequest": 3,
+      "endRequest": 4,
+      "elapsedMs": 3469
+    },
+    {
+      "prompt": "For JOB-11203, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11203\", \"delay\": 1596}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11203",
+          "delay": 1596
+        }
+      },
+      "startRequest": 4,
+      "endRequest": 5,
+      "elapsedMs": 3433
+    },
+    {
+      "prompt": "For JOB-11204, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11204\", \"delay\": 2244}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11204",
+          "delay": 2244
+        }
+      },
+      "startRequest": 5,
+      "endRequest": 6,
+      "elapsedMs": 3381
+    },
+    {
+      "prompt": "For JOB-11205, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11205\", \"delay\": 760}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11205",
+          "delay": 760
+        }
+      },
+      "startRequest": 6,
+      "endRequest": 7,
+      "elapsedMs": 3508
+    },
+    {
+      "prompt": "For JOB-11206, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11206\", \"delay\": 1333}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11206",
+          "delay": 1333
+        }
+      },
+      "startRequest": 7,
+      "endRequest": 8,
+      "elapsedMs": 3505
+    },
+    {
+      "prompt": "For JOB-11207, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11207\", \"delay\": 2016}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11207",
+          "delay": 2016
+        }
+      },
+      "startRequest": 8,
+      "endRequest": 9,
+      "elapsedMs": 3371
+    },
+    {
+      "prompt": "For JOB-11208, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11208\", \"delay\": 2809}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11208",
+          "delay": 2809
+        }
+      },
+      "startRequest": 9,
+      "endRequest": 10,
+      "elapsedMs": 3350
+    },
+    {
+      "prompt": "For JOB-11209, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11209\", \"delay\": 3712}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11209",
+          "delay": 3712
+        }
+      },
+      "startRequest": 10,
+      "endRequest": 11,
+      "elapsedMs": 3450
+    },
+    {
+      "prompt": "For JOB-11210, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11210\", \"delay\": 4725}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11210",
+          "delay": 4725
+        }
+      },
+      "startRequest": 11,
+      "endRequest": 12,
+      "elapsedMs": 3270
+    },
+    {
+      "prompt": "For JOB-11211, return only JSON with id and delay (rate times multiplier).",
+      "answer": "{\"id\": \"JOB-11211\", \"delay\": 567}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-11211",
+          "delay": 567
+        }
+      },
+      "startRequest": 12,
+      "endRequest": 13,
+      "elapsedMs": 3524
+    }
+  ],
+  "start": 1797470340114,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1608,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 27689559,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "rows": [],
+  "status": "COMPLETED",
+  "end": 1797470410464
+}

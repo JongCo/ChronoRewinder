@@ -1,0 +1,129 @@
+{
+  "spec": {
+    "name": "D-source-1",
+    "kind": "source",
+    "seed": 49,
+    "output": "docs/results/CR-06/D-source-1",
+    "requestTimeoutMs": 360000,
+    "turnTimeoutMs": 420000,
+    "force": true,
+    "pluginRoot": ".lab/variants/static",
+    "requireRead": true,
+    "guardRepeat": true,
+    "delivery": "note"
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 2097,
+      "usage": {
+        "prompt_tokens": 1414,
+        "completion_tokens": 140,
+        "total_tokens": 1554,
+        "input_tokens": 1414,
+        "output_tokens": 140,
+        "prompt_tokens_details": {
+          "cached_tokens": 1229
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 86
+        },
+        "time_to_first_token": 0.66,
+        "time_to_first_visible_token": 0.66,
+        "total_time": 2.05,
+        "prompt_eval_duration": 0.66,
+        "generation_duration": 1.39,
+        "prompt_tokens_per_second": 280.25,
+        "generation_tokens_per_second": 100.75
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "chrono_checkpoint",
+          "arguments": "{\"purpose\": \"Read audit.txt and rules.txt to extract job parameters (id, rate, multiplier, delay) and locate the active job's line number.\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 1464,
+      "usage": {
+        "prompt_tokens": 1621,
+        "completion_tokens": 83,
+        "total_tokens": 1704,
+        "input_tokens": 1621,
+        "output_tokens": 83,
+        "prompt_tokens_details": {
+          "cached_tokens": 1410
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "time_to_first_token": 0.65,
+        "time_to_first_visible_token": 0.65,
+        "total_time": 1.45,
+        "prompt_eval_duration": 0.65,
+        "generation_duration": 0.8,
+        "prompt_tokens_per_second": 325.94,
+        "generation_tokens_per_second": 103.45
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-vkOwI1/fixture/audit.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-vkOwI1/fixture/rules.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 304230,
+      "usage": {
+        "prompt_tokens": 2423,
+        "completion_tokens": 32768,
+        "total_tokens": 35191,
+        "input_tokens": 2423,
+        "output_tokens": 32768,
+        "prompt_tokens_details": {
+          "cached_tokens": 1617
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32768
+        },
+        "time_to_first_token": 1.76,
+        "time_to_first_visible_token": 1.76,
+        "total_time": 304.19,
+        "prompt_eval_duration": 1.76,
+        "generation_duration": 302.43,
+        "prompt_tokens_per_second": 457.26,
+        "generation_tokens_per_second": 108.35
+      },
+      "finish": "length",
+      "calls": []
+    }
+  ],
+  "turns": [],
+  "start": 1797465880843,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1328,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 24915102,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "status": "FAILED",
+  "error": "AbortError: This operation was aborted",
+  "end": 1797466301022
+}

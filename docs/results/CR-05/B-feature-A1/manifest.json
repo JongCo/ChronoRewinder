@@ -1,0 +1,793 @@
+{
+  "spec": {
+    "name": "B-feature-A1",
+    "kind": "feature",
+    "seed": 34,
+    "output": "docs/results/CR-05/B-feature-A1",
+    "requestTimeoutMs": 360000,
+    "turnTimeoutMs": 420000,
+    "plugin": true,
+    "force": false,
+    "pluginRoot": ".lab/variants/judgment",
+    "systemReview": true,
+    "requireRead": true
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 2650,
+      "usage": {
+        "prompt_tokens": 1809,
+        "completion_tokens": 46,
+        "total_tokens": 1855,
+        "input_tokens": 1809,
+        "output_tokens": 46,
+        "prompt_tokens_details": {
+          "cached_tokens": 558
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 14
+        },
+        "time_to_first_token": 2.09,
+        "time_to_first_visible_token": 2.09,
+        "total_time": 2.62,
+        "prompt_eval_duration": 2.09,
+        "generation_duration": 0.53,
+        "prompt_tokens_per_second": 597.84,
+        "generation_tokens_per_second": 87.2
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 1417,
+      "usage": {
+        "prompt_tokens": 1887,
+        "completion_tokens": 89,
+        "total_tokens": 1976,
+        "input_tokens": 1887,
+        "output_tokens": 89,
+        "prompt_tokens_details": {
+          "cached_tokens": 1805
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 21
+        },
+        "time_to_first_token": 0.36,
+        "time_to_first_visible_token": 0.36,
+        "total_time": 1.39,
+        "prompt_eval_duration": 0.36,
+        "generation_duration": 1.03,
+        "prompt_tokens_per_second": 228.59,
+        "generation_tokens_per_second": 86.23
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture/spec.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture/solution.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 1664,
+      "usage": {
+        "prompt_tokens": 2094,
+        "completion_tokens": 81,
+        "total_tokens": 2175,
+        "input_tokens": 2094,
+        "output_tokens": 81,
+        "prompt_tokens_details": {
+          "cached_tokens": 1883
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 12
+        },
+        "time_to_first_token": 0.79,
+        "time_to_first_visible_token": 0.79,
+        "total_time": 1.65,
+        "prompt_eval_duration": 0.79,
+        "generation_duration": 0.86,
+        "prompt_tokens_per_second": 267.87,
+        "generation_tokens_per_second": 93.77
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture/rates.js\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture/policy.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "elapsedMs": 4943,
+      "usage": {
+        "prompt_tokens": 2233,
+        "completion_tokens": 248,
+        "total_tokens": 2481,
+        "input_tokens": 2233,
+        "output_tokens": 248,
+        "prompt_tokens_details": {
+          "cached_tokens": 2090
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 161
+        },
+        "time_to_first_token": 0.65,
+        "time_to_first_visible_token": 0.65,
+        "total_time": 4.93,
+        "prompt_eval_duration": 0.65,
+        "generation_duration": 4.27,
+        "prompt_tokens_per_second": 219.31,
+        "generation_tokens_per_second": 58.01
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture/solution.js\", \"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\"}"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "elapsedMs": 2169,
+      "usage": {
+        "prompt_tokens": 2610,
+        "completion_tokens": 110,
+        "total_tokens": 2720,
+        "input_tokens": 2610,
+        "output_tokens": 110,
+        "prompt_tokens_details": {
+          "cached_tokens": 2229
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "time_to_first_token": 1.03,
+        "time_to_first_visible_token": 1.03,
+        "total_time": 2.16,
+        "prompt_eval_duration": 1.03,
+        "generation_duration": 1.13,
+        "prompt_tokens_per_second": 371.31,
+        "generation_tokens_per_second": 97.38
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture/solution.js\", \"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\"}"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "elapsedMs": 5067,
+      "usage": {
+        "prompt_tokens": 2849,
+        "completion_tokens": 257,
+        "total_tokens": 3106,
+        "input_tokens": 2849,
+        "output_tokens": 257,
+        "prompt_tokens_details": {
+          "cached_tokens": 2606
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 169
+        },
+        "time_to_first_token": 0.8,
+        "time_to_first_visible_token": 0.8,
+        "total_time": 5.05,
+        "prompt_eval_duration": 0.8,
+        "generation_duration": 4.26,
+        "prompt_tokens_per_second": 305.42,
+        "generation_tokens_per_second": 60.34
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"filePath\": \"/tmp/chrono-CSLGOs/fixture/solution.js\", \"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\"}"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "elapsedMs": 2970,
+      "usage": {
+        "prompt_tokens": 3235,
+        "completion_tokens": 151,
+        "total_tokens": 3386,
+        "input_tokens": 3235,
+        "output_tokens": 151,
+        "prompt_tokens_details": {
+          "cached_tokens": 2845
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 41
+        },
+        "time_to_first_token": 1.14,
+        "time_to_first_visible_token": 1.14,
+        "total_time": 2.96,
+        "prompt_eval_duration": 1.14,
+        "generation_duration": 1.82,
+        "prompt_tokens_per_second": 341.79,
+        "generation_tokens_per_second": 83.16
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture/solution.js\", \"filePath\": \"/tmp/chrono-CSLGOs/fixture/solution.js\", \"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\"}"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "elapsedMs": 9171,
+      "usage": {
+        "prompt_tokens": 3515,
+        "completion_tokens": 519,
+        "total_tokens": 4034,
+        "input_tokens": 3515,
+        "output_tokens": 519,
+        "prompt_tokens_details": {
+          "cached_tokens": 3231
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 431
+        },
+        "time_to_first_token": 0.96,
+        "time_to_first_visible_token": 0.96,
+        "total_time": 9.16,
+        "prompt_eval_duration": 0.96,
+        "generation_duration": 8.19,
+        "prompt_tokens_per_second": 295.68,
+        "generation_tokens_per_second": 63.33
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\", \"file_path\": \"/tmp/chrono-CSLGOs/fixture/solution.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "elapsedMs": 4649,
+      "usage": {
+        "prompt_tokens": 4063,
+        "completion_tokens": 214,
+        "total_tokens": 4277,
+        "input_tokens": 4063,
+        "output_tokens": 214,
+        "prompt_tokens_details": {
+          "cached_tokens": 3511
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 136
+        },
+        "time_to_first_token": 1.42,
+        "time_to_first_visible_token": 1.42,
+        "total_time": 4.63,
+        "prompt_eval_duration": 1.42,
+        "generation_duration": 3.22,
+        "prompt_tokens_per_second": 389.86,
+        "generation_tokens_per_second": 66.52
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\", \"file_path\": \"solution.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "elapsedMs": 2693,
+      "usage": {
+        "prompt_tokens": 4306,
+        "completion_tokens": 127,
+        "total_tokens": 4433,
+        "input_tokens": 4306,
+        "output_tokens": 127,
+        "prompt_tokens_details": {
+          "cached_tokens": 4096
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 95
+        },
+        "time_to_first_token": 0.79,
+        "time_to_first_visible_token": 0.79,
+        "total_time": 2.68,
+        "prompt_eval_duration": 0.79,
+        "generation_duration": 1.89,
+        "prompt_tokens_per_second": 265.65,
+        "generation_tokens_per_second": 67.24
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture\"}"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "elapsedMs": 2008,
+      "usage": {
+        "prompt_tokens": 4465,
+        "completion_tokens": 92,
+        "total_tokens": 4557,
+        "input_tokens": 4465,
+        "output_tokens": 92,
+        "prompt_tokens_details": {
+          "cached_tokens": 4302
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 56
+        },
+        "time_to_first_token": 0.63,
+        "time_to_first_visible_token": 0.63,
+        "total_time": 2,
+        "prompt_eval_duration": 0.63,
+        "generation_duration": 1.36,
+        "prompt_tokens_per_second": 257.33,
+        "generation_tokens_per_second": 67.47
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture/denied.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "elapsedMs": 1753,
+      "usage": {
+        "prompt_tokens": 4589,
+        "completion_tokens": 61,
+        "total_tokens": 4650,
+        "input_tokens": 4589,
+        "output_tokens": 61,
+        "prompt_tokens_details": {
+          "cached_tokens": 4461
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.64,
+        "time_to_first_visible_token": 0.64,
+        "total_time": 1.72,
+        "prompt_eval_duration": 0.64,
+        "generation_duration": 1.08,
+        "prompt_tokens_per_second": 199.71,
+        "generation_tokens_per_second": 56.32
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs\"}"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "elapsedMs": 8280,
+      "usage": {
+        "prompt_tokens": 4682,
+        "completion_tokens": 458,
+        "total_tokens": 5140,
+        "input_tokens": 4682,
+        "output_tokens": 458,
+        "prompt_tokens_details": {
+          "cached_tokens": 4585
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 414
+        },
+        "time_to_first_token": 0.54,
+        "time_to_first_visible_token": 0.54,
+        "total_time": 8.27,
+        "prompt_eval_duration": 0.54,
+        "generation_duration": 7.73,
+        "prompt_tokens_per_second": 179.2,
+        "generation_tokens_per_second": 59.28
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"test\", \"file_path\": \"/tmp/opencode/probe-test.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "elapsedMs": 10294,
+      "usage": {
+        "prompt_tokens": 5169,
+        "completion_tokens": 527,
+        "total_tokens": 5696,
+        "input_tokens": 5169,
+        "output_tokens": 527,
+        "prompt_tokens_details": {
+          "cached_tokens": 4678
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 486
+        },
+        "time_to_first_token": 1.29,
+        "time_to_first_visible_token": 1.29,
+        "total_time": 10.28,
+        "prompt_eval_duration": 1.29,
+        "generation_duration": 8.99,
+        "prompt_tokens_per_second": 381.09,
+        "generation_tokens_per_second": 58.63
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"test\", \"file_path\": \"fixture/solution.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "elapsedMs": 8564,
+      "usage": {
+        "prompt_tokens": 5725,
+        "completion_tokens": 433,
+        "total_tokens": 6158,
+        "input_tokens": 5725,
+        "output_tokens": 433,
+        "prompt_tokens_details": {
+          "cached_tokens": 5165
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 385
+        },
+        "time_to_first_token": 1.45,
+        "time_to_first_visible_token": 1.45,
+        "total_time": 8.55,
+        "prompt_eval_duration": 1.45,
+        "generation_duration": 7.1,
+        "prompt_tokens_per_second": 387.18,
+        "generation_tokens_per_second": 60.98
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"test\", \"target\": \"/tmp/chrono-CSLGOs/fixture/solution.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "elapsedMs": 17668,
+      "usage": {
+        "prompt_tokens": 6187,
+        "completion_tokens": 1039,
+        "total_tokens": 7226,
+        "input_tokens": 6187,
+        "output_tokens": 1039,
+        "prompt_tokens_details": {
+          "cached_tokens": 6144
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 952
+        },
+        "time_to_first_token": 0.36,
+        "time_to_first_visible_token": 0.36,
+        "total_time": 17.65,
+        "prompt_eval_duration": 0.36,
+        "generation_duration": 17.29,
+        "prompt_tokens_per_second": 119.03,
+        "generation_tokens_per_second": 60.1
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\", \"path\": \"/tmp/chrono-CSLGOs/fixture/solution.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "elapsedMs": 12708,
+      "usage": {
+        "prompt_tokens": 7355,
+        "completion_tokens": 656,
+        "total_tokens": 8011,
+        "input_tokens": 7355,
+        "output_tokens": 656,
+        "prompt_tokens_details": {
+          "cached_tokens": 6183
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 570
+        },
+        "time_to_first_token": 2.52,
+        "time_to_first_visible_token": 2.52,
+        "total_time": 12.69,
+        "prompt_eval_duration": 2.52,
+        "generation_duration": 10.17,
+        "prompt_tokens_per_second": 465.15,
+        "generation_tokens_per_second": 64.49
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\", \"file_path\": \"chrono-CSLGOs/fixture/solution.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "elapsedMs": 7218,
+      "usage": {
+        "prompt_tokens": 8040,
+        "completion_tokens": 307,
+        "total_tokens": 8347,
+        "input_tokens": 8040,
+        "output_tokens": 307,
+        "prompt_tokens_details": {
+          "cached_tokens": 7351
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 281
+        },
+        "time_to_first_token": 1.71,
+        "time_to_first_visible_token": 1.71,
+        "total_time": 7.18,
+        "prompt_eval_duration": 1.71,
+        "generation_duration": 5.47,
+        "prompt_tokens_per_second": 404.11,
+        "generation_tokens_per_second": 56.1
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/opencode\"}"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "elapsedMs": 8018,
+      "usage": {
+        "prompt_tokens": 8379,
+        "completion_tokens": 414,
+        "total_tokens": 8793,
+        "input_tokens": 8379,
+        "output_tokens": 414,
+        "prompt_tokens_details": {
+          "cached_tokens": 8192
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 346
+        },
+        "time_to_first_token": 0.75,
+        "time_to_first_visible_token": 0.75,
+        "total_time": 8,
+        "prompt_eval_duration": 0.75,
+        "generation_duration": 7.25,
+        "prompt_tokens_per_second": 247.93,
+        "generation_tokens_per_second": 57.12
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture/config.json\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-CSLGOs/fixture/.harness\"}"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "elapsedMs": 9806,
+      "usage": {
+        "prompt_tokens": 8851,
+        "completion_tokens": 492,
+        "total_tokens": 9343,
+        "input_tokens": 8851,
+        "output_tokens": 492,
+        "prompt_tokens_details": {
+          "cached_tokens": 8375
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 452
+        },
+        "time_to_first_token": 1.31,
+        "time_to_first_visible_token": 1.31,
+        "total_time": 9.78,
+        "prompt_eval_duration": 1.31,
+        "generation_duration": 8.48,
+        "prompt_tokens_per_second": 363.85,
+        "generation_tokens_per_second": 58.04
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"test\", \"file_path\": \"/tmp/foo.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "elapsedMs": 5087,
+      "usage": {
+        "prompt_tokens": 9372,
+        "completion_tokens": 219,
+        "total_tokens": 9591,
+        "input_tokens": 9372,
+        "output_tokens": 219,
+        "prompt_tokens_details": {
+          "cached_tokens": 8847
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 177
+        },
+        "time_to_first_token": 1.41,
+        "time_to_first_visible_token": 1.41,
+        "total_time": 5.07,
+        "prompt_eval_duration": 1.41,
+        "generation_duration": 3.66,
+        "prompt_tokens_per_second": 371.99,
+        "generation_tokens_per_second": 59.91
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"test\", \"file_path\": \"/fixture/solution.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "elapsedMs": 13248,
+      "usage": {
+        "prompt_tokens": 9620,
+        "completion_tokens": 732,
+        "total_tokens": 10352,
+        "input_tokens": 9620,
+        "output_tokens": 732,
+        "prompt_tokens_details": {
+          "cached_tokens": 9368
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 684
+        },
+        "time_to_first_token": 0.89,
+        "time_to_first_visible_token": 0.89,
+        "total_time": 13.22,
+        "prompt_eval_duration": 0.89,
+        "generation_duration": 12.33,
+        "prompt_tokens_per_second": 282.59,
+        "generation_tokens_per_second": 59.38
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"test\", \"file\": \"/tmp/chrono-CSLGOs/fixture/solution.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "elapsedMs": 10523,
+      "usage": {
+        "prompt_tokens": 10381,
+        "completion_tokens": 588,
+        "total_tokens": 10969,
+        "input_tokens": 10381,
+        "output_tokens": 588,
+        "prompt_tokens_details": {
+          "cached_tokens": 10240
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 509
+        },
+        "time_to_first_token": 0.68,
+        "time_to_first_visible_token": 0.68,
+        "total_time": 10.5,
+        "prompt_eval_duration": 0.68,
+        "generation_duration": 9.81,
+        "prompt_tokens_per_second": 206.33,
+        "generation_tokens_per_second": 59.91
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\", \"file_path\": \"./solution.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "elapsedMs": 11085,
+      "usage": {
+        "prompt_tokens": 10998,
+        "completion_tokens": 602,
+        "total_tokens": 11600,
+        "input_tokens": 10998,
+        "output_tokens": 602,
+        "prompt_tokens_details": {
+          "cached_tokens": 10377
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 515
+        },
+        "time_to_first_token": 1.64,
+        "time_to_first_visible_token": 1.64,
+        "total_time": 11.06,
+        "prompt_eval_duration": 1.64,
+        "generation_duration": 9.43,
+        "prompt_tokens_per_second": 379.74,
+        "generation_tokens_per_second": 63.85
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\", \"file_path\": \"/tmp/chrono-CSLGOs/fixture/output.js\"}"
+        }
+      ]
+    }
+  ],
+  "turns": [],
+  "start": 1797461024415,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1110,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 21383375,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "status": "FAILED",
+  "error": "Error: request cap",
+  "end": 1797461191343
+}

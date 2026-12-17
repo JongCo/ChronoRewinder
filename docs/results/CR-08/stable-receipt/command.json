@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    "lab/research-task.js",
+    "docs/results/CR-08/stable-receipt/spec.json"
+  ],
+  "timeoutSeconds": 5400,
+  "environment": {},
+  "orderTime": 1797469440.3177083
+}

@@ -1,0 +1,23 @@
+{
+  "id": "20261216T203126Z-B-DYNAMIC",
+  "chapter": "CR-02",
+  "context": 96000,
+  "buffer": 16000,
+  "command": [
+    "node",
+    "lab/live.js",
+    "--pipeline",
+    "--xhigh",
+    "--receipt",
+    "--guard",
+    "--require-read",
+    "--review",
+    "guided"
+  ],
+  "order": "1,2,3,4,5,6",
+  "secondsLimit": 1800,
+  "startUnix": 1797453086.2943895,
+  "status": "COMPLETED",
+  "endUnix": 1797453791.8547666,
+  "exitCode": 0
+}

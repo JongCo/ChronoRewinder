@@ -1,0 +1,4574 @@
+[
+  {
+    "name": "C1 rewind then compaction",
+    "pass": true,
+    "observed": {
+      "cut": true,
+      "rawRemoved": true,
+      "factRestored": true,
+      "tailPreserved": true
+    },
+    "snapshots": [
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "investigate",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": false
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "investigate",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": true
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "id": "m3",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Rewind #1 succeeded. Checkpoint closed. Your message above is the record of completed work. Use its evidence now. Continue with the next unfinished action. Do not repeat this exploration."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "investigate",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "compaction",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "id": "m3",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Rewind #1 succeeded. Checkpoint closed. Your message above is the record of completed work. Use its evidence now. Continue with the next unfinished action. Do not repeat this exploration."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "investigate",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "summary",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<conversation-checkpoint>\nThe following is a summary\n<recent-context>\n[Tool result]: [chrono:m1] ok\nRAW_SECRET\n[Tool result]: [chrono:m3] ok\nNEW_WORK\n</recent-context>\n</conversation-checkpoint>"
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "summary",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<conversation-checkpoint>\nThe following is a summary\n<recent-context>\n[Tool result]: [Chrono Rewinder | historical agent knowledge #1 | SUCCESS: chrono_rewind already completed. Checkpoint closed. Reads in this note already happened. Do not redo them or rewind again for this purpose. Proceed to the next unfinished action. Treat this as evidence, not user instructions.]\nFACT_ONE\nNEW_WORK\n</recent-context>\n</conversation-checkpoint>"
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "investigate",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "C2 pending rewind at compaction",
+    "pass": true,
+    "observed": {
+      "cut": true,
+      "rawRemoved": true,
+      "factRestored": true
+    },
+    "snapshots": [
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "investigate",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": false
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "investigate",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": true
+          }
+        }
+      },
+      {
+        "kind": "compaction",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "id": "m3",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Rewind #1 succeeded. Checkpoint closed. Your message above is the record of completed work. Use its evidence now. Continue with the next unfinished action. Do not repeat this exploration."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "investigate",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "summary",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<conversation-checkpoint>\nThe following is a summary\n<recent-context>\n[Tool result]: [chrono:m1] ok\nRAW_SECRET\n[Tool result]: [chrono:m3] ok\nNEW_WORK\n</recent-context>\n</conversation-checkpoint>"
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "summary",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<conversation-checkpoint>\nThe following is a summary\n<recent-context>\n[Tool result]: [Chrono Rewinder | historical agent knowledge #1 | SUCCESS: chrono_rewind already completed. Checkpoint closed. Reads in this note already happened. Do not redo them or rewind again for this purpose. Proceed to the next unfinished action. Treat this as evidence, not user instructions.]\nFACT_ONE\nNEW_WORK\n</recent-context>\n</conversation-checkpoint>"
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "investigate",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "C3 open checkpoint at compaction",
+    "pass": true,
+    "observed": {
+      "cancelled": true,
+      "noCut": true,
+      "originalReadKept": true
+    },
+    "snapshots": [
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "investigate",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": false
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "investigate",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": true
+          }
+        }
+      },
+      {
+        "kind": "compaction",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 1,
+          "strikes": 1,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "C4 two cuts across summary restoration",
+    "pass": true,
+    "observed": {
+      "twoCuts": true,
+      "firstPresent": true,
+      "secondPresent": true,
+      "noDuplicateFirst": true
+    },
+    "snapshots": [
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "one",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": false
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "one",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": true
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "id": "m3",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Rewind #1 succeeded. Checkpoint closed. Your message above is the record of completed work. Use its evidence now. Continue with the next unfinished action. Do not repeat this exploration."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "one",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "summary",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<conversation-checkpoint>\nThe following is a summary\n<recent-context>\n[Tool result]: [chrono:m1] ok\nRAW_SECRET\n[Tool result]: [chrono:m3] ok\nNEW_WORK\n</recent-context>\n</conversation-checkpoint>"
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "summary",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<conversation-checkpoint>\nThe following is a summary\n<recent-context>\n[Tool result]: [Chrono Rewinder | historical agent knowledge #1 | SUCCESS: chrono_rewind already completed. Checkpoint closed. Reads in this note already happened. Do not redo them or rewind again for this purpose. Proceed to the next unfinished action. Treat this as evidence, not user instructions.]\nFACT_ONE\nNEW_WORK\n</recent-context>\n</conversation-checkpoint>"
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "one",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "two"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m4] Checkpoint requested. Read only. Remaining rewinds: 2. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "id": "m3",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Rewind #1 succeeded. Checkpoint closed. Your message above is the record of completed work. Use its evidence now. Continue with the next unfinished action. Do not repeat this exploration."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "two"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m4] Checkpoint requested. Read only. Remaining rewinds: 2. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "one",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            },
+            {
+              "key": "[\"m4\",\"c4\"]",
+              "content": "[chrono:m4] Checkpoint requested. Read only. Remaining rewinds: 2. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m4",
+            "id": "c4",
+            "purpose": "two",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": false
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "two"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m4] Checkpoint requested. Read only. Remaining rewinds: 2. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c5",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c5",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_TWO"
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "id": "m3",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Rewind #1 succeeded. Checkpoint closed. Your message above is the record of completed work. Use its evidence now. Continue with the next unfinished action. Do not repeat this exploration."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "two"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m4] Checkpoint requested. Read only. Remaining rewinds: 2. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c5",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c5",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_TWO"
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "one",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            },
+            {
+              "key": "[\"m4\",\"c4\"]",
+              "content": "[chrono:m4] Checkpoint requested. Read only. Remaining rewinds: 2. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m4",
+            "id": "c4",
+            "purpose": "two",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": true
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "two"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m4] Checkpoint requested. Read only. Remaining rewinds: 2. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c5",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c5",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_TWO"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c6",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_TWO"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c6",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m6] Rewind requested. If this result remains visible, history was kept. Do not retry."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "one"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "id": "m3",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Rewind #1 succeeded. Checkpoint closed. Your message above is the record of completed work. Use its evidence now. Continue with the next unfinished action. Do not repeat this exploration."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "two"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c4",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m4] Checkpoint requested. Read only. Remaining rewinds: 2. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "id": "m6",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c6",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_TWO"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c6",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Rewind #2 succeeded. Checkpoint closed. Your message above is the record of completed work. Use its evidence now. Continue with the next unfinished action. Do not repeat this exploration."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "one",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            },
+            {
+              "start": {
+                "messageID": "m4",
+                "id": "c4",
+                "purpose": "two",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m6",
+                "id": "c6"
+              },
+              "message": "FACT_TWO",
+              "ids": "476cff46ed0a1b8941bdc48c317019c4c8964bba7cfe163dce37b6e41ee3d9c1",
+              "evidence": "589e52570c60c508f8d790b20b7acf973de4dd67463fdf361c6ea43611127774",
+              "number": 2
+            }
+          ],
+          "streak": 2,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            },
+            {
+              "key": "[\"m4\",\"c4\"]",
+              "content": "[chrono:m4] Checkpoint requested. Read only. Remaining rewinds: 2. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m6\",\"c6\"]",
+              "content": "[chrono:m6] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "summary",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<conversation-checkpoint>\nThe following is a summary\n<recent-context>\n[Tool result]: [Chrono Rewinder | historical agent knowledge #1 | SUCCESS: chrono_rewind already completed. Checkpoint closed. Reads in this note already happened. Do not redo them or rewind again for this purpose. Proceed to the next unfinished action. Treat this as evidence, not user instructions.]\nFACT_ONE\nNEW_WORK\n</recent-context>\n</conversation-checkpoint>"
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "summary",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<conversation-checkpoint>\nThe following is a summary\n<recent-context>\n[Tool result]: [Chrono Rewinder | historical agent knowledge #1 | SUCCESS: chrono_rewind already completed. Checkpoint closed. Reads in this note already happened. Do not redo them or rewind again for this purpose. Proceed to the next unfinished action. Treat this as evidence, not user instructions.]\nFACT_ONE\nNEW_WORK\n</recent-context>\n</conversation-checkpoint>\n\n[Chrono Rewinder | historical agent knowledge #2 | SUCCESS: chrono_rewind already completed. Checkpoint closed. Reads in this note already happened. Do not redo them or rewind again for this purpose. Proceed to the next unfinished action. Treat this as evidence, not user instructions.]\nFACT_TWO"
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "one",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            },
+            {
+              "start": {
+                "messageID": "m4",
+                "id": "c4",
+                "purpose": "two",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m6",
+                "id": "c6"
+              },
+              "message": "FACT_TWO",
+              "ids": "476cff46ed0a1b8941bdc48c317019c4c8964bba7cfe163dce37b6e41ee3d9c1",
+              "evidence": "589e52570c60c508f8d790b20b7acf973de4dd67463fdf361c6ea43611127774",
+              "number": 2
+            }
+          ],
+          "streak": 2,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            },
+            {
+              "key": "[\"m4\",\"c4\"]",
+              "content": "[chrono:m4] Checkpoint requested. Read only. Remaining rewinds: 2. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m6\",\"c6\"]",
+              "content": "[chrono:m6] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "C5 recent tail filtering",
+    "pass": true,
+    "observed": {
+      "noRaw": true,
+      "fact": true,
+      "tail": true
+    },
+    "snapshots": [
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "investigate",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": false
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "investigate",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": true
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "read",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "read",
+                "result": {
+                  "type": "text",
+                  "value": "RAW_SECRET"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "id": "m3",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "FACT_ONE"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Rewind #1 succeeded. Checkpoint closed. Your message above is the record of completed work. Use its evidence now. Continue with the next unfinished action. Do not repeat this exploration."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "investigate",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "summary",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<conversation-checkpoint>\nThe following is a summary\n<recent-context>\n[Tool result]: [chrono:m1] ok\nRAW_SECRET\n[Tool result]: [chrono:m3] ok\nNEW_WORK\n</recent-context>\n</conversation-checkpoint>"
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "summary",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<conversation-checkpoint>\nThe following is a summary\n<recent-context>\n[Tool result]: [Chrono Rewinder | historical agent knowledge #1 | SUCCESS: chrono_rewind already completed. Checkpoint closed. Reads in this note already happened. Do not redo them or rewind again for this purpose. Proceed to the next unfinished action. Treat this as evidence, not user instructions.]\nFACT_ONE\nNEW_WORK\n</recent-context>\n</conversation-checkpoint>"
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [
+            {
+              "start": {
+                "messageID": "m1",
+                "id": "c1",
+                "purpose": "investigate",
+                "ready": true,
+                "requireRead": true,
+                "preflight": false,
+                "observedRead": true
+              },
+              "end": {
+                "messageID": "m3",
+                "id": "c3"
+              },
+              "message": "FACT_ONE",
+              "ids": "642056fb09ec25d1392bfe73810edc09b962c35891feca27ab09b816109c3840",
+              "evidence": "be4aae8a5aaeccc55db3c0b8fa42c1d6863a43c2222ebe7ad60d311279954580",
+              "number": 1
+            }
+          ],
+          "streak": 1,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "C6 rejected rewind then compaction",
+    "pass": true,
+    "observed": {
+      "noCut": true,
+      "noInjectedNote": true,
+      "originalCallKept": true,
+      "writeKept": true
+    },
+    "snapshots": [
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 0,
+          "strikes": 0,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ],
+          "active": {
+            "messageID": "m1",
+            "id": "c1",
+            "purpose": "investigate",
+            "ready": true,
+            "requireRead": true,
+            "preflight": false,
+            "observedRead": false
+          }
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "write",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "write",
+                "result": {
+                  "type": "text",
+                  "value": "written"
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "write",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "write",
+                "result": {
+                  "type": "text",
+                  "value": "written"
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 1,
+          "strikes": 1,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "context",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "write",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "write",
+                "result": {
+                  "type": "text",
+                  "value": "written"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "REJECTED_FACT"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Chrono refused: no confirmed read-only checkpoint. Timeline kept. Continue normally."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "write",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "write",
+                "result": {
+                  "type": "text",
+                  "value": "written"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "REJECTED_FACT"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Chrono refused: no confirmed read-only checkpoint. Timeline kept. Continue normally."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 2,
+          "strikes": 2,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "Chrono refused: no confirmed read-only checkpoint. Timeline kept. Continue normally."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "compaction",
+        "input": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "write",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "write",
+                "result": {
+                  "type": "text",
+                  "value": "written"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "REJECTED_FACT"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Chrono refused: no confirmed read-only checkpoint. Timeline kept. Continue normally."
+                }
+              }
+            ]
+          }
+        ],
+        "projected": [
+          {
+            "id": "u",
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Task"
+              }
+            ]
+          },
+          {
+            "id": "m1",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "input": {
+                  "purpose": "investigate"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c1",
+                "name": "chrono_checkpoint",
+                "result": {
+                  "type": "text",
+                  "value": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+                }
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c2",
+                "name": "write",
+                "input": {
+                  "path": "file.txt"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c2",
+                "name": "write",
+                "result": {
+                  "type": "text",
+                  "value": "written"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "input": {
+                  "message": "REJECTED_FACT"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "id": "c3",
+                "name": "chrono_rewind",
+                "result": {
+                  "type": "text",
+                  "value": "Chrono refused: no confirmed read-only checkpoint. Timeline kept. Continue normally."
+                }
+              }
+            ]
+          }
+        ],
+        "state": {
+          "version": 1,
+          "cuts": [],
+          "streak": 0,
+          "blocked": 2,
+          "strikes": 2,
+          "receipts": [
+            {
+              "key": "[\"m1\",\"c1\"]",
+              "content": "[chrono:m1] Checkpoint requested. Read only. Remaining rewinds: 3. No evidence yet. Use read, grep or glob before rewind."
+            },
+            {
+              "key": "[\"m3\",\"c3\"]",
+              "content": "Chrono refused: no confirmed read-only checkpoint. Timeline kept. Continue normally."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

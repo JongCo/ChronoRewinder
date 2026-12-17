@@ -1,0 +1,122 @@
+[
+  {
+    "name": "no checkpoint",
+    "expected": 0,
+    "observed": 0,
+    "pass": true
+  },
+  {
+    "name": "read policy false none",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "read policy false related",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "read policy false unrelated",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "read policy false empty",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "read policy false error-text",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "read policy false reasoning",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "read policy true none",
+    "expected": 0,
+    "observed": 0,
+    "pass": true
+  },
+  {
+    "name": "read policy true related",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "read policy true unrelated",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "read policy true empty",
+    "expected": 0,
+    "observed": 0,
+    "pass": true
+  },
+  {
+    "name": "read policy true error-text",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "read policy true reasoning",
+    "expected": 1,
+    "observed": 0,
+    "pass": false
+  },
+  {
+    "name": "write barrier",
+    "expected": 0,
+    "observed": 0,
+    "pass": true
+  },
+  {
+    "name": "same message rejected",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "same evidence same purpose",
+    "expected": 1,
+    "observed": 1,
+    "pass": true
+  },
+  {
+    "name": "new purpose same evidence",
+    "expected": 2,
+    "observed": 2,
+    "pass": true
+  },
+  {
+    "name": "budget exhausted",
+    "expected": 2,
+    "observed": 2,
+    "pass": true
+  },
+  {
+    "name": "preflight invalidated by intervening write",
+    "expected": 0,
+    "observed": 0,
+    "pass": true
+  },
+  {
+    "name": "projection idempotent after 3 cuts",
+    "expected": true,
+    "observed": true,
+    "pass": true
+  }
+]

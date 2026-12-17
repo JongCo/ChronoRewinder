@@ -1,0 +1,158 @@
+[
+  {
+    "name": "analysis-B96",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "analysis-Bsmall",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "analysis-Rauto",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "feature-B96",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "feature-Bsmall",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "feature-Rauto",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "fix-B96",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "fix-Bsmall",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "fix-Rauto",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "source-B96",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "source-Bsmall",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "source-Rauto",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  }
+]

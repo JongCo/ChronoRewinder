@@ -1,0 +1,786 @@
+{
+  "pipeline": true,
+  "mode": "baseline",
+  "effort": "xhigh",
+  "maxTokens": 32768,
+  "model": "dsif2012/Qwen4-35B-A3B-Uncensored-oQ3e-mtp",
+  "delivery": "receipt",
+  "guardRepeat": true,
+  "temperature": 0,
+  "before": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 10910309,
+    "total_requests": 359,
+    "avg_generation_tps": 46.2,
+    "avg_prefill_tps": 233.7
+  },
+  "after": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 11564922,
+    "total_requests": 382,
+    "avg_generation_tps": 46.2,
+    "avg_prefill_tps": 254.6
+  },
+  "elapsed": 874230,
+  "scores": [
+    {
+      "stage": 1,
+      "saved": true,
+      "correct": true,
+      "elapsed": 67981
+    },
+    {
+      "stage": 2,
+      "saved": true,
+      "correct": true,
+      "elapsed": 68418
+    },
+    {
+      "stage": 3,
+      "saved": true,
+      "correct": true,
+      "elapsed": 296721
+    },
+    {
+      "stage": 4,
+      "saved": true,
+      "correct": true,
+      "elapsed": 71343
+    },
+    {
+      "stage": 5,
+      "saved": true,
+      "correct": true,
+      "elapsed": 301160
+    },
+    {
+      "stage": 6,
+      "saved": true,
+      "correct": true,
+      "elapsed": 68604
+    }
+  ],
+  "steps": [
+    {
+      "phase": "task",
+      "stage": 1,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy1.js"
+        }
+      ],
+      "elapsed": 3272,
+      "first": 41,
+      "thinkingBytes": 39,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 2.61,
+        "time_to_first_visible_token": 2.61,
+        "total_time": 3.23,
+        "prompt_eval_duration": 2.61,
+        "generation_duration": 0.62
+      },
+      "input": 1257,
+      "output": 47,
+      "cached": 0,
+      "reasoning": 10,
+      "templateTokens": 1257
+    },
+    {
+      "phase": "task",
+      "stage": 1,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 60350,
+      "first": 20,
+      "thinkingBytes": 299,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 57.52,
+        "time_to_first_visible_token": 57.52,
+        "total_time": 60.33,
+        "prompt_eval_duration": 57.52,
+        "generation_duration": 2.81
+      },
+      "input": 28587,
+      "output": 164,
+      "cached": 1253,
+      "reasoning": 121,
+      "templateTokens": 28587
+    },
+    {
+      "phase": "task",
+      "stage": 1,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 2377,
+      "first": 62,
+      "thinkingBytes": 107,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 1.45,
+        "time_to_first_visible_token": 1.45,
+        "total_time": 2.36,
+        "prompt_eval_duration": 1.45,
+        "generation_duration": 0.91
+      },
+      "input": 28789,
+      "output": 52,
+      "cached": 28672,
+      "reasoning": 48,
+      "templateTokens": 28789
+    },
+    {
+      "phase": "task",
+      "stage": 2,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy2.js"
+        }
+      ],
+      "elapsed": 1673,
+      "first": 60,
+      "thinkingBytes": 72,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 0.81,
+        "time_to_first_visible_token": 0.81,
+        "total_time": 1.61,
+        "prompt_eval_duration": 0.81,
+        "generation_duration": 0.8
+      },
+      "input": 28950,
+      "output": 54,
+      "cached": 28785,
+      "reasoning": 17,
+      "templateTokens": 28950
+    },
+    {
+      "phase": "task",
+      "stage": 2,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 61637,
+      "first": 30,
+      "thinkingBytes": 142,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 59.47,
+        "time_to_first_visible_token": 59.47,
+        "total_time": 61.61,
+        "prompt_eval_duration": 59.47,
+        "generation_duration": 2.13
+      },
+      "input": 56287,
+      "output": 114,
+      "cached": 28946,
+      "reasoning": 71,
+      "templateTokens": 56287
+    },
+    {
+      "phase": "task",
+      "stage": 2,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 3100,
+      "first": 77,
+      "thinkingBytes": 107,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 1.97,
+        "time_to_first_visible_token": 1.97,
+        "total_time": 3.07,
+        "prompt_eval_duration": 1.97,
+        "generation_duration": 1.1
+      },
+      "input": 56439,
+      "output": 52,
+      "cached": 56283,
+      "reasoning": 48,
+      "templateTokens": 56439
+    },
+    {
+      "phase": "task",
+      "stage": 3,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy3.js"
+        }
+      ],
+      "elapsed": 2232,
+      "first": 152,
+      "thinkingBytes": 72,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.1,
+        "time_to_first_visible_token": 1.1,
+        "total_time": 2.08,
+        "prompt_eval_duration": 1.1,
+        "generation_duration": 0.98
+      },
+      "input": 56600,
+      "output": 54,
+      "cached": 56435,
+      "reasoning": 17,
+      "templateTokens": 56600
+    },
+    {
+      "phase": "task",
+      "stage": 3,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 28980,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 66151,
+      "first": 36,
+      "thinkingBytes": 142,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 63.36,
+        "time_to_first_visible_token": 63.36,
+        "total_time": 66.11,
+        "prompt_eval_duration": 63.36,
+        "generation_duration": 2.75
+      },
+      "input": 83937,
+      "output": 114,
+      "cached": 56596,
+      "reasoning": 71,
+      "templateTokens": 83937
+    },
+    {
+      "phase": "task",
+      "stage": 3,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 16000,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": true,
+      "actions": [],
+      "elapsed": 147272,
+      "first": 27,
+      "thinkingBytes": 1213,
+      "textBytes": 1891,
+      "timing": {
+        "time_to_first_token": 124.67,
+        "time_to_first_visible_token": 124.67,
+        "total_time": 147.24,
+        "prompt_eval_duration": 124.67,
+        "generation_duration": 22.57
+      },
+      "input": 56691,
+      "output": 999,
+      "cached": 0,
+      "reasoning": 378,
+      "templateTokens": 56691
+    },
+    {
+      "phase": "task",
+      "stage": 3,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy3.js"
+        }
+      ],
+      "elapsed": 13599,
+      "first": 11,
+      "thinkingBytes": 1455,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 6.48,
+        "time_to_first_visible_token": 6.48,
+        "total_time": 13.58,
+        "prompt_eval_duration": 6.48,
+        "generation_duration": 7.1
+      },
+      "input": 3029,
+      "output": 407,
+      "cached": 1026,
+      "reasoning": 370,
+      "templateTokens": 3029
+    },
+    {
+      "phase": "task",
+      "stage": 3,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 65345,
+      "first": 20,
+      "thinkingBytes": 890,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 60.86,
+        "time_to_first_visible_token": 60.88,
+        "total_time": 65.33,
+        "prompt_eval_duration": 60.86,
+        "generation_duration": 4.47
+      },
+      "input": 30719,
+      "output": 247,
+      "cached": 3025,
+      "reasoning": 243,
+      "templateTokens": 30719
+    },
+    {
+      "phase": "task",
+      "stage": 4,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy4.js"
+        }
+      ],
+      "elapsed": 2561,
+      "first": 82,
+      "thinkingBytes": 145,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.22,
+        "time_to_first_visible_token": 1.22,
+        "total_time": 2.47,
+        "prompt_eval_duration": 1.22,
+        "generation_duration": 1.26
+      },
+      "input": 31075,
+      "output": 83,
+      "cached": 30720,
+      "reasoning": 46,
+      "templateTokens": 31075
+    },
+    {
+      "phase": "task",
+      "stage": 4,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 64121,
+      "first": 25,
+      "thinkingBytes": 129,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 61.71,
+        "time_to_first_visible_token": 61.71,
+        "total_time": 64.09,
+        "prompt_eval_duration": 61.71,
+        "generation_duration": 2.38
+      },
+      "input": 58441,
+      "output": 106,
+      "cached": 31071,
+      "reasoning": 63,
+      "templateTokens": 58441
+    },
+    {
+      "phase": "task",
+      "stage": 4,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 2668,
+      "first": 31,
+      "thinkingBytes": 50,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 2.12,
+        "time_to_first_visible_token": 2.12,
+        "total_time": 2.64,
+        "prompt_eval_duration": 2.12,
+        "generation_duration": 0.52
+      },
+      "input": 58585,
+      "output": 19,
+      "cached": 58437,
+      "reasoning": 15,
+      "templateTokens": 58585
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy5.js"
+        }
+      ],
+      "elapsed": 2546,
+      "first": 114,
+      "thinkingBytes": 145,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.01,
+        "time_to_first_visible_token": 1.01,
+        "total_time": 2.43,
+        "prompt_eval_duration": 1.01,
+        "generation_duration": 1.42
+      },
+      "input": 58713,
+      "output": 83,
+      "cached": 58581,
+      "reasoning": 46,
+      "templateTokens": 58713
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 26838,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 66787,
+      "first": 45,
+      "thinkingBytes": 130,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 64.26,
+        "time_to_first_visible_token": 64.26,
+        "total_time": 66.74,
+        "prompt_eval_duration": 64.26,
+        "generation_duration": 2.48
+      },
+      "input": 86079,
+      "output": 107,
+      "cached": 58709,
+      "reasoning": 64,
+      "templateTokens": 86079
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 16000,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": true,
+      "actions": [],
+      "elapsed": 147734,
+      "first": 30,
+      "thinkingBytes": 998,
+      "textBytes": 1967,
+      "timing": {
+        "time_to_first_token": 128.98,
+        "time_to_first_visible_token": 128.99,
+        "total_time": 147.7,
+        "prompt_eval_duration": 128.98,
+        "generation_duration": 18.71
+      },
+      "input": 58922,
+      "output": 930,
+      "cached": 0,
+      "reasoning": 278,
+      "templateTokens": 58922
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy5.js"
+        }
+      ],
+      "elapsed": 13212,
+      "first": 15,
+      "thinkingBytes": 1382,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 5.92,
+        "time_to_first_visible_token": 5.92,
+        "total_time": 13.19,
+        "prompt_eval_duration": 5.92,
+        "generation_duration": 7.27
+      },
+      "input": 3060,
+      "output": 400,
+      "cached": 1148,
+      "reasoning": 363,
+      "templateTokens": 3060
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 65923,
+      "first": 18,
+      "thinkingBytes": 1193,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 58.78,
+        "time_to_first_visible_token": 58.78,
+        "total_time": 65.9,
+        "prompt_eval_duration": 58.78,
+        "generation_duration": 7.12
+      },
+      "input": 30743,
+      "output": 379,
+      "cached": 3056,
+      "reasoning": 336,
+      "templateTokens": 30743
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 2810,
+      "first": 22,
+      "thinkingBytes": 89,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 1.92,
+        "time_to_first_visible_token": 1.92,
+        "total_time": 2.79,
+        "prompt_eval_duration": 1.92,
+        "generation_duration": 0.87
+      },
+      "input": 31160,
+      "output": 51,
+      "cached": 30739,
+      "reasoning": 47,
+      "templateTokens": 31160
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy6.js"
+        }
+      ],
+      "elapsed": 1957,
+      "first": 76,
+      "thinkingBytes": 91,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 0.87,
+        "time_to_first_visible_token": 0.87,
+        "total_time": 1.88,
+        "prompt_eval_duration": 0.87,
+        "generation_duration": 1.01
+      },
+      "input": 31320,
+      "output": 60,
+      "cached": 31156,
+      "reasoning": 23,
+      "templateTokens": 31320
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 61377,
+      "first": 28,
+      "thinkingBytes": 119,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 59.12,
+        "time_to_first_visible_token": 59.12,
+        "total_time": 61.35,
+        "prompt_eval_duration": 59.12,
+        "generation_duration": 2.23
+      },
+      "input": 58663,
+      "output": 105,
+      "cached": 31316,
+      "reasoning": 62,
+      "templateTokens": 58663
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 3254,
+      "first": 27,
+      "thinkingBytes": 88,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 2.06,
+        "time_to_first_visible_token": 2.06,
+        "total_time": 3.23,
+        "prompt_eval_duration": 2.06,
+        "generation_duration": 1.16
+      },
+      "input": 58806,
+      "output": 50,
+      "cached": 58659,
+      "reasoning": 46,
+      "templateTokens": 58806
+    }
+  ],
+  "rows": [],
+  "complete": true,
+  "correct": true
+}

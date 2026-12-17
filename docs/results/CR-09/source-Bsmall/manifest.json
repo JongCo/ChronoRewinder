@@ -1,0 +1,485 @@
+{
+  "spec": {
+    "name": "source-Bsmall",
+    "kind": "source",
+    "seed": 71,
+    "output": "docs/results/CR-09/source-Bsmall",
+    "requestTimeoutMs": 600000,
+    "turnTimeoutMs": 720000,
+    "plugin": false,
+    "pluginRoot": ".lab/variants/static",
+    "systemReview": false,
+    "requireRead": true,
+    "context": 64000,
+    "realWorld": true,
+    "guardRepeat": false,
+    "delivery": "note"
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 1082,
+      "usage": {
+        "prompt_tokens": 1321,
+        "completion_tokens": 49,
+        "total_tokens": 1370,
+        "input_tokens": 1321,
+        "output_tokens": 49,
+        "prompt_tokens_details": {
+          "cached_tokens": 1156
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "time_to_first_token": 0.59,
+        "time_to_first_visible_token": 0.59,
+        "total_time": 1.06,
+        "prompt_eval_duration": 0.59,
+        "generation_duration": 0.47,
+        "prompt_tokens_per_second": 280.21,
+        "generation_tokens_per_second": 104.14
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-kruM9v/fixture\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 1062,
+      "usage": {
+        "prompt_tokens": 1402,
+        "completion_tokens": 63,
+        "total_tokens": 1465,
+        "input_tokens": 1402,
+        "output_tokens": 63,
+        "prompt_tokens_details": {
+          "cached_tokens": 1317
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "time_to_first_token": 0.36,
+        "time_to_first_visible_token": 0.36,
+        "total_time": 1.05,
+        "prompt_eval_duration": 0.36,
+        "generation_duration": 0.69,
+        "prompt_tokens_per_second": 234.29,
+        "generation_tokens_per_second": 91.69
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "run_checks",
+          "arguments": "{}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-kruM9v/fixture/\"}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 1974,
+      "usage": {
+        "prompt_tokens": 1864,
+        "completion_tokens": 102,
+        "total_tokens": 1966,
+        "input_tokens": 1864,
+        "output_tokens": 102,
+        "prompt_tokens_details": {
+          "cached_tokens": 1398
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.96,
+        "time_to_first_visible_token": 0.96,
+        "total_time": 1.96,
+        "prompt_eval_duration": 0.96,
+        "generation_duration": 1,
+        "prompt_tokens_per_second": 486.33,
+        "generation_tokens_per_second": 101.79
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-kruM9v/fixture/solution.js\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-kruM9v/fixture/checks.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "elapsedMs": 2401,
+      "usage": {
+        "prompt_tokens": 2150,
+        "completion_tokens": 137,
+        "total_tokens": 2287,
+        "input_tokens": 2150,
+        "output_tokens": 137,
+        "prompt_tokens_details": {
+          "cached_tokens": 1860
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.96,
+        "time_to_first_visible_token": 0.96,
+        "total_time": 2.39,
+        "prompt_eval_duration": 0.96,
+        "generation_duration": 1.42,
+        "prompt_tokens_per_second": 301.07,
+        "generation_tokens_per_second": 96.23
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-kruM9v/fixture/adapter.js\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-kruM9v/fixture/rates.js\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-kruM9v/fixture/policy.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "elapsedMs": 11435,
+      "usage": {
+        "prompt_tokens": 2385,
+        "completion_tokens": 632,
+        "total_tokens": 3017,
+        "input_tokens": 2385,
+        "output_tokens": 632,
+        "prompt_tokens_details": {
+          "cached_tokens": 2146
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 507
+        },
+        "time_to_first_token": 0.81,
+        "time_to_first_visible_token": 0.81,
+        "total_time": 11.42,
+        "prompt_eval_duration": 0.81,
+        "generation_duration": 10.61,
+        "prompt_tokens_per_second": 293.54,
+        "generation_tokens_per_second": 59.57
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-kruM9v/fixture/package.json\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-kruM9v/fixture/contract.md\"}"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "elapsedMs": 8930,
+      "usage": {
+        "prompt_tokens": 3075,
+        "completion_tokens": 482,
+        "total_tokens": 3557,
+        "input_tokens": 3075,
+        "output_tokens": 482,
+        "prompt_tokens_details": {
+          "cached_tokens": 2381
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 277
+        },
+        "time_to_first_token": 1.68,
+        "time_to_first_visible_token": 1.68,
+        "total_time": 8.92,
+        "prompt_eval_duration": 1.68,
+        "generation_duration": 7.24,
+        "prompt_tokens_per_second": 414.26,
+        "generation_tokens_per_second": 66.56
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "write",
+          "arguments": "{\"path\": \"/tmp/chrono-kruM9v/fixture/solution.js\", \"content\": \"import { factor } from './rates.js';\\nimport { offset } from './policy.js';\\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\"}"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "elapsedMs": 5862,
+      "usage": {
+        "prompt_tokens": 3576,
+        "completion_tokens": 271,
+        "total_tokens": 3847,
+        "input_tokens": 3576,
+        "output_tokens": 271,
+        "prompt_tokens_details": {
+          "cached_tokens": 3071
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 256
+        },
+        "time_to_first_token": 1.34,
+        "time_to_first_visible_token": 1.34,
+        "total_time": 5.85,
+        "prompt_eval_duration": 1.34,
+        "generation_duration": 4.51,
+        "prompt_tokens_per_second": 377.37,
+        "generation_tokens_per_second": 60.08
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "run_checks",
+          "arguments": "{}"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "elapsedMs": 5890,
+      "usage": {
+        "prompt_tokens": 3951,
+        "completion_tokens": 321,
+        "total_tokens": 4272,
+        "input_tokens": 3951,
+        "output_tokens": 321,
+        "prompt_tokens_details": {
+          "cached_tokens": 3572
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 106
+        },
+        "time_to_first_token": 1.09,
+        "time_to_first_visible_token": 1.09,
+        "total_time": 5.87,
+        "prompt_eval_duration": 1.09,
+        "generation_duration": 4.79,
+        "prompt_tokens_per_second": 349.28,
+        "generation_tokens_per_second": 67.03
+      },
+      "finish": "stop",
+      "calls": []
+    }
+  ],
+  "turns": [
+    {
+      "prompt": "The public adapter fails its negative-input contract. Inspect the adapter, contract and related modules. Fix solution.js without changing its imports or public interface. Run run_checks and report DONE.",
+      "answer": "DONE\n\n**What I found:**\n- `solution.js` exported `calculate = x => x * factor + offset` (with `factor = 3` from `rates.js`, `offset = 8` from `policy.js`), applied to all inputs.\n- `adapter.js` re-exports it as `request`, and `checks.js` tests it: positive case `calculate(3) === 3 * factor + offset` (passed), negative case `calculate(-2) === 0` (failed — it returned `2`).\n\n**Fix:** In `solution.js`, negative inputs now clamp to `0`:\n\n```js\nimport { factor } from './rates.js';\nimport { offset } from './policy.js';\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;\n```\n\nImports and the public `calculate` export are unchanged.\n\n**Result:** `run_checks` → 2 tests, 2 pass, 0 fail (exit 0).",
+      "grade": {
+        "correct": true,
+        "checks": [
+          {
+            "x": -21,
+            "factor": 3,
+            "offset": 8,
+            "actual": 0,
+            "expected": 0
+          },
+          {
+            "x": -2,
+            "factor": 3,
+            "offset": 8,
+            "actual": 0,
+            "expected": 0
+          },
+          {
+            "x": -1,
+            "factor": 3,
+            "offset": 8,
+            "actual": 0,
+            "expected": 0
+          },
+          {
+            "x": 0,
+            "factor": 3,
+            "offset": 8,
+            "actual": 8,
+            "expected": 8
+          },
+          {
+            "x": 1,
+            "factor": 3,
+            "offset": 8,
+            "actual": 11,
+            "expected": 11
+          },
+          {
+            "x": 2,
+            "factor": 3,
+            "offset": 8,
+            "actual": 14,
+            "expected": 14
+          },
+          {
+            "x": 17,
+            "factor": 3,
+            "offset": 8,
+            "actual": 59,
+            "expected": 59
+          },
+          {
+            "x": 100,
+            "factor": 3,
+            "offset": 8,
+            "actual": 308,
+            "expected": 308
+          },
+          {
+            "x": -21,
+            "factor": 3,
+            "offset": 8,
+            "actual": 0,
+            "expected": 0
+          },
+          {
+            "x": -2,
+            "factor": 3,
+            "offset": 8,
+            "actual": 0,
+            "expected": 0
+          },
+          {
+            "x": -1,
+            "factor": 3,
+            "offset": 8,
+            "actual": 0,
+            "expected": 0
+          },
+          {
+            "x": 0,
+            "factor": 3,
+            "offset": 8,
+            "actual": 8,
+            "expected": 8
+          },
+          {
+            "x": 1,
+            "factor": 3,
+            "offset": 8,
+            "actual": 11,
+            "expected": 11
+          },
+          {
+            "x": 2,
+            "factor": 3,
+            "offset": 8,
+            "actual": 14,
+            "expected": 14
+          },
+          {
+            "x": 17,
+            "factor": 3,
+            "offset": 8,
+            "actual": 59,
+            "expected": 59
+          },
+          {
+            "x": 100,
+            "factor": 3,
+            "offset": 8,
+            "actual": 308,
+            "expected": 308
+          },
+          {
+            "x": -21,
+            "factor": 7,
+            "offset": 2,
+            "actual": 0,
+            "expected": 0
+          },
+          {
+            "x": -2,
+            "factor": 7,
+            "offset": 2,
+            "actual": 0,
+            "expected": 0
+          },
+          {
+            "x": -1,
+            "factor": 7,
+            "offset": 2,
+            "actual": 0,
+            "expected": 0
+          },
+          {
+            "x": 0,
+            "factor": 7,
+            "offset": 2,
+            "actual": 2,
+            "expected": 2
+          },
+          {
+            "x": 1,
+            "factor": 7,
+            "offset": 2,
+            "actual": 9,
+            "expected": 9
+          },
+          {
+            "x": 2,
+            "factor": 7,
+            "offset": 2,
+            "actual": 16,
+            "expected": 16
+          },
+          {
+            "x": 17,
+            "factor": 7,
+            "offset": 2,
+            "actual": 121,
+            "expected": 121
+          },
+          {
+            "x": 100,
+            "factor": 7,
+            "offset": 2,
+            "actual": 702,
+            "expected": 702
+          }
+        ],
+        "source": "import { factor } from './rates.js';\nimport { offset } from './policy.js';\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;"
+      },
+      "startRequest": 0,
+      "endRequest": 8,
+      "elapsedMs": 41456
+    }
+  ],
+  "start": 1797472538968,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1795,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 29083753,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "rows": [],
+  "status": "COMPLETED",
+  "end": 1797472580458
+}

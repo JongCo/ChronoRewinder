@@ -1,0 +1,14 @@
+{
+  "index.js": {
+    "original": "5a9337924b1ec2c3d319af123232a80c070949aad9b7a8fc8322052670d6913e",
+    "variant": "0d6193363c4bfed23c4f10c588b0d3a5d2d1b28b19c283722cc007e65a6ef522"
+  },
+  "src/metrics.js": {
+    "original": "483e0f1c4c854ec2794745d66ee8fd1a703107431b164f6407a743a85810385a",
+    "variant": "483e0f1c4c854ec2794745d66ee8fd1a703107431b164f6407a743a85810385a"
+  },
+  "src/timeline.js": {
+    "original": "6927b8a1485082ff4e7fb799fc5ef9a583c21e529b269f997e473cc43ed2c7c7",
+    "variant": "6927b8a1485082ff4e7fb799fc5ef9a583c21e529b269f997e473cc43ed2c7c7"
+  }
+}

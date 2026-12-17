@@ -1,0 +1,11 @@
+00d34b902322147cede566dab98b04428b68bce76767b5653500baed9d31dddd  docs/research-protocols/CR-00-experiment-protocol.md
+d06923c4e69ec06387f43fcf55c0da96fbbed2180d886bce2c942fbde747c1f7  docs/research-protocols/CR-01-context-window.md
+6a1e1068158fc4d8fd9052a55d4942e947dfb9b6a4e7deb4c293ca8189c95f54  docs/research-protocols/CR-02-kv-cache.md
+1b8ae4f7e21fe3175ccfbf40a3dd746eb4eb63d64909daccf6d7d4930580861f  docs/research-protocols/CR-03-message-delivery.md
+c1b4b0d6e860de17ca7f1fe8d80628b7b2cce368babbccf60e6beb710c608adf  docs/research-protocols/CR-04-timeline-reconstruction.md
+70e132f5921e2d29832fb203c6b052a550626acb84ba5b8815ed7d8895d3d735  docs/research-protocols/CR-05-autonomous-judgment.md
+32cf989408bfd33aa4b1420b5de9b2ec206a0ad534f4b73ed79dde9aed86f8a6  docs/research-protocols/CR-06-control-cost.md
+b7da9af324e2d08c4a5749494bf9ab05e6497ff54620de0769362da3e6850966  docs/research-protocols/CR-07-knowledge-density.md
+36f50e5f0bf2ca65e87348d7b25e640336eca220834504dcb9ac8557b51998fd  docs/research-protocols/CR-08-long-term-stability.md
+e9a32646503ef49beb05e3067b07a75b0ad2ee0992919d2882f456a76545f744  docs/research-protocols/CR-09-real-world-workloads.md
+c09d8d5672417520407998777158ebceae9e355b31bafaa8186b6d5bf610784d  docs/research-protocols/CR-10-final-validation.md

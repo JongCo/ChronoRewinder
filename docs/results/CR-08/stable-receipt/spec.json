@@ -1,0 +1,14 @@
+{
+  "name": "stable-receipt",
+  "kind": "ledger",
+  "seed": 60,
+  "output": "docs/results/CR-08/stable-receipt",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": true,
+  "pluginRoot": ".lab/variants/static",
+  "stableLedger": true,
+  "ledgerForce": true,
+  "delivery": "receipt",
+  "requireRead": true
+}

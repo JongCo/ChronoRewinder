@@ -1,0 +1,361 @@
+[
+  {
+    "name": "20261216T225349Z-N",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T230542Z-A0",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T231729Z-A1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T232822Z-G1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 5,
+    "blocked": 2,
+    "commits": 1,
+    "valid_open_commit": 1,
+    "checkpoints": 7,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "A-long-G0",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 1,
+    "valid_open_commit": 1,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "A-long-G1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 1,
+    "commits": 1,
+    "valid_open_commit": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "A-source-G0",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 1,
+    "valid_open_commit": 1,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "A-source-G1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 1,
+    "valid_open_commit": 1,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-extract-A0",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-extract-A1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-extract-G1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 1,
+    "valid_open_commit": 1,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-extract-N",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-feature-A0",
+    "early_rewind_attempts": 1,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 1,
+    "valid_open_commit": null,
+    "checkpoints": 1,
+    "turn_grades": [],
+    "error": "AbortError: This operation was aborted"
+  },
+  {
+    "name": "B-feature-A1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": "Error: request cap"
+  },
+  {
+    "name": "B-feature-G1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 1,
+    "turn_grades": [],
+    "error": "AbortError: This operation was aborted"
+  },
+  {
+    "name": "B-feature-N",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-long-A0",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-long-A1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-long-G1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 1,
+    "valid_open_commit": 1,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-long-N",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-source-A0",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-source-A1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "B-source-G1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 1,
+    "turn_grades": [],
+    "error": "AbortError: This operation was aborted"
+  },
+  {
+    "name": "B-source-N",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "corrected-feature-A0",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "corrected-feature-A1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "corrected-feature-G1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 1,
+    "commits": 1,
+    "valid_open_commit": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "corrected-feature-N",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "retry-source-G1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 1,
+    "turn_grades": [],
+    "error": "AbortError: This operation was aborted"
+  }
+]

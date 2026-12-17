@@ -1,0 +1,22 @@
+{
+  "id": "20261217T015706Z-R-original",
+  "chapter": "CR-10",
+  "context": 96000,
+  "buffer": 16000,
+  "command": [
+    "node",
+    "lab/live.js",
+    "--pipeline",
+    "--xhigh",
+    "--receipt",
+    "--guard",
+    "directed"
+  ],
+  "order": "1,2,3,4,5,6",
+  "fresh": false,
+  "secondsLimit": 1800,
+  "startUnix": 1797472626.650617,
+  "status": "TIMEOUT",
+  "endUnix": 1797474426.6672387,
+  "exitCode": -15
+}

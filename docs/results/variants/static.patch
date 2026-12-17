@@ -1,0 +1,20 @@
+--- a/index.js
++++ b/index.js
+@@ -143,17 +143,7 @@
+         })
+         const projectionMs = performance.now() - start
+         const before = diagnostics && metrics(e, e.messages)
+-        if (
+-          !projected || projected.strikes >= 2 || projected.remaining === 0 ||
+-          projected.streak >= options.perTurn
+-        ) {
+-          for (const action of Object.keys(controls)) delete e.tools['chrono_' + action]
+-        }
+         if (!projected) return
+-        if (preflight) {
+-          if (!projected.approved) delete e.tools.chrono_send
+-          else delete e.tools.chrono_rewind
+-        } else if (projected.awaitingRead) delete e.tools.chrono_rewind
+         const { messages, ...counts } = projected
+         e.messages = messages
+         if (diagnostics) {

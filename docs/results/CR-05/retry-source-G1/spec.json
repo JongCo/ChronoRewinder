@@ -1,0 +1,12 @@
+{
+  "name": "retry-source-G1",
+  "kind": "source",
+  "seed": 33,
+  "output": "docs/results/CR-05/retry-source-G1",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "force": true,
+  "pluginRoot": ".lab/variants/judgment",
+  "systemReview": true,
+  "requireRead": true
+}

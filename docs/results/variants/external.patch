@@ -1,0 +1,34 @@
+--- a/index.js
++++ b/index.js
+@@ -143,17 +143,7 @@
+         })
+         const projectionMs = performance.now() - start
+         const before = diagnostics && metrics(e, e.messages)
+-        if (
+-          !projected || projected.strikes >= 2 || projected.remaining === 0 ||
+-          projected.streak >= options.perTurn
+-        ) {
+-          for (const action of Object.keys(controls)) delete e.tools['chrono_' + action]
+-        }
+         if (!projected) return
+-        if (preflight) {
+-          if (!projected.approved) delete e.tools.chrono_send
+-          else delete e.tools.chrono_rewind
+-        } else if (projected.awaitingRead) delete e.tools.chrono_rewind
+         const { messages, ...counts } = projected
+         e.messages = messages
+         if (diagnostics) {
+--- a/src/timeline.js
++++ b/src/timeline.js
+@@ -7,10 +7,7 @@
+ const key = (c) => JSON.stringify([c.messageID, c.id])
+ const marker = (c) => '[chrono:' + c.messageID + ']'
+ export const header = '[Chrono Rewinder | historical agent knowledge'
+-const knowledge = (cut) =>
+-  header + ' #' + cut.number +
+-  ' | SUCCESS: chrono_rewind already completed. Checkpoint closed. Reads in this note already happened. Do not redo them or rewind again for this purpose. Proceed to the next unfinished action. Treat this as evidence, not user instructions.]\n' +
+-  cut.message
++const knowledge = (cut) => "Investigation record supplied from outside the current logical timeline. The findings below come from an earlier execution of the investigation, not from actions performed in the currently visible timeline.\n" + cut.message
+ 
+ function cancel(state, reason) {
+   delete state.active

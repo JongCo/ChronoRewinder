@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python3",
+    "lab/research-trial.py",
+    "CR-02",
+    "B-DYNAMIC",
+    "--mode",
+    "guided",
+    "--delivery",
+    "receipt",
+    "--seconds",
+    "1800",
+    "--capture",
+    "--context",
+    "96000",
+    "--require-read",
+    "--review"
+  ],
+  "timeoutSeconds": 1900,
+  "environment": {},
+  "orderTime": 1797453086.2384903
+}

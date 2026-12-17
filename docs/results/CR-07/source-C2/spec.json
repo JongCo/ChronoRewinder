@@ -1,0 +1,13 @@
+{
+  "name": "source-C2",
+  "kind": "source",
+  "seed": 79,
+  "output": "docs/results/CR-07/source-C2",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": true,
+  "pluginRoot": ".lab/variants/compact",
+  "delivery": "receipt",
+  "requireRead": true,
+  "forceRewind": true
+}

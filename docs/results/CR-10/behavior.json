@@ -1,0 +1,186 @@
+[
+  {
+    "name": "20261217T015706Z-R-original",
+    "early_rewind_attempts": 2,
+    "approved_rewinds": 5,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 5,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261217T022706Z-R-final",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "V1-B96",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "V1-Rfinal",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "V2-B96",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "V2-Rfinal",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "V3-B96",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "V3-Rfinal",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "V4-B96",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "V4-Rfinal",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "V5-B96",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "V5-Rfinal",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 0,
+    "turn_grades": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "error": null
+  }
+]

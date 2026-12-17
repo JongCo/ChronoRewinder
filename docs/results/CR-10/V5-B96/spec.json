@@ -1,0 +1,17 @@
+{
+  "name": "V5-B96",
+  "kind": "ledger",
+  "seed": 97,
+  "output": "docs/results/CR-10/V5-B96",
+  "requestTimeoutMs": 600000,
+  "turnTimeoutMs": 720000,
+  "plugin": false,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": false,
+  "requireRead": true,
+  "delivery": "note",
+  "context": 96000,
+  "largeLedger": true,
+  "realWorld": true,
+  "guardRepeat": false
+}

@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    "lab/research-task.js",
+    "docs/results/CR-10/V2-B96/spec.json"
+  ],
+  "timeoutSeconds": 900,
+  "environment": {},
+  "orderTime": 1797476167.729855
+}

@@ -1,0 +1,17 @@
+{
+  "name": "V1-B96",
+  "kind": "holdout-pipeline",
+  "seed": 97,
+  "output": "docs/results/CR-10/V1-B96",
+  "requestTimeoutMs": 600000,
+  "turnTimeoutMs": 720000,
+  "plugin": false,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": false,
+  "requireRead": true,
+  "delivery": "note",
+  "context": 96000,
+  "largeLedger": false,
+  "realWorld": true,
+  "guardRepeat": false
+}

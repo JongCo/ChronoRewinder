@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "lab/research-trial.py",
+    "CR-10",
+    "R-original",
+    "--mode",
+    "directed",
+    "--delivery",
+    "receipt",
+    "--seconds",
+    "1800",
+    "--capture",
+    "--context",
+    "96000"
+  ],
+  "timeoutSeconds": 1900,
+  "environment": {},
+  "orderTime": 1797472626.5985966
+}

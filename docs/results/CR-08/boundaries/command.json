@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    "lab/research-boundaries.js",
+    "docs/results/CR-08/boundaries"
+  ],
+  "timeoutSeconds": 120,
+  "environment": {},
+  "orderTime": 1797469843.103385
+}

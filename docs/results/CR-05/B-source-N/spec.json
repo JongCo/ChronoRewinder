@@ -1,0 +1,13 @@
+{
+  "name": "B-source-N",
+  "kind": "source",
+  "seed": 33,
+  "output": "docs/results/CR-05/B-source-N",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": false,
+  "force": false,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": false,
+  "requireRead": true
+}

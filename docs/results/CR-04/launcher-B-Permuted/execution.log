@@ -1,0 +1,1 @@
+{"id": "20261216T221113Z-B-Permuted", "chapter": "CR-04", "context": 96000, "buffer": 16000, "command": ["node", "lab/live.js", "--pipeline", "--xhigh", "--receipt", "--guard", "directed"], "order": "1,4,6,2,5,3", "secondsLimit": 1800, "startUnix": 1797459073.4419634, "status": "COMPLETED", "endUnix": 1797459858.478303, "exitCode": 0}

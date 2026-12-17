@@ -1,0 +1,38 @@
+[
+  {
+    "condition": "C-Raw",
+    "strictCorrect": false,
+    "contentCorrect": false,
+    "extracted": {
+      "id": "JOB-7033",
+      "rate": 75,
+      "multiplier": 47,
+      "delay": 3525,
+      "line": 12
+    }
+  },
+  {
+    "condition": "C-Mark",
+    "strictCorrect": false,
+    "contentCorrect": true,
+    "extracted": {
+      "id": "JOB-7033",
+      "rate": 75,
+      "multiplier": 47,
+      "delay": 3525,
+      "line": 13
+    }
+  },
+  {
+    "condition": "C-Redact",
+    "strictCorrect": false,
+    "contentCorrect": true,
+    "extracted": {
+      "id": "JOB-7033",
+      "rate": 75,
+      "multiplier": 47,
+      "delay": 3525,
+      "line": 13
+    }
+  }
+]

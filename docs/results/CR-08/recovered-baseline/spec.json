@@ -1,0 +1,13 @@
+{
+  "name": "recovered-baseline",
+  "kind": "ledger",
+  "seed": 61,
+  "output": "docs/results/CR-08/recovered-baseline",
+  "requestTimeoutMs": 600000,
+  "turnTimeoutMs": 720000,
+  "pluginRoot": ".lab/variants/static",
+  "requireRead": true,
+  "plugin": false,
+  "largeLedger": true,
+  "delivery": "note"
+}

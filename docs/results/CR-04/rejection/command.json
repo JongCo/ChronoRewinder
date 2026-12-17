@@ -1,0 +1,12 @@
+{
+  "command": [
+    "node",
+    "lab/research-rejection.js",
+    "docs/results/CR-04/reject-seed/requests.jsonl",
+    "docs/results/CR-04/rejection",
+    "33"
+  ],
+  "timeoutSeconds": 1800,
+  "environment": {},
+  "orderTime": 1797457631.600627
+}

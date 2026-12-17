@@ -1,0 +1,458 @@
+{
+  "mode": "directed",
+  "model": "dsif2012/Qwen4-35B-A3B-Uncensored-oQ3e-mtp",
+  "before": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 9276671,
+    "total_requests": 239,
+    "avg_generation_tps": 45.7,
+    "avg_prefill_tps": 142.4
+  },
+  "after": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 9286586,
+    "total_requests": 245,
+    "avg_generation_tps": 45.7,
+    "avg_prefill_tps": 142.8
+  },
+  "elapsed": 40662,
+  "correct": true,
+  "complete": true,
+  "steps": [
+    {
+      "actions": [
+        {
+          "name": "chrono_checkpoint"
+        }
+      ],
+      "elapsed": 1623,
+      "first": 59,
+      "thinkingBytes": 73,
+      "textBytes": 0,
+      "input": 1436,
+      "output": 58,
+      "cached": 1228,
+      "reasoning": 15,
+      "templateTokens": 1436,
+      "deltas": {
+        "reasoning": 0,
+        "user": 82,
+        "system": 738,
+        "assistant": 0,
+        "result": 0,
+        "future": 0,
+        "args": 0,
+        "definitions": 594
+      },
+      "commonPrefix": 0
+    },
+    {
+      "actions": [
+        {
+          "name": "read",
+          "path": "alpha.txt"
+        },
+        {
+          "name": "read",
+          "path": "beta.txt"
+        }
+      ],
+      "elapsed": 1530,
+      "first": 77,
+      "thinkingBytes": 1,
+      "textBytes": 0,
+      "input": 1546,
+      "output": 69,
+      "cached": 1432,
+      "reasoning": 0,
+      "templateTokens": 1546,
+      "deltas": {
+        "reasoning": 15,
+        "user": 82,
+        "system": 738,
+        "assistant": 0,
+        "result": 0,
+        "future": 0,
+        "args": 28,
+        "definitions": 594
+      },
+      "commonPrefix": 1436
+    },
+    {
+      "actions": [
+        {
+          "name": "read",
+          "path": "alpha.txt",
+          "offset": 31
+        },
+        {
+          "name": "read",
+          "path": "beta.txt",
+          "offset": 31
+        }
+      ],
+      "elapsed": 5950,
+      "first": 72,
+      "thinkingBytes": 555,
+      "textBytes": 0,
+      "input": 2441,
+      "output": 257,
+      "cached": 1542,
+      "reasoning": 162,
+      "templateTokens": 2441,
+      "deltas": {
+        "reasoning": 15,
+        "user": 82,
+        "system": 738,
+        "assistant": 0,
+        "result": 808,
+        "future": 0,
+        "args": 72,
+        "definitions": 594
+      },
+      "commonPrefix": 1546
+    },
+    {
+      "actions": [
+        {
+          "name": "chrono_rewind",
+          "noteBytes": 321,
+          "hasID": true,
+          "hasDelay": true,
+          "hasNext": true
+        }
+      ],
+      "elapsed": 5356,
+      "first": 52,
+      "thinkingBytes": 194,
+      "textBytes": 0,
+      "input": 3560,
+      "output": 192,
+      "cached": 2437,
+      "reasoning": 64,
+      "templateTokens": 3560,
+      "deltas": {
+        "reasoning": 177,
+        "user": 82,
+        "system": 738,
+        "assistant": 0,
+        "result": 1652,
+        "future": 0,
+        "args": 142,
+        "definitions": 594
+      },
+      "commonPrefix": 2441
+    },
+    {
+      "actions": [
+        {
+          "name": "read",
+          "path": "verdict.txt"
+        }
+      ],
+      "elapsed": 14851,
+      "first": 50,
+      "thinkingBytes": 3872,
+      "textBytes": 0,
+      "input": 1667,
+      "output": 866,
+      "cached": 1228,
+      "reasoning": 840,
+      "templateTokens": 1667,
+      "deltas": {
+        "reasoning": 15,
+        "user": 82,
+        "system": 738,
+        "assistant": 0,
+        "result": 0,
+        "future": 161,
+        "args": 28,
+        "definitions": 594
+      },
+      "commonPrefix": 1500
+    },
+    {
+      "actions": [],
+      "elapsed": 9327,
+      "first": 12,
+      "thinkingBytes": 2539,
+      "textBytes": 189,
+      "input": 2561,
+      "output": 625,
+      "cached": 2048,
+      "reasoning": 550,
+      "templateTokens": 2561,
+      "deltas": {
+        "reasoning": 855,
+        "user": 82,
+        "system": 738,
+        "assistant": 0,
+        "result": 16,
+        "future": 161,
+        "args": 41,
+        "definitions": 594
+      },
+      "commonPrefix": 1667
+    }
+  ],
+  "rows": [
+    {
+      "kind": "context",
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 6,
+      "projectionMs": 0.3555859999999029,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6676,
+        "estimatedTokens": 1669
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6676,
+        "estimatedTokens": 1669
+      }
+    },
+    {
+      "kind": "context",
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 6,
+      "projectionMs": 0.5921250000001237,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 73,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 214,
+          "other": 0
+        },
+        "total": 6963,
+        "estimatedTokens": 1741
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 73,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 214,
+          "other": 0
+        },
+        "total": 6963,
+        "estimatedTokens": 1741
+      }
+    },
+    {
+      "kind": "context",
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 6,
+      "projectionMs": 0.27904099999977916,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 74,
+          "call": 111,
+          "result": 1384,
+          "future": 0,
+          "control": 214,
+          "other": 0
+        },
+        "total": 8459,
+        "estimatedTokens": 2115
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 74,
+          "call": 111,
+          "result": 1384,
+          "future": 0,
+          "control": 214,
+          "other": 0
+        },
+        "total": 8459,
+        "estimatedTokens": 2115
+      }
+    },
+    {
+      "kind": "context",
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 6,
+      "projectionMs": 0.23342400000001362,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 629,
+          "call": 246,
+          "result": 2870,
+          "future": 0,
+          "control": 214,
+          "other": 0
+        },
+        "total": 10635,
+        "estimatedTokens": 2659
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 629,
+          "call": 246,
+          "result": 2870,
+          "future": 0,
+          "control": 214,
+          "other": 0
+        },
+        "total": 10635,
+        "estimatedTokens": 2659
+      }
+    },
+    {
+      "kind": "context",
+      "rewinds": 1,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 5,
+      "projectionMs": 0.8079159999997501,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 823,
+          "call": 246,
+          "result": 2870,
+          "future": 321,
+          "control": 367,
+          "other": 0
+        },
+        "total": 11303,
+        "estimatedTokens": 2826
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 73,
+          "call": 0,
+          "result": 0,
+          "future": 321,
+          "control": 408,
+          "other": 0
+        },
+        "total": 7478,
+        "estimatedTokens": 1870
+      }
+    },
+    {
+      "kind": "context",
+      "rewinds": 1,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 5,
+      "projectionMs": 0.31984799999918323,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 4695,
+          "call": 277,
+          "result": 2918,
+          "future": 321,
+          "control": 367,
+          "other": 0
+        },
+        "total": 15254,
+        "estimatedTokens": 3814
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 397,
+          "assistant": 0,
+          "reasoning": 3945,
+          "call": 31,
+          "result": 48,
+          "future": 321,
+          "control": 408,
+          "other": 0
+        },
+        "total": 11429,
+        "estimatedTokens": 2858
+      }
+    }
+  ]
+}

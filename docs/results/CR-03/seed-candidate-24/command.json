@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    "lab/research-task.js",
+    "docs/results/CR-03/seed-candidate-24/spec.json"
+  ],
+  "timeoutSeconds": 900,
+  "environment": {},
+  "orderTime": 1797456716.6148627
+}

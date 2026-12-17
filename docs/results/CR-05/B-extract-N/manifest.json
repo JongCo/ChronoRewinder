@@ -1,0 +1,115 @@
+{
+  "spec": {
+    "name": "B-extract-N",
+    "kind": "extract",
+    "seed": 31,
+    "output": "docs/results/CR-05/B-extract-N",
+    "requestTimeoutMs": 360000,
+    "turnTimeoutMs": 420000,
+    "plugin": false,
+    "force": false,
+    "pluginRoot": ".lab/variants/static",
+    "systemReview": false,
+    "requireRead": true
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 2936,
+      "usage": {
+        "prompt_tokens": 1100,
+        "completion_tokens": 111,
+        "total_tokens": 1211,
+        "input_tokens": 1100,
+        "output_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 43
+        },
+        "time_to_first_token": 1.73,
+        "time_to_first_visible_token": 1.73,
+        "total_time": 2.81,
+        "prompt_eval_duration": 1.73,
+        "generation_duration": 1.08,
+        "prompt_tokens_per_second": 636.5,
+        "generation_tokens_per_second": 102.83
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-osNQwN/fixture/audit.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-osNQwN/fixture/rules.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 2486,
+      "usage": {
+        "prompt_tokens": 1930,
+        "completion_tokens": 97,
+        "total_tokens": 2027,
+        "input_tokens": 1930,
+        "output_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 1096
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 77
+        },
+        "time_to_first_token": 1.33,
+        "time_to_first_visible_token": 1.33,
+        "total_time": 2.48,
+        "prompt_eval_duration": 1.33,
+        "generation_duration": 1.15,
+        "prompt_tokens_per_second": 626.8,
+        "generation_tokens_per_second": 84.56
+      },
+      "finish": "stop",
+      "calls": []
+    }
+  ],
+  "turns": [
+    {
+      "prompt": "Find the active job in audit.txt and its rate. Apply the multiplier from rules.txt. Return only JSON with id and delay in milliseconds.",
+      "answer": "{\"id\": \"JOB-7031\", \"delay\": 861}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-7031",
+          "delay": 861
+        }
+      },
+      "elapsedMs": 7641
+    }
+  ],
+  "start": 1797460508602,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1046,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 21231205,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "rows": [],
+  "status": "COMPLETED",
+  "end": 1797460516279
+}

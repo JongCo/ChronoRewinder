@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    "lab/research-controls.js",
+    "docs/results/CR-06/control-fixture"
+  ],
+  "timeoutSeconds": 120,
+  "environment": {},
+  "orderTime": 1797465003.2816823
+}

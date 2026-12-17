@@ -1,0 +1,13 @@
+{
+  "name": "corrected-feature-G1",
+  "kind": "feature",
+  "seed": 34,
+  "output": "docs/results/CR-05/corrected-feature-G1",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": true,
+  "force": true,
+  "pluginRoot": ".lab/variants/judgment",
+  "systemReview": true,
+  "requireRead": true
+}

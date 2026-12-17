@@ -1,0 +1,62 @@
+[
+  {
+    "fact_id": "revision-0",
+    "introduced_at": 1,
+    "source": "current.txt:1@revision-0",
+    "expected_value": {
+      "id": "JOB-9062",
+      "rate": 34,
+      "multiplier": 66,
+      "delay": 2244,
+      "unit": "ms"
+    },
+    "status": "superseded",
+    "supersedes": null,
+    "required_at": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "fact_id": "revision-1",
+    "introduced_at": 5,
+    "source": "current.txt:1@revision-1",
+    "expected_value": {
+      "id": "JOB-9062",
+      "rate": 45,
+      "multiplier": 24,
+      "delay": 1080,
+      "unit": "ms"
+    },
+    "status": "superseded",
+    "supersedes": "revision-0",
+    "required_at": [
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "fact_id": "revision-2",
+    "introduced_at": 9,
+    "source": "current.txt:1@revision-2",
+    "expected_value": {
+      "id": "JOB-9062",
+      "rate": 56,
+      "multiplier": 29,
+      "delay": 1624,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": "revision-1",
+    "required_at": [
+      9,
+      10,
+      11,
+      12
+    ]
+  }
+]

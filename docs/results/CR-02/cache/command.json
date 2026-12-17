@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "lab/research-cache.js",
+    "docs/results/CR-02/seed/requests.jsonl",
+    "docs/results/CR-02/cache"
+  ],
+  "timeoutSeconds": 3600,
+  "environment": {},
+  "orderTime": 1797452118.2141476
+}

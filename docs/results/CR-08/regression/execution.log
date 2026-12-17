@@ -1,0 +1,39 @@
+npm notice run chrono-rewinder@0.1.0 test
+npm notice run node --test --experimental-test-isolation=none test/*.test.js
+✔ review guides the rewind decision without adding tools or requiring a second message (2.136722ms)
+✔ requireRead refuses premature claims, empty reads and failed lookups without using budget (2.344607ms)
+✔ requireRead verifies results again when settling a pending rewind (0.634656ms)
+✔ retains prefix, pairs and new work, removes parallel reads, reasoning and calls without mutating history (1.049686ms)
+✔ repeat rewind, update prior knowledge, no duplicate note on retry (0.966798ms)
+✔ commit retains exploration, prevents subsequent rewind (0.160615ms)
+✔ write is an external state barrier (0.16284ms)
+✔ edit is an external state barrier (0.12118ms)
+✔ shell is an external state barrier (0.130498ms)
+✔ subagent is an external state barrier (0.172989ms)
+✔ execute is an external state barrier (0.104148ms)
+✔ unrecognized is an external state barrier (0.076395ms)
+✔ user intervention and missing results are never hidden (0.265104ms)
+✔ replayed call ID plus message ID is idempotent, interrupted receipt is never applied (0.122873ms)
+✔ same knowledge or repeated identical evidence costs no additional rewind (0.555405ms)
+✔ compaction cancels an open checkpoint, restores knowledge and filters serialized recent tail (0.378019ms)
+✔ stale history and changed boundaries keep unexpected messages (0.131861ms)
+✔ host serializes concurrent controls, isolates sessions and resumes via storage (10.284711ms)
+✔ receipt retains only the two control pairs with a single future message (0.432643ms)
+✔ two invalid rewind attempts remove controls until a new prompt (1.479503ms)
+✔ optional repeat guard compares returned text and range and allows intentional retry (0.491334ms)
+chrono-rewinder: state unavailable, retaining original context
+✔ a failed state write never substitutes an unrecorded rewind (0.481936ms)
+✔ long Unicode knowledge survives without truncation (0.253642ms)
+✔ preflight requires a read and solo approval before accepting a note (1.160206ms)
+✔ preflight is revoked for stale evidence, intervening tools or user, parallelism and compaction (0.707515ms)
+✔ a note can have the right offset and still carry the wrong coefficient (1.247462ms)
+✔ every pipeline stage has one ACTIVE pair and the grader checks the fixed bias (14.491287ms)
+✔ fixture accepts only one bounded arithmetic module (0.111642ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 73.597737

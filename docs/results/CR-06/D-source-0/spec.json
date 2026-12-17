@@ -1,0 +1,13 @@
+{
+  "name": "D-source-0",
+  "kind": "source",
+  "seed": 49,
+  "output": "docs/results/CR-06/D-source-0",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "force": true,
+  "pluginRoot": ".lab/variants/static",
+  "requireRead": true,
+  "guardRepeat": false,
+  "delivery": "note"
+}

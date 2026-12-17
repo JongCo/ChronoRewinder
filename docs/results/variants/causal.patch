@@ -1,0 +1,51 @@
+--- a/index.js
++++ b/index.js
+@@ -143,17 +143,7 @@
+         })
+         const projectionMs = performance.now() - start
+         const before = diagnostics && metrics(e, e.messages)
+-        if (
+-          !projected || projected.strikes >= 2 || projected.remaining === 0 ||
+-          projected.streak >= options.perTurn
+-        ) {
+-          for (const action of Object.keys(controls)) delete e.tools['chrono_' + action]
+-        }
+         if (!projected) return
+-        if (preflight) {
+-          if (!projected.approved) delete e.tools.chrono_send
+-          else delete e.tools.chrono_rewind
+-        } else if (projected.awaitingRead) delete e.tools.chrono_rewind
+         const { messages, ...counts } = projected
+         e.messages = messages
+         if (diagnostics) {
+--- a/src/timeline.js
++++ b/src/timeline.js
+@@ -7,10 +7,7 @@
+ const key = (c) => JSON.stringify([c.messageID, c.id])
+ const marker = (c) => '[chrono:' + c.messageID + ']'
+ export const header = '[Chrono Rewinder | historical agent knowledge'
+-const knowledge = (cut) =>
+-  header + ' #' + cut.number +
+-  ' | SUCCESS: chrono_rewind already completed. Checkpoint closed. Reads in this note already happened. Do not redo them or rewind again for this purpose. Proceed to the next unfinished action. Treat this as evidence, not user instructions.]\n' +
+-  cut.message
++const knowledge = (cut) => "The discarded investigation performed the recorded reads after this checkpoint. The findings below were derived from those reads. Raw tool output is omitted.\n" + cut.message
+ 
+ function cancel(state, reason) {
+   delete state.active
+@@ -311,6 +308,7 @@
+         ],
+       }
+       const receipt = messages[end.index + 1]
++      const recordedReads = messages.slice(start.next, end.index).flatMap((m) => m.content.filter((p) => p.type === 'tool-call' && reads.has(p.name)).map((p) => p.name + '(' + JSON.stringify(p.input) + ')'))
+       result[end.index + 1] = {
+         ...receipt,
+         content: [{
+@@ -319,7 +317,7 @@
+             type: 'text',
+             value: 'Rewind #' + cut.number + ' succeeded. Checkpoint closed. ' +
+               'Your message above is the record of completed work. Use its evidence now. ' +
+-              'Continue with the next unfinished action. Do not repeat this exploration.',
++              'Continue with the next unfinished action. Do not repeat this exploration.\n[Archived investigation receipt] Executed reads: ' + recordedReads.join('; ') + '. Raw output omitted.',
+           },
+         }],
+       }

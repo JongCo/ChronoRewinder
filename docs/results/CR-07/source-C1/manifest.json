@@ -1,0 +1,103 @@
+{
+  "spec": {
+    "name": "source-C1",
+    "kind": "source",
+    "seed": 79,
+    "output": "docs/results/CR-07/source-C1",
+    "requestTimeoutMs": 360000,
+    "turnTimeoutMs": 420000,
+    "plugin": true,
+    "pluginRoot": ".lab/variants/static",
+    "delivery": "receipt",
+    "requireRead": true,
+    "forceRewind": true
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 3293,
+      "usage": {
+        "prompt_tokens": 1419,
+        "completion_tokens": 119,
+        "total_tokens": 1538,
+        "input_tokens": 1419,
+        "output_tokens": 119,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 80
+        },
+        "time_to_first_token": 1.87,
+        "time_to_first_visible_token": 1.87,
+        "total_time": 3.18,
+        "prompt_eval_duration": 1.87,
+        "generation_duration": 1.32,
+        "prompt_tokens_per_second": 760.56,
+        "generation_tokens_per_second": 90.47
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "chrono_checkpoint",
+          "arguments": "{\"purpose\": \"Save checkpoint before reading audit.txt and rules.txt to investigate job parameters\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 1303,
+      "usage": {
+        "prompt_tokens": 1605,
+        "completion_tokens": 68,
+        "total_tokens": 1673,
+        "input_tokens": 1605,
+        "output_tokens": 68,
+        "prompt_tokens_details": {
+          "cached_tokens": 1415
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 0.59,
+        "time_to_first_visible_token": 0.6,
+        "total_time": 1.29,
+        "prompt_eval_duration": 0.59,
+        "generation_duration": 0.7,
+        "prompt_tokens_per_second": 319.33,
+        "generation_tokens_per_second": 97.42
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-zKDNTM/fixture/audit.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-zKDNTM/fixture/rules.txt\"}"
+        }
+      ]
+    }
+  ],
+  "turns": [],
+  "start": 1797468877795,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1471,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 26825204,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "status": "FAILED",
+  "error": "TimeoutError: The operation was aborted due to timeout",
+  "end": 1797469246654
+}

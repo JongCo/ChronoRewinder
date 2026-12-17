@@ -1,0 +1,24 @@
+{
+  "command": [
+    "python3",
+    "lab/research-trial.py",
+    "CR-02",
+    "B-STATIC",
+    "--mode",
+    "guided",
+    "--delivery",
+    "receipt",
+    "--seconds",
+    "1800",
+    "--capture",
+    "--context",
+    "96000",
+    "--require-read",
+    "--review"
+  ],
+  "timeoutSeconds": 1900,
+  "environment": {
+    "CHRONO_PLUGIN_ROOT": ".lab/variants/static"
+  },
+  "orderTime": 1797453791.9059453
+}

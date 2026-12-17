@@ -1,0 +1,17 @@
+{
+  "name": "V5-Rfinal",
+  "kind": "ledger",
+  "seed": 97,
+  "output": "docs/results/CR-10/V5-Rfinal",
+  "requestTimeoutMs": 600000,
+  "turnTimeoutMs": 720000,
+  "plugin": true,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": true,
+  "requireRead": true,
+  "delivery": "note",
+  "context": 96000,
+  "largeLedger": true,
+  "realWorld": true,
+  "guardRepeat": true
+}

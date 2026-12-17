@@ -1,0 +1,98 @@
+[
+  {
+    "name": "20261216T214906Z-E-R",
+    "early_rewind_attempts": 3,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T215315Z-E-N",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T220121Z-E-C",
+    "early_rewind_attempts": 3,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T221113Z-B-Permuted",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T222418Z-B-Causal",
+    "early_rewind_attempts": 4,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T222656Z-B-Fresh",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "reject-seed",
+    "early_rewind_attempts": 1,
+    "approved_rewinds": 0,
+    "blocked": 1,
+    "commits": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "seed",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "seed2",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  }
+]

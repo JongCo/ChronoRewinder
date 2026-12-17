@@ -1,0 +1,13 @@
+{
+  "name": "D-long-1",
+  "kind": "long",
+  "seed": 49,
+  "output": "docs/results/CR-06/D-long-1",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "force": true,
+  "pluginRoot": ".lab/variants/static",
+  "requireRead": true,
+  "guardRepeat": true,
+  "delivery": "note"
+}

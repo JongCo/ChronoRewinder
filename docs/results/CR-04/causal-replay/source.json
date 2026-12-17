@@ -1,0 +1,19 @@
+{
+  "capture": "docs/results/CR-04/seed/requests.jsonl",
+  "postIndex": 3,
+  "M": "Observed job JOB-7029 at audit.txt line 13 (rate=78, unit=ms). rules.txt line 1 specifies multiplier=62 for JOB-7029 and notes values over 1000 require review. Calculated delay = 78 * 62 = 4836 ms (exceeds 1000, so review flag applies). Source locations: audit.txt line 13, rules.txt line 1. Next action: return JSON with id, rate, multiplier, delay, line.",
+  "sha256": "e67f0d9e63d3dcfd545bfd8462de1c72481c9e55d7b661ae9c3cf121ac919e50",
+  "actualReads": [
+    "{\"path\":\"audit.txt\"}",
+    "{\"path\":\"rules.txt\"}"
+  ],
+  "sourceValidated": true,
+  "expectedSource": {
+    "id": "JOB-7029",
+    "rate": 78,
+    "multiplier": 62,
+    "delay": 4836,
+    "line": 13
+  },
+  "note": "Projected API replay, synthetic follow-up tool execution; source is an actual captured OpenCode request."
+}

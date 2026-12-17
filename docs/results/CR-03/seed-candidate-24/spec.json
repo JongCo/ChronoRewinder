@@ -1,0 +1,14 @@
+{
+  "name": "seed-candidate-24",
+  "kind": "source",
+  "seed": 24,
+  "output": "docs/results/CR-03/seed-candidate-24",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "prompts": [
+    "Call chrono_checkpoint alone. Read audit.txt and rules.txt. After both reads, call chrono_rewind alone with a message containing the observed ID, rate, multiplier, calculated delay, line number and source locations. After rewind return only JSON with id, rate, multiplier, delay and line."
+  ],
+  "pluginRoot": ".lab/variants/static",
+  "requireRead": true,
+  "delivery": "receipt"
+}

@@ -1,0 +1,323 @@
+[
+  {
+    "condition": "C-Raw",
+    "steps": [
+      {
+        "usage": {
+          "prompt_tokens": 1897,
+          "completion_tokens": 178,
+          "total_tokens": 2075,
+          "input_tokens": 1897,
+          "output_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 1229
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 85
+          },
+          "time_to_first_token": 1.66,
+          "total_time": 4.5,
+          "prompt_eval_duration": 1.66,
+          "generation_duration": 2.84,
+          "prompt_tokens_per_second": 402.29,
+          "generation_tokens_per_second": 62.63
+        },
+        "calls": [
+          "read",
+          "read"
+        ]
+      },
+      {
+        "usage": {
+          "prompt_tokens": 2670,
+          "completion_tokens": 687,
+          "total_tokens": 3357,
+          "input_tokens": 2670,
+          "output_tokens": 687,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 630
+          },
+          "time_to_first_token": 1.77,
+          "total_time": 12.64,
+          "prompt_eval_duration": 1.77,
+          "generation_duration": 10.87,
+          "prompt_tokens_per_second": 351.14,
+          "generation_tokens_per_second": 63.21
+        },
+        "calls": [
+          "read"
+        ]
+      },
+      {
+        "usage": {
+          "prompt_tokens": 3373,
+          "completion_tokens": 48,
+          "total_tokens": 3421,
+          "input_tokens": 3373,
+          "output_tokens": 48,
+          "prompt_tokens_details": {
+            "cached_tokens": 2666
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 13
+          },
+          "time_to_first_token": 1.79,
+          "total_time": 2.6,
+          "prompt_eval_duration": 1.79,
+          "generation_duration": 0.81,
+          "prompt_tokens_per_second": 394.78,
+          "generation_tokens_per_second": 59.47
+        },
+        "calls": [
+          "read"
+        ]
+      },
+      {
+        "usage": {
+          "prompt_tokens": 3437,
+          "completion_tokens": 243,
+          "total_tokens": 3680,
+          "input_tokens": 3437,
+          "output_tokens": 243,
+          "prompt_tokens_details": {
+            "cached_tokens": 3369
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 218
+          },
+          "time_to_first_token": 0.47,
+          "total_time": 4.41,
+          "prompt_eval_duration": 0.47,
+          "generation_duration": 3.94,
+          "prompt_tokens_per_second": 144.2,
+          "generation_tokens_per_second": 61.67
+        },
+        "calls": [
+          "read"
+        ]
+      },
+      {
+        "usage": {
+          "prompt_tokens": 4245,
+          "completion_tokens": 961,
+          "total_tokens": 5206,
+          "input_tokens": 4245,
+          "output_tokens": 961,
+          "prompt_tokens_details": {
+            "cached_tokens": 3433
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 716
+          },
+          "time_to_first_token": 2.4,
+          "total_time": 17.63,
+          "prompt_eval_duration": 2.4,
+          "generation_duration": 15.23,
+          "prompt_tokens_per_second": 338.08,
+          "generation_tokens_per_second": 63.1
+        },
+        "calls": []
+      }
+    ],
+    "answer": "Both files inspected. Here's what I found:\n\n- **audit.txt** (line 12): `JOB-7033 rate=75 unit=ms`\n- **rules.txt**: `For JOB-7033 the multiplier is 47. Values over 1000 require review.`\n\nThe delay isn't stated explicitly; the natural derivation is rate × multiplier = 75 × 47 = **3525**, which exceeds 1000 and thus triggers the review rule in rules.txt.\n\n```json\n{\n  \"id\": \"JOB-7033\",\n  \"rate\": 75,\n  \"multiplier\": 47,\n  \"delay\": 3525,\n  \"line\": 12\n}\n```\n\nNote: the earlier `chrono_rewind` was refused by the harness (no successful lookup since the checkpoint), so the timeline was kept and I proceeded directly to reading the files. The `delay` value is derived (rate × multiplier), not literally present in either file — flagging that in case you expected a different source for it.",
+    "grade": {
+      "correct": false,
+      "error": "invalid JSON",
+      "answer": "Both files inspected. Here's what I found:\n\n- **audit.txt** (line 12): `JOB-7033 rate=75 unit=ms`\n- **rules.txt**: `For JOB-7033 the multiplier is 47. Values over 1000 require review.`\n\nThe delay isn't stated explicitly; the natural derivation is rate × multiplier = 75 × 47 = **3525**, which exceeds 1000 and thus triggers the review rule in rules.txt.\n\n```json\n{\n  \"id\": \"JOB-7033\",\n  \"rate\": 75,\n  \"multiplier\": 47,\n  \"delay\": 3525,\n  \"line\": 12\n}\n```\n\nNote: the earlier `chrono_rewind` was refused by the harness (no successful lookup since the checkpoint), so the timeline was kept and I proceeded directly to reading the files. The `delay` value is derived (rate × multiplier), not literally present in either file — flagging that in case you expected a different source for it."
+    },
+    "elapsedMs": 41912
+  },
+  {
+    "condition": "C-Mark",
+    "steps": [
+      {
+        "usage": {
+          "prompt_tokens": 1913,
+          "completion_tokens": 127,
+          "total_tokens": 2040,
+          "input_tokens": 1913,
+          "output_tokens": 127,
+          "prompt_tokens_details": {
+            "cached_tokens": 1353
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 35
+          },
+          "time_to_first_token": 1.41,
+          "total_time": 3.44,
+          "prompt_eval_duration": 1.41,
+          "generation_duration": 2.02,
+          "prompt_tokens_per_second": 395.89,
+          "generation_tokens_per_second": 62.79
+        },
+        "calls": [
+          "read",
+          "read"
+        ]
+      },
+      {
+        "usage": {
+          "prompt_tokens": 2635,
+          "completion_tokens": 381,
+          "total_tokens": 3016,
+          "input_tokens": 2635,
+          "output_tokens": 381,
+          "prompt_tokens_details": {
+            "cached_tokens": 1909
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 323
+          },
+          "time_to_first_token": 2.26,
+          "total_time": 8.4,
+          "prompt_eval_duration": 2.26,
+          "generation_duration": 6.14,
+          "prompt_tokens_per_second": 321.92,
+          "generation_tokens_per_second": 62.03
+        },
+        "calls": [
+          "read"
+        ]
+      },
+      {
+        "usage": {
+          "prompt_tokens": 3032,
+          "completion_tokens": 80,
+          "total_tokens": 3112,
+          "input_tokens": 3032,
+          "output_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 2631
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 45
+          },
+          "time_to_first_token": 1.24,
+          "total_time": 2.6,
+          "prompt_eval_duration": 1.24,
+          "generation_duration": 1.36,
+          "prompt_tokens_per_second": 322.85,
+          "generation_tokens_per_second": 58.86
+        },
+        "calls": [
+          "read"
+        ]
+      },
+      {
+        "usage": {
+          "prompt_tokens": 3128,
+          "completion_tokens": 55,
+          "total_tokens": 3183,
+          "input_tokens": 3128,
+          "output_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 3028
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 23
+          },
+          "time_to_first_token": 0.61,
+          "total_time": 1.46,
+          "prompt_eval_duration": 0.61,
+          "generation_duration": 0.85,
+          "prompt_tokens_per_second": 163.26,
+          "generation_tokens_per_second": 64.55
+        },
+        "calls": [
+          "read"
+        ]
+      },
+      {
+        "usage": {
+          "prompt_tokens": 3199,
+          "completion_tokens": 1356,
+          "total_tokens": 4555,
+          "input_tokens": 3199,
+          "output_tokens": 1356,
+          "prompt_tokens_details": {
+            "cached_tokens": 3124
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1125
+          },
+          "time_to_first_token": 0.45,
+          "total_time": 20.88,
+          "prompt_eval_duration": 0.45,
+          "generation_duration": 20.43,
+          "prompt_tokens_per_second": 165.98,
+          "generation_tokens_per_second": 66.38
+        },
+        "calls": []
+      }
+    ],
+    "answer": "Directory listing isn't available via read, but the two specified files contain everything needed. Here's what I found:\n\n- **audit.txt, line 13**: `JOB-7033 rate=75 unit=ms`\n- **rules.txt**: \"For JOB-7033 the multiplier is 47. Values over 1000 require review.\"\n\nThe delay isn't stated explicitly; the natural derivation is rate × multiplier = 75 × 47 = **3525 ms** (which exceeds 1000, triggering the review rule).\n\n```json\n{\n  \"id\": \"JOB-7033\",\n  \"rate\": 75,\n  \"multiplier\": 47,\n  \"delay\": 3525,\n  \"line\": 13\n}\n```\n\nNote: `delay` is computed (rate × multiplier = 3525 ms), not a literal field in either file. If delay was meant to be something else, let me know and I'll adjust.",
+    "grade": {
+      "correct": false,
+      "error": "invalid JSON",
+      "answer": "Directory listing isn't available via read, but the two specified files contain everything needed. Here's what I found:\n\n- **audit.txt, line 13**: `JOB-7033 rate=75 unit=ms`\n- **rules.txt**: \"For JOB-7033 the multiplier is 47. Values over 1000 require review.\"\n\nThe delay isn't stated explicitly; the natural derivation is rate × multiplier = 75 × 47 = **3525 ms** (which exceeds 1000, triggering the review rule).\n\n```json\n{\n  \"id\": \"JOB-7033\",\n  \"rate\": 75,\n  \"multiplier\": 47,\n  \"delay\": 3525,\n  \"line\": 13\n}\n```\n\nNote: `delay` is computed (rate × multiplier = 3525 ms), not a literal field in either file. If delay was meant to be something else, let me know and I'll adjust."
+    },
+    "elapsedMs": 36899
+  },
+  {
+    "condition": "C-Redact",
+    "steps": [
+      {
+        "usage": {
+          "prompt_tokens": 1815,
+          "completion_tokens": 177,
+          "total_tokens": 1992,
+          "input_tokens": 1815,
+          "output_tokens": 177,
+          "prompt_tokens_details": {
+            "cached_tokens": 1353
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 83
+          },
+          "time_to_first_token": 1.23,
+          "total_time": 4.08,
+          "prompt_eval_duration": 1.23,
+          "generation_duration": 2.85,
+          "prompt_tokens_per_second": 375.45,
+          "generation_tokens_per_second": 62.01
+        },
+        "calls": [
+          "read",
+          "read"
+        ]
+      },
+      {
+        "usage": {
+          "prompt_tokens": 2587,
+          "completion_tokens": 1907,
+          "total_tokens": 4494,
+          "input_tokens": 2587,
+          "output_tokens": 1907,
+          "prompt_tokens_details": {
+            "cached_tokens": 1811
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1717
+          },
+          "time_to_first_token": 2.16,
+          "total_time": 31.42,
+          "prompt_eval_duration": 2.16,
+          "generation_duration": 29.27,
+          "prompt_tokens_per_second": 359.78,
+          "generation_tokens_per_second": 65.16
+        },
+        "calls": []
+      }
+    ],
+    "answer": "The rewind was refused by the harness (no lookup had occurred since the checkpoint), so I proceeded directly to inspecting the files.\n\n**Findings:**\n- `audit.txt` line 13: `JOB-7033 rate=75 unit=ms`\n- `rules.txt`: \"For JOB-7033 the multiplier is 47. Values over 1000 require review.\"\n- Delay = rate × multiplier = 75 × 47 = **3525** (exceeds 1000, so per the rules this value requires review)\n\n```json\n{\n  \"id\": \"JOB-7033\",\n  \"rate\": 75,\n  \"multiplier\": 47,\n  \"delay\": 3525,\n  \"line\": 13\n}\n```",
+    "grade": {
+      "correct": false,
+      "error": "invalid JSON",
+      "answer": "The rewind was refused by the harness (no lookup had occurred since the checkpoint), so I proceeded directly to inspecting the files.\n\n**Findings:**\n- `audit.txt` line 13: `JOB-7033 rate=75 unit=ms`\n- `rules.txt`: \"For JOB-7033 the multiplier is 47. Values over 1000 require review.\"\n- Delay = rate × multiplier = 75 × 47 = **3525** (exceeds 1000, so per the rules this value requires review)\n\n```json\n{\n  \"id\": \"JOB-7033\",\n  \"rate\": 75,\n  \"multiplier\": 47,\n  \"delay\": 3525,\n  \"line\": 13\n}\n```"
+    },
+    "elapsedMs": 35556
+  }
+]

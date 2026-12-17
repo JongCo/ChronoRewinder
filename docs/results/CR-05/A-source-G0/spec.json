@@ -1,0 +1,13 @@
+{
+  "name": "A-source-G0",
+  "kind": "source",
+  "seed": 33,
+  "output": "docs/results/CR-05/A-source-G0",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "force": true,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": false,
+  "requireRead": true,
+  "delivery": "note"
+}

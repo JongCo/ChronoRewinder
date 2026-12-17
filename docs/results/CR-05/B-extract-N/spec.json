@@ -1,0 +1,13 @@
+{
+  "name": "B-extract-N",
+  "kind": "extract",
+  "seed": 31,
+  "output": "docs/results/CR-05/B-extract-N",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": false,
+  "force": false,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": false,
+  "requireRead": true
+}

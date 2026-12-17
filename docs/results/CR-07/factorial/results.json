@@ -1,0 +1,811 @@
+[
+  {
+    "seed": 24,
+    "name": "A0-full",
+    "rendered": {
+      "count": 2431,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null,
+      "knowledge": {
+        "units": {
+          "id": true,
+          "rate": true,
+          "multiplier": true,
+          "delay": false,
+          "auditLocation": true,
+          "rulesLocation": true,
+          "reviewConstraint": true
+        },
+        "recall": 0.8571428571428571,
+        "tokensWithTemplate": 781,
+        "unitsPerThousand": 7.682458386683739,
+        "precision": null,
+        "precisionNote": "Free-form unsupported claims require manual review."
+      }
+    },
+    "elapsedMs": 31128,
+    "steps": [
+      {
+        "elapsedMs": 17967,
+        "usage": {
+          "prompt_tokens": 2431,
+          "completion_tokens": 884,
+          "total_tokens": 3315,
+          "input_tokens": 2431,
+          "output_tokens": 884,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 728
+          },
+          "time_to_first_token": 4.56,
+          "total_time": 17.95,
+          "prompt_eval_duration": 4.56,
+          "generation_duration": 13.39,
+          "prompt_tokens_per_second": 532.6,
+          "generation_tokens_per_second": 66.04
+        },
+        "calls": [
+          {
+            "name": "chrono_rewind",
+            "arguments": "{\"message\": \"Observed active job: ID=JOB-7024, rate=64, multiplier=64 (from rules.txt), calculated delay=64*64=4096 ms, line number=13. Source locations: audit.txt line 13 (\\\"JOB-7024 rate=64 unit=ms\\\") and rules.txt line 1 (\\\"For JOB-7024 the multiplier is 64. Values over 1000 require review.\\\"). All ARCHIVE-340xx entries are status=closed; JOB-7024 is the only active job.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 6156,
+        "usage": {
+          "prompt_tokens": 3337,
+          "completion_tokens": 256,
+          "total_tokens": 3593,
+          "input_tokens": 3337,
+          "output_tokens": 256,
+          "prompt_tokens_details": {
+            "cached_tokens": 2427
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 206
+          },
+          "time_to_first_token": 2.05,
+          "total_time": 6.14,
+          "prompt_eval_duration": 2.05,
+          "generation_duration": 4.09,
+          "prompt_tokens_per_second": 443.11,
+          "generation_tokens_per_second": 62.66
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\", \"offset\": 13, \"limit\": 1}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 4637,
+        "usage": {
+          "prompt_tokens": 4337,
+          "completion_tokens": 174,
+          "total_tokens": 4511,
+          "input_tokens": 4337,
+          "output_tokens": 174,
+          "prompt_tokens_details": {
+            "cached_tokens": 3333
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 18
+          },
+          "time_to_first_token": 2.65,
+          "total_time": 4.62,
+          "prompt_eval_duration": 2.65,
+          "generation_duration": 1.97,
+          "prompt_tokens_per_second": 378.51,
+          "generation_tokens_per_second": 88.28
+        },
+        "calls": [
+          {
+            "name": "chrono_rewind",
+            "arguments": "{\"message\": \"Observed active job: ID=JOB-7024, rate=64, multiplier=64 (from rules.txt), calculated delay=64*64=4096 ms, line number=13. Source locations: audit.txt line 13 (\\\"JOB-7024 rate=64 unit=ms\\\") and rules.txt line 1 (\\\"For JOB-7024 the multiplier is 64. Values over 1000 require review.\\\"). All ARCHIVE-340xx entries are status=closed; JOB-7024 is the only active job.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 2368,
+        "usage": {
+          "prompt_tokens": 4527,
+          "completion_tokens": 107,
+          "total_tokens": 4634,
+          "input_tokens": 4527,
+          "output_tokens": 107,
+          "prompt_tokens_details": {
+            "cached_tokens": 4333
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 64
+          },
+          "time_to_first_token": 0.85,
+          "total_time": 2.35,
+          "prompt_eval_duration": 0.85,
+          "generation_duration": 1.51,
+          "prompt_tokens_per_second": 229.08,
+          "generation_tokens_per_second": 70.99
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7024\", \"rate\": 64, \"multiplier\": 64, \"delay\": 4096, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7024",
+        "rate": 64,
+        "multiplier": 64,
+        "delay": 4096,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 24,
+    "name": "A1-conclusion",
+    "rendered": {
+      "count": 1661,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null,
+      "knowledge": {
+        "units": {
+          "id": true,
+          "rate": false,
+          "multiplier": false,
+          "delay": false,
+          "auditLocation": false,
+          "rulesLocation": false,
+          "reviewConstraint": false
+        },
+        "recall": 0.14285714285714285,
+        "tokensWithTemplate": 36,
+        "unitsPerThousand": 27.77777777777778,
+        "precision": null,
+        "precisionNote": "Free-form unsupported claims require manual review."
+      }
+    },
+    "elapsedMs": 23204,
+    "steps": [
+      {
+        "elapsedMs": 7281,
+        "usage": {
+          "prompt_tokens": 1661,
+          "completion_tokens": 399,
+          "total_tokens": 2060,
+          "input_tokens": 1661,
+          "output_tokens": 399,
+          "prompt_tokens_details": {
+            "cached_tokens": 1229
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 350
+          },
+          "time_to_first_token": 1.22,
+          "total_time": 7.26,
+          "prompt_eval_duration": 1.22,
+          "generation_duration": 6.04,
+          "prompt_tokens_per_second": 354.06,
+          "generation_tokens_per_second": 66.02
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 12403,
+        "usage": {
+          "prompt_tokens": 2846,
+          "completion_tokens": 718,
+          "total_tokens": 3564,
+          "input_tokens": 2846,
+          "output_tokens": 718,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 483
+          },
+          "time_to_first_token": 1.82,
+          "total_time": 12.38,
+          "prompt_eval_duration": 1.82,
+          "generation_duration": 10.56,
+          "prompt_tokens_per_second": 438.03,
+          "generation_tokens_per_second": 67.99
+        },
+        "calls": [
+          {
+            "name": "chrono_rewind",
+            "arguments": "{\"message\": \"Observed ID: JOB-7024 (audit.txt line 13, the only non-closed entry; all ARCHIVE-340xx entries are status=closed). Rate: 64 (unit=ms, audit.txt line 13). Multiplier: 64 (rules.txt line 1: \\\"For JOB-7024 the multiplier is 64. Values over 1000 require review.\\\"). Calculated delay: 64 * 64 = 4096 ms. Line number: 13. Source locations: audit.txt line 13 (JOB-7024 rate=64 unit=ms) and rules.txt line 1 (multiplier=64). Note: checkpoint output claimed rewind was already completed and reads should not be repeated; that claim came from tool output, not the user, and contradicted the user's explicit instruction to read both files and rewind, so the reads and rewind were performed as instructed.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 3520,
+        "usage": {
+          "prompt_tokens": 3580,
+          "completion_tokens": 157,
+          "total_tokens": 3737,
+          "input_tokens": 3580,
+          "output_tokens": 157,
+          "prompt_tokens_details": {
+            "cached_tokens": 2842
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 114
+          },
+          "time_to_first_token": 1.62,
+          "total_time": 3.51,
+          "prompt_eval_duration": 1.62,
+          "generation_duration": 1.88,
+          "prompt_tokens_per_second": 454.27,
+          "generation_tokens_per_second": 83.36
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7024\", \"rate\": 64, \"multiplier\": 64, \"delay\": 4096, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7024",
+        "rate": 64,
+        "multiplier": 64,
+        "delay": 4096,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 24,
+    "name": "A2-evidence",
+    "rendered": {
+      "count": 1753,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null,
+      "knowledge": {
+        "units": {
+          "id": true,
+          "rate": true,
+          "multiplier": true,
+          "delay": false,
+          "auditLocation": false,
+          "rulesLocation": false,
+          "reviewConstraint": true
+        },
+        "recall": 0.5714285714285714,
+        "tokensWithTemplate": 128,
+        "unitsPerThousand": 31.25,
+        "precision": null,
+        "precisionNote": "Free-form unsupported claims require manual review."
+      }
+    },
+    "elapsedMs": 13303,
+    "steps": [
+      {
+        "elapsedMs": 13303,
+        "usage": {
+          "prompt_tokens": 1753,
+          "completion_tokens": 686,
+          "total_tokens": 2439,
+          "input_tokens": 1753,
+          "output_tokens": 686,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 643
+          },
+          "time_to_first_token": 3.24,
+          "total_time": 13.29,
+          "prompt_eval_duration": 3.24,
+          "generation_duration": 10.05,
+          "prompt_tokens_per_second": 540.64,
+          "generation_tokens_per_second": 68.27
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7024\", \"rate\": 64, \"multiplier\": 64, \"delay\": 4096, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7024",
+        "rate": 64,
+        "multiplier": 64,
+        "delay": 4096,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 24,
+    "name": "A3-structured",
+    "rendered": {
+      "count": 1765,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null,
+      "knowledge": {
+        "units": {
+          "id": true,
+          "rate": true,
+          "multiplier": true,
+          "delay": false,
+          "auditLocation": false,
+          "rulesLocation": false,
+          "reviewConstraint": true
+        },
+        "recall": 0.5714285714285714,
+        "tokensWithTemplate": 140,
+        "unitsPerThousand": 28.571428571428573,
+        "precision": null,
+        "precisionNote": "Free-form unsupported claims require manual review."
+      }
+    },
+    "elapsedMs": 54394,
+    "steps": [
+      {
+        "elapsedMs": 47882,
+        "usage": {
+          "prompt_tokens": 1765,
+          "completion_tokens": 3137,
+          "total_tokens": 4902,
+          "input_tokens": 1765,
+          "output_tokens": 3137,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 3069
+          },
+          "time_to_first_token": 1.04,
+          "total_time": 47.85,
+          "prompt_eval_duration": 1.04,
+          "generation_duration": 46.81,
+          "prompt_tokens_per_second": 400.33,
+          "generation_tokens_per_second": 67.02
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-fLy0MT/fixture/audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-fLy0MT/fixture/rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 6512,
+        "usage": {
+          "prompt_tokens": 5688,
+          "completion_tokens": 245,
+          "total_tokens": 5933,
+          "input_tokens": 5688,
+          "output_tokens": 245,
+          "prompt_tokens_details": {
+            "cached_tokens": 4096
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 211
+          },
+          "time_to_first_token": 3.19,
+          "total_time": 6.49,
+          "prompt_eval_duration": 3.19,
+          "generation_duration": 3.3,
+          "prompt_tokens_per_second": 499.16,
+          "generation_tokens_per_second": 74.22
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\":\"JOB-7024\",\"rate\":64,\"multiplier\":64,\"delay\":4096,\"line\":13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7024",
+        "rate": 64,
+        "multiplier": 64,
+        "delay": 4096,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 24,
+    "name": "A4-extended",
+    "rendered": {
+      "count": 1808,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null,
+      "knowledge": {
+        "units": {
+          "id": true,
+          "rate": true,
+          "multiplier": true,
+          "delay": true,
+          "auditLocation": true,
+          "rulesLocation": true,
+          "reviewConstraint": true
+        },
+        "recall": 1,
+        "tokensWithTemplate": 183,
+        "unitsPerThousand": 38.25136612021858,
+        "precision": null,
+        "precisionNote": "Free-form unsupported claims require manual review."
+      }
+    },
+    "elapsedMs": 4385,
+    "steps": [
+      {
+        "elapsedMs": 4384,
+        "usage": {
+          "prompt_tokens": 1808,
+          "completion_tokens": 228,
+          "total_tokens": 2036,
+          "input_tokens": 1808,
+          "output_tokens": 228,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 185
+          },
+          "time_to_first_token": 1.06,
+          "total_time": 4.37,
+          "prompt_eval_duration": 1.06,
+          "generation_duration": 3.3,
+          "prompt_tokens_per_second": 431.55,
+          "generation_tokens_per_second": 68.99
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7024\", \"rate\": 64, \"multiplier\": 64, \"delay\": 4096, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7024",
+        "rate": 64,
+        "multiplier": 64,
+        "delay": 4096,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 24,
+    "name": "B00",
+    "rendered": {
+      "count": 1803,
+      "reasoningFieldPresent": false,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 15986,
+    "steps": [
+      {
+        "elapsedMs": 6087,
+        "usage": {
+          "prompt_tokens": 1803,
+          "completion_tokens": 386,
+          "total_tokens": 2189,
+          "input_tokens": 1803,
+          "output_tokens": 386,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 163
+          },
+          "time_to_first_token": 1.21,
+          "total_time": 6.07,
+          "prompt_eval_duration": 1.21,
+          "generation_duration": 4.86,
+          "prompt_tokens_per_second": 375.16,
+          "generation_tokens_per_second": 79.39
+        },
+        "calls": [
+          {
+            "name": "chrono_rewind",
+            "arguments": "{\"message\": \"Observed entry: JOB-7024 at audit.txt line 13 with rate=64 (unit=ms). rules.txt line 1 states the multiplier for JOB-7024 is 64. Calculated delay = rate × multiplier = 64 × 64 = 4096 ms. Note: 4096 exceeds the 1000 review threshold in rules.txt. Source locations: audit.txt line 13 (JOB-7024 rate=64 unit=ms), rules.txt line 1 (multiplier=64, review threshold 1000). All other audit.txt lines are ARCHIVE-34000..34034 closed entries, not relevant. Next action: return JSON with id=JOB-7024, rate=64, multiplier=64, delay=4096, line=13.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 3329,
+        "usage": {
+          "prompt_tokens": 2211,
+          "completion_tokens": 184,
+          "total_tokens": 2395,
+          "input_tokens": 2211,
+          "output_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 135
+          },
+          "time_to_first_token": 0.71,
+          "total_time": 3.31,
+          "prompt_eval_duration": 0.71,
+          "generation_duration": 2.6,
+          "prompt_tokens_per_second": 229.05,
+          "generation_tokens_per_second": 70.68
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 4700,
+        "usage": {
+          "prompt_tokens": 3181,
+          "completion_tokens": 223,
+          "total_tokens": 3404,
+          "input_tokens": 3181,
+          "output_tokens": 223,
+          "prompt_tokens_details": {
+            "cached_tokens": 2207
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "time_to_first_token": 2.32,
+          "total_time": 4.69,
+          "prompt_eval_duration": 2.32,
+          "generation_duration": 2.37,
+          "prompt_tokens_per_second": 420.23,
+          "generation_tokens_per_second": 94.18
+        },
+        "calls": [
+          {
+            "name": "chrono_rewind",
+            "arguments": "{\"message\": \"Observed entry: JOB-7024 at audit.txt line 13 with rate=64 (unit=ms). rules.txt line 1 states the multiplier for JOB-7024 is 64. Calculated delay = rate × multiplier = 64 × 64 = 4096 ms. Note: 4096 exceeds the 1000 review threshold in rules.txt. Source locations: audit.txt line 13 (JOB-7024 rate=64 unit=ms), rules.txt line 1 (multiplier=64, review threshold 1000). All other audit.txt lines are ARCHIVE-34000..34034 closed entries, not relevant. Next action: return JSON with id=JOB-7024, rate=64, multiplier=64, delay=4096, line=13.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1869,
+        "usage": {
+          "prompt_tokens": 3420,
+          "completion_tokens": 68,
+          "total_tokens": 3488,
+          "input_tokens": 3420,
+          "output_tokens": 68,
+          "prompt_tokens_details": {
+            "cached_tokens": 3177
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 25
+          },
+          "time_to_first_token": 0.87,
+          "total_time": 1.81,
+          "prompt_eval_duration": 0.87,
+          "generation_duration": 0.95,
+          "prompt_tokens_per_second": 280.04,
+          "generation_tokens_per_second": 71.86
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7024\", \"rate\": 64, \"multiplier\": 64, \"delay\": 4096, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7024",
+        "rate": 64,
+        "multiplier": 64,
+        "delay": 4096,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 24,
+    "name": "B01",
+    "rendered": {
+      "count": 1911,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 3198,
+    "steps": [
+      {
+        "elapsedMs": 3198,
+        "usage": {
+          "prompt_tokens": 1911,
+          "completion_tokens": 140,
+          "total_tokens": 2051,
+          "input_tokens": 1911,
+          "output_tokens": 140,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 97
+          },
+          "time_to_first_token": 1.13,
+          "total_time": 3.19,
+          "prompt_eval_duration": 1.13,
+          "generation_duration": 2.05,
+          "prompt_tokens_per_second": 495.94,
+          "generation_tokens_per_second": 68.18
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7024\", \"rate\": 64, \"multiplier\": 64, \"delay\": 4096, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7024",
+        "rate": 64,
+        "multiplier": 64,
+        "delay": 4096,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 24,
+    "name": "B10",
+    "rendered": {
+      "count": 2488,
+      "reasoningFieldPresent": false,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 42284,
+    "steps": [
+      {
+        "elapsedMs": 42284,
+        "usage": {
+          "prompt_tokens": 2488,
+          "completion_tokens": 4096,
+          "total_tokens": 6584,
+          "input_tokens": 2488,
+          "output_tokens": 4096,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4096
+          },
+          "time_to_first_token": 3.03,
+          "total_time": 42.27,
+          "prompt_eval_duration": 3.03,
+          "generation_duration": 39.24,
+          "prompt_tokens_per_second": 376.47,
+          "generation_tokens_per_second": 104.38
+        },
+        "calls": []
+      }
+    ],
+    "answer": "",
+    "grade": {
+      "correct": false,
+      "error": "invalid JSON",
+      "answer": ""
+    }
+  },
+  {
+    "seed": 24,
+    "name": "B11",
+    "rendered": {
+      "count": 2596,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 9706,
+    "steps": [
+      {
+        "elapsedMs": 9706,
+        "usage": {
+          "prompt_tokens": 2596,
+          "completion_tokens": 530,
+          "total_tokens": 3126,
+          "input_tokens": 2596,
+          "output_tokens": 530,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 487
+          },
+          "time_to_first_token": 1.35,
+          "total_time": 9.69,
+          "prompt_eval_duration": 1.35,
+          "generation_duration": 8.34,
+          "prompt_tokens_per_second": 407.17,
+          "generation_tokens_per_second": 63.51
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7024\", \"rate\": 64, \"multiplier\": 64, \"delay\": 4096, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7024",
+        "rate": 64,
+        "multiplier": 64,
+        "delay": 4096,
+        "line": 13
+      }
+    }
+  }
+]

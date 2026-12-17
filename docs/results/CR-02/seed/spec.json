@@ -1,0 +1,13 @@
+{
+  "name": "seed",
+  "kind": "source",
+  "seed": 19,
+  "output": "docs/results/CR-02/seed",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "force": true,
+  "pluginRoot": ".lab/variants/static",
+  "requireRead": true,
+  "review": true,
+  "delivery": "receipt"
+}

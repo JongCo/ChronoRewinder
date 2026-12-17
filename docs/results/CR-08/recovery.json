@@ -1,0 +1,8 @@
+{
+  "recovered": [
+    "stable-baseline",
+    "baseline",
+    "note"
+  ],
+  "reason": "Initial runs aborted before first completed turn. One retry uses a buffered SSE relay and longer request timeout. Original data retained."
+}

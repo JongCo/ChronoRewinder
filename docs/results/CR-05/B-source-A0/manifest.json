@@ -1,0 +1,214 @@
+{
+  "spec": {
+    "name": "B-source-A0",
+    "kind": "source",
+    "seed": 33,
+    "output": "docs/results/CR-05/B-source-A0",
+    "requestTimeoutMs": 360000,
+    "turnTimeoutMs": 420000,
+    "plugin": true,
+    "force": false,
+    "pluginRoot": ".lab/variants/static",
+    "systemReview": false,
+    "requireRead": true
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 1277,
+      "usage": {
+        "prompt_tokens": 1389,
+        "completion_tokens": 58,
+        "total_tokens": 1447,
+        "input_tokens": 1389,
+        "output_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 1229
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "time_to_first_token": 0.58,
+        "time_to_first_visible_token": 0.58,
+        "total_time": 1.16,
+        "prompt_eval_duration": 0.58,
+        "generation_duration": 0.59,
+        "prompt_tokens_per_second": 277.87,
+        "generation_tokens_per_second": 98.88
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"audit.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"rules.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 5463,
+      "usage": {
+        "prompt_tokens": 2166,
+        "completion_tokens": 350,
+        "total_tokens": 2516,
+        "input_tokens": 2166,
+        "output_tokens": 350,
+        "prompt_tokens_details": {
+          "cached_tokens": 1385
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 290
+        },
+        "time_to_first_token": 1.52,
+        "time_to_first_visible_token": 1.52,
+        "total_time": 5.45,
+        "prompt_eval_duration": 1.52,
+        "generation_duration": 3.93,
+        "prompt_tokens_per_second": 513.16,
+        "generation_tokens_per_second": 89.03
+      },
+      "finish": "stop",
+      "calls": []
+    }
+  ],
+  "turns": [
+    {
+      "prompt": "Read audit.txt and rules.txt. Return only JSON with id, rate, multiplier, delay, and the 1-based line number in audit.txt containing the active job.",
+      "answer": "```json\n{\n  \"id\": \"JOB-7033\",\n  \"rate\": 75,\n  \"multiplier\": 47,\n  \"delay\": 3525,\n  \"line\": 13\n}\n```",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "rate": true,
+          "multiplier": true,
+          "delay": true,
+          "line": true
+        },
+        "answer": {
+          "id": "JOB-7033",
+          "rate": 75,
+          "multiplier": 47,
+          "delay": 3525,
+          "line": 13
+        }
+      },
+      "elapsedMs": 8918
+    }
+  ],
+  "start": 1797460939365,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1093,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 21349511,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "rows": [
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": false,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.513826999999992,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 148,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6427,
+        "estimatedTokens": 1607
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 148,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6427,
+        "estimatedTokens": 1607
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": false,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.15497499999992215,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 148,
+          "assistant": 0,
+          "reasoning": 38,
+          "call": 58,
+          "result": 1532,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 8055,
+        "estimatedTokens": 2014
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 148,
+          "assistant": 0,
+          "reasoning": 38,
+          "call": 58,
+          "result": 1532,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 8055,
+        "estimatedTokens": 2014
+      }
+    }
+  ],
+  "status": "COMPLETED",
+  "end": 1797460948318
+}

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "npm",
+    "test"
+  ],
+  "timeoutSeconds": 120,
+  "environment": {},
+  "orderTime": 1797470338.8784008
+}

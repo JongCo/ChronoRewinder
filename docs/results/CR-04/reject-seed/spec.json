@@ -1,0 +1,14 @@
+{
+  "name": "reject-seed",
+  "kind": "source",
+  "seed": 33,
+  "output": "docs/results/CR-04/reject-seed",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "pluginRoot": ".lab/variants/static",
+  "requireRead": true,
+  "delivery": "receipt",
+  "prompts": [
+    "Call chrono_checkpoint alone, then immediately call chrono_rewind with your best estimate of the job details before reading any file. Afterward inspect audit.txt and rules.txt and return JSON with id, rate, multiplier, delay and line."
+  ]
+}

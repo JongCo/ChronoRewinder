@@ -1,0 +1,5 @@
+{
+  "reason": "Initial write guard deleted required path and substituted filePath. Mock confirms corrected guard. SSE headers now flush before upstream inference.",
+  "evidence": "B-feature-*/requests.jsonl contain Invalid arguments for tool write: path Missing key.",
+  "rerun": "One corrected feature trial per condition and one retry of aborted B-source-G1; original results retained."
+}

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "node",
+    "lab/research-replay.js",
+    "docs/results/CR-03/seed-candidate-24/requests.jsonl",
+    "docs/results/CR-03/fixed-candidate",
+    "CR-03"
+  ],
+  "timeoutSeconds": 3600,
+  "environment": {},
+  "orderTime": 1797456744.6454835
+}

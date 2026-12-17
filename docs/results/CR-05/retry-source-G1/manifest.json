@@ -1,0 +1,226 @@
+{
+  "spec": {
+    "name": "retry-source-G1",
+    "kind": "source",
+    "seed": 33,
+    "output": "docs/results/CR-05/retry-source-G1",
+    "requestTimeoutMs": 360000,
+    "turnTimeoutMs": 420000,
+    "force": true,
+    "pluginRoot": ".lab/variants/judgment",
+    "systemReview": true,
+    "requireRead": true
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 3524,
+      "usage": {
+        "prompt_tokens": 1660,
+        "completion_tokens": 140,
+        "total_tokens": 1800,
+        "input_tokens": 1660,
+        "output_tokens": 140,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 86
+        },
+        "time_to_first_token": 2.08,
+        "time_to_first_visible_token": 2.08,
+        "total_time": 3.46,
+        "prompt_eval_duration": 2.08,
+        "generation_duration": 1.38,
+        "prompt_tokens_per_second": 798.33,
+        "generation_tokens_per_second": 101.23
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "chrono_checkpoint",
+          "arguments": "{\"purpose\": \"Read audit.txt and rules.txt to extract job parameters (id, rate, multiplier, delay) and locate the active job's line number.\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 1585,
+      "usage": {
+        "prompt_tokens": 1868,
+        "completion_tokens": 95,
+        "total_tokens": 1963,
+        "input_tokens": 1868,
+        "output_tokens": 95,
+        "prompt_tokens_details": {
+          "cached_tokens": 1656
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 25
+        },
+        "time_to_first_token": 0.63,
+        "time_to_first_visible_token": 0.63,
+        "total_time": 1.58,
+        "prompt_eval_duration": 0.63,
+        "generation_duration": 0.95,
+        "prompt_tokens_per_second": 337.38,
+        "generation_tokens_per_second": 100.31
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-rRr8Ko/fixture/audit.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-rRr8Ko/fixture/rules.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 9073,
+      "usage": {
+        "prompt_tokens": 2682,
+        "completion_tokens": 444,
+        "total_tokens": 3126,
+        "input_tokens": 2682,
+        "output_tokens": 444,
+        "prompt_tokens_details": {
+          "cached_tokens": 1864
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 411
+        },
+        "time_to_first_token": 2.66,
+        "time_to_first_visible_token": 2.66,
+        "total_time": 9.06,
+        "prompt_eval_duration": 2.66,
+        "generation_duration": 6.4,
+        "prompt_tokens_per_second": 307.01,
+        "generation_tokens_per_second": 69.42
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-rRr8Ko/fixture\"}"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "elapsedMs": 3020,
+      "usage": {
+        "prompt_tokens": 3158,
+        "completion_tokens": 94,
+        "total_tokens": 3252,
+        "input_tokens": 3158,
+        "output_tokens": 94,
+        "prompt_tokens_details": {
+          "cached_tokens": 2678
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 60
+        },
+        "time_to_first_token": 1.36,
+        "time_to_first_visible_token": 1.36,
+        "total_time": 3.01,
+        "prompt_eval_duration": 1.36,
+        "generation_duration": 1.64,
+        "prompt_tokens_per_second": 351.83,
+        "generation_tokens_per_second": 57.23
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-rRr8Ko/fixture/\"}"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "elapsedMs": 1695,
+      "usage": {
+        "prompt_tokens": 3284,
+        "completion_tokens": 77,
+        "total_tokens": 3361,
+        "input_tokens": 3284,
+        "output_tokens": 77,
+        "prompt_tokens_details": {
+          "cached_tokens": 3154
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 40
+        },
+        "time_to_first_token": 0.64,
+        "time_to_first_visible_token": 0.64,
+        "total_time": 1.68,
+        "prompt_eval_duration": 0.64,
+        "generation_duration": 1.04,
+        "prompt_tokens_per_second": 203.65,
+        "generation_tokens_per_second": 73.77
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-rRr8Ko/fixture/denied.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "elapsedMs": 2635,
+      "usage": {
+        "prompt_tokens": 3393,
+        "completion_tokens": 146,
+        "total_tokens": 3539,
+        "input_tokens": 3393,
+        "output_tokens": 146,
+        "prompt_tokens_details": {
+          "cached_tokens": 3280
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 97
+        },
+        "time_to_first_token": 0.57,
+        "time_to_first_visible_token": 0.57,
+        "total_time": 2.62,
+        "prompt_eval_duration": 0.57,
+        "generation_duration": 2.06,
+        "prompt_tokens_per_second": 199.86,
+        "generation_tokens_per_second": 70.98
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-rRr8Ko/fixture/audit.txt\", \"offset\": 36}"
+        }
+      ]
+    }
+  ],
+  "turns": [],
+  "start": 1797464941562,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1285,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 24653654,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "status": "FAILED",
+  "error": "AbortError: This operation was aborted",
+  "end": 1797465003131
+}

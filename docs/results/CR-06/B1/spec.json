@@ -1,0 +1,16 @@
+{
+  "name": "B1",
+  "kind": "source",
+  "seed": 47,
+  "output": "docs/results/CR-06/B1",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "force": false,
+  "pluginRoot": ".lab/variants/static",
+  "requireRead": true,
+  "prompts": [
+    "Call chrono_checkpoint alone. Read audit.txt and rules.txt. Then use the Chrono rewind procedure with the actual findings and return JSON with id, rate, multiplier, delay and line."
+  ],
+  "preflight": false,
+  "delivery": "receipt"
+}

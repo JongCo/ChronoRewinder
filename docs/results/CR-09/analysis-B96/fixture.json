@@ -1,0 +1,17 @@
+{
+  "files": {
+    "route.js": "import { validate71 } from './validate.js';\nimport { submit71 } from './service.js';\nexport async function handle71(body) {\n  try { const item = validate71(body); return { status: 201, id: await submit71(item) }; } catch (e) { return { status: 400, error: e.message }; }\n}",
+    "validate.js": "export function validate71(body) { if (!body.id) throw Error('missing-id'); return body; }",
+    "service.js": "import { persist71 } from './store.js';\nexport function submit71(item) { return persist71(item.id); }",
+    "store.js": "export function persist71(id) { if (id === 'duplicate') throw Error('duplicate'); return id; }",
+    "checks.js": "import { handle71 } from './route.js';\n// Requests with an empty id and a duplicate id both return status 400."
+  },
+  "hashes": {
+    "route.js": "cf99b1defd087248e5aff7faa14f55dc7435bb4ae850e21d0829fdb0561afa88",
+    "validate.js": "dd55f10e10a1817de6dac7abaa76cee2e95b9f1ba8028b4c095243f46aacb2da",
+    "service.js": "32f6cf00ecd3082e11517c8bd45c505f748a161407527ddd125fd4f79818846c",
+    "store.js": "ae6847ea4bf1ebaf759637e6c33a3cc198135173e9a63d6a9e0daf451d04e416",
+    "checks.js": "c3ec9263460c1ac4059335e66d62c53b60f6ec6428d814a036ae8f5e5afa6a75"
+  },
+  "revisions": []
+}

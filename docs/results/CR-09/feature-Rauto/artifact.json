@@ -1,0 +1,179 @@
+{
+  "correct": true,
+  "checks": [
+    {
+      "x": -21,
+      "factor": 3,
+      "offset": 8,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "x": -2,
+      "factor": 3,
+      "offset": 8,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "x": -1,
+      "factor": 3,
+      "offset": 8,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "x": 0,
+      "factor": 3,
+      "offset": 8,
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "x": 1,
+      "factor": 3,
+      "offset": 8,
+      "actual": 11,
+      "expected": 11
+    },
+    {
+      "x": 2,
+      "factor": 3,
+      "offset": 8,
+      "actual": 14,
+      "expected": 14
+    },
+    {
+      "x": 17,
+      "factor": 3,
+      "offset": 8,
+      "actual": 59,
+      "expected": 59
+    },
+    {
+      "x": 100,
+      "factor": 3,
+      "offset": 8,
+      "actual": 308,
+      "expected": 308
+    },
+    {
+      "x": -21,
+      "factor": 3,
+      "offset": 8,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "x": -2,
+      "factor": 3,
+      "offset": 8,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "x": -1,
+      "factor": 3,
+      "offset": 8,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "x": 0,
+      "factor": 3,
+      "offset": 8,
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "x": 1,
+      "factor": 3,
+      "offset": 8,
+      "actual": 11,
+      "expected": 11
+    },
+    {
+      "x": 2,
+      "factor": 3,
+      "offset": 8,
+      "actual": 14,
+      "expected": 14
+    },
+    {
+      "x": 17,
+      "factor": 3,
+      "offset": 8,
+      "actual": 59,
+      "expected": 59
+    },
+    {
+      "x": 100,
+      "factor": 3,
+      "offset": 8,
+      "actual": 308,
+      "expected": 308
+    },
+    {
+      "x": -21,
+      "factor": 7,
+      "offset": 2,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "x": -2,
+      "factor": 7,
+      "offset": 2,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "x": -1,
+      "factor": 7,
+      "offset": 2,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "x": 0,
+      "factor": 7,
+      "offset": 2,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "x": 1,
+      "factor": 7,
+      "offset": 2,
+      "actual": 9,
+      "expected": 9
+    },
+    {
+      "x": 2,
+      "factor": 7,
+      "offset": 2,
+      "actual": 16,
+      "expected": 16
+    },
+    {
+      "x": 17,
+      "factor": 7,
+      "offset": 2,
+      "actual": 121,
+      "expected": 121
+    },
+    {
+      "x": 100,
+      "factor": 7,
+      "offset": 2,
+      "actual": 702,
+      "expected": 702
+    }
+  ],
+  "source": "import { factor } from './rates.js';\nimport { offset } from './policy.js';\nexport const calculate = x => x < 0 ? 0 : x * factor + offset;",
+  "publicTests": {
+    "exitCode": 0,
+    "stdout": "✔ public positive case (0.683489ms)\n✔ public negative case (0.113576ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 68.913716\n",
+    "stderr": ""
+  }
+}

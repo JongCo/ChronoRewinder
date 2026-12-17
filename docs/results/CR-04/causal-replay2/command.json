@@ -1,0 +1,12 @@
+{
+  "command": [
+    "node",
+    "lab/research-replay.js",
+    "docs/results/CR-04/seed2/requests.jsonl",
+    "docs/results/CR-04/causal-replay2",
+    "CR-04"
+  ],
+  "timeoutSeconds": 3600,
+  "environment": {},
+  "orderTime": 1797457295.5166788
+}

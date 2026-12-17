@@ -1,0 +1,22 @@
+{
+  "id": "20261216T222656Z-B-Fresh",
+  "chapter": "CR-04",
+  "context": 96000,
+  "buffer": 16000,
+  "command": [
+    "node",
+    "lab/live.js",
+    "--pipeline",
+    "--xhigh",
+    "--receipt",
+    "--guard",
+    "directed"
+  ],
+  "order": "1,2,3,4,5,6",
+  "fresh": true,
+  "secondsLimit": 1800,
+  "startUnix": 1797460016.8313227,
+  "status": "COMPLETED",
+  "endUnix": 1797460508.3824098,
+  "exitCode": 0
+}

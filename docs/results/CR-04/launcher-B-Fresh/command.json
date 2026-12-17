@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "lab/research-trial.py",
+    "CR-04",
+    "B-Fresh",
+    "--fresh",
+    "--capture",
+    "--mode",
+    "directed",
+    "--seconds",
+    "1800"
+  ],
+  "timeoutSeconds": 1900,
+  "environment": {
+    "CHRONO_PLUGIN_ROOT": ".lab/variants/static"
+  },
+  "orderTime": 1797460016.7766466
+}

@@ -1,0 +1,13 @@
+{
+  "name": "B-long-G1",
+  "kind": "long",
+  "seed": 32,
+  "output": "docs/results/CR-05/B-long-G1",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": true,
+  "force": true,
+  "pluginRoot": ".lab/variants/judgment",
+  "systemReview": true,
+  "requireRead": true
+}

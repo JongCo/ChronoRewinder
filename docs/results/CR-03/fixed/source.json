@@ -1,0 +1,11 @@
+{
+  "capture": "docs/results/CR-03/seed/requests.jsonl",
+  "postIndex": 3,
+  "M": "Observed ID: JOB-7023 (audit.txt line 13, rate=47 unit=ms). Multiplier: 51 (rules.txt line 1). Calculated delay: 47 * 51 = 2407 ms. Source locations: audit.txt line 13 (JOB-7023 entry), rules.txt line 1 (multiplier rule). Note: 2407 > 1000, so per rules.txt this value requires review.",
+  "sha256": "102ccf916add6156c3ba8b3d36405f0489e24960be45457c4a16ecb37f691192",
+  "actualReads": [
+    "{\"path\":\"audit.txt\"}",
+    "{\"path\":\"rules.txt\"}"
+  ],
+  "note": "Projected API replay, synthetic follow-up tool execution; source is an actual captured OpenCode request."
+}

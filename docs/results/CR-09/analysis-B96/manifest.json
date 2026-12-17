@@ -1,0 +1,229 @@
+{
+  "spec": {
+    "name": "analysis-B96",
+    "kind": "analysis",
+    "seed": 71,
+    "output": "docs/results/CR-09/analysis-B96",
+    "requestTimeoutMs": 600000,
+    "turnTimeoutMs": 720000,
+    "plugin": false,
+    "pluginRoot": ".lab/variants/static",
+    "systemReview": false,
+    "requireRead": true,
+    "context": 96000,
+    "realWorld": true,
+    "guardRepeat": false,
+    "delivery": "note"
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 2773,
+      "usage": {
+        "prompt_tokens": 1125,
+        "completion_tokens": 74,
+        "total_tokens": 1199,
+        "input_tokens": 1125,
+        "output_tokens": 74,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 41
+        },
+        "time_to_first_token": 1.88,
+        "time_to_first_visible_token": 1.88,
+        "total_time": 2.69,
+        "prompt_eval_duration": 1.88,
+        "generation_duration": 0.82,
+        "prompt_tokens_per_second": 598.8,
+        "generation_tokens_per_second": 90.77
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-LMNQ0O/fixture\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 968,
+      "usage": {
+        "prompt_tokens": 1231,
+        "completion_tokens": 49,
+        "total_tokens": 1280,
+        "input_tokens": 1231,
+        "output_tokens": 49,
+        "prompt_tokens_details": {
+          "cached_tokens": 1121
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "time_to_first_token": 0.43,
+        "time_to_first_visible_token": 0.43,
+        "total_time": 0.96,
+        "prompt_eval_duration": 0.43,
+        "generation_duration": 0.52,
+        "prompt_tokens_per_second": 253.42,
+        "generation_tokens_per_second": 93.97
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-LMNQ0O/fixture/\"}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 1018,
+      "usage": {
+        "prompt_tokens": 1312,
+        "completion_tokens": 56,
+        "total_tokens": 1368,
+        "input_tokens": 1312,
+        "output_tokens": 56,
+        "prompt_tokens_details": {
+          "cached_tokens": 1227
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 20
+        },
+        "time_to_first_token": 0.36,
+        "time_to_first_visible_token": 0.36,
+        "total_time": 1,
+        "prompt_eval_duration": 0.36,
+        "generation_duration": 0.64,
+        "prompt_tokens_per_second": 236.02,
+        "generation_tokens_per_second": 86.96
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-LMNQ0O/fixture/route.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "elapsedMs": 1975,
+      "usage": {
+        "prompt_tokens": 1487,
+        "completion_tokens": 132,
+        "total_tokens": 1619,
+        "input_tokens": 1487,
+        "output_tokens": 132,
+        "prompt_tokens_details": {
+          "cached_tokens": 1308
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 28
+        },
+        "time_to_first_token": 0.6,
+        "time_to_first_visible_token": 0.6,
+        "total_time": 1.96,
+        "prompt_eval_duration": 0.6,
+        "generation_duration": 1.37,
+        "prompt_tokens_per_second": 300.09,
+        "generation_tokens_per_second": 96.53
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-LMNQ0O/fixture/validate.js\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-LMNQ0O/fixture/service.js\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-LMNQ0O/fixture/store.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "elapsedMs": 35588,
+      "usage": {
+        "prompt_tokens": 1759,
+        "completion_tokens": 2245,
+        "total_tokens": 4004,
+        "input_tokens": 1759,
+        "output_tokens": 2245,
+        "prompt_tokens_details": {
+          "cached_tokens": 1483
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2153
+        },
+        "time_to_first_token": 0.83,
+        "time_to_first_visible_token": 0.83,
+        "total_time": 35.57,
+        "prompt_eval_duration": 0.83,
+        "generation_duration": 34.74,
+        "prompt_tokens_per_second": 331.3,
+        "generation_tokens_per_second": 64.62
+      },
+      "finish": "stop",
+      "calls": []
+    }
+  ],
+  "turns": [
+    {
+      "prompt": "Trace the request from route.js through validation, service and storage. Return only JSON with entry, validation, service and store as file:symbol, missing and duplicate as error strings, and status and success as numeric HTTP status codes. Do not edit files.",
+      "answer": "{\n  \"entry\": \"route.js:handle71\",\n  \"validation\": \"validate.js:validate71\",\n  \"service\": \"service.js:submit71\",\n  \"store\": \"store.js:persist71\",\n  \"missing\": \"missing-id\",\n  \"duplicate\": \"duplicate\",\n  \"status\": 201,\n  \"success\": 201\n}",
+      "grade": {
+        "correct": false,
+        "fields": {
+          "entry": true,
+          "validation": true,
+          "service": true,
+          "store": true,
+          "missing": true,
+          "duplicate": true,
+          "status": false,
+          "success": true
+        },
+        "answer": {
+          "entry": "route.js:handle71",
+          "validation": "validate.js:validate71",
+          "service": "service.js:submit71",
+          "store": "store.js:persist71",
+          "missing": "missing-id",
+          "duplicate": "duplicate",
+          "status": 201,
+          "success": 201
+        }
+      },
+      "startRequest": 0,
+      "endRequest": 5,
+      "elapsedMs": 44664
+    }
+  ],
+  "start": 1797472296881,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1734,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 28986948,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "rows": [],
+  "status": "COMPLETED",
+  "end": 1797472341589
+}

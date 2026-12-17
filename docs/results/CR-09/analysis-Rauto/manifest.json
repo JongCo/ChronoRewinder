@@ -1,0 +1,533 @@
+{
+  "spec": {
+    "name": "analysis-Rauto",
+    "kind": "analysis",
+    "seed": 71,
+    "output": "docs/results/CR-09/analysis-Rauto",
+    "requestTimeoutMs": 600000,
+    "turnTimeoutMs": 720000,
+    "plugin": true,
+    "pluginRoot": ".lab/variants/static",
+    "systemReview": true,
+    "requireRead": true,
+    "context": 96000,
+    "realWorld": true,
+    "guardRepeat": true,
+    "delivery": "note"
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 2115,
+      "usage": {
+        "prompt_tokens": 1654,
+        "completion_tokens": 83,
+        "total_tokens": 1737,
+        "input_tokens": 1654,
+        "output_tokens": 83,
+        "prompt_tokens_details": {
+          "cached_tokens": 1229
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 51
+        },
+        "time_to_first_token": 0.99,
+        "time_to_first_visible_token": 0.99,
+        "total_time": 1.99,
+        "prompt_eval_duration": 0.99,
+        "generation_duration": 1,
+        "prompt_tokens_per_second": 431.45,
+        "generation_tokens_per_second": 82.78
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-Umdsk8/fixture\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 1277,
+      "usage": {
+        "prompt_tokens": 1769,
+        "completion_tokens": 70,
+        "total_tokens": 1839,
+        "input_tokens": 1769,
+        "output_tokens": 70,
+        "prompt_tokens_details": {
+          "cached_tokens": 1650
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 37
+        },
+        "time_to_first_token": 0.45,
+        "time_to_first_visible_token": 0.45,
+        "total_time": 1.26,
+        "prompt_eval_duration": 0.45,
+        "generation_duration": 0.81,
+        "prompt_tokens_per_second": 262.06,
+        "generation_tokens_per_second": 86.51
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-Umdsk8/fixture/\"}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 1197,
+      "usage": {
+        "prompt_tokens": 1871,
+        "completion_tokens": 66,
+        "total_tokens": 1937,
+        "input_tokens": 1871,
+        "output_tokens": 66,
+        "prompt_tokens_details": {
+          "cached_tokens": 1765
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "time_to_first_token": 0.43,
+        "time_to_first_visible_token": 0.43,
+        "total_time": 1.18,
+        "prompt_eval_duration": 0.43,
+        "generation_duration": 0.75,
+        "prompt_tokens_per_second": 248.08,
+        "generation_tokens_per_second": 87.47
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-Umdsk8/fixture/route.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "elapsedMs": 1960,
+      "usage": {
+        "prompt_tokens": 2056,
+        "completion_tokens": 97,
+        "total_tokens": 2153,
+        "input_tokens": 2056,
+        "output_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 1867
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 29
+        },
+        "time_to_first_token": 0.89,
+        "time_to_first_visible_token": 0.89,
+        "total_time": 1.95,
+        "prompt_eval_duration": 0.89,
+        "generation_duration": 1.06,
+        "prompt_tokens_per_second": 213.07,
+        "generation_tokens_per_second": 91.6
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-Umdsk8/fixture/validate.js\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-Umdsk8/fixture/service.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "elapsedMs": 1185,
+      "usage": {
+        "prompt_tokens": 2250,
+        "completion_tokens": 42,
+        "total_tokens": 2292,
+        "input_tokens": 2250,
+        "output_tokens": 42,
+        "prompt_tokens_details": {
+          "cached_tokens": 2052
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8
+        },
+        "time_to_first_token": 0.68,
+        "time_to_first_visible_token": 0.68,
+        "total_time": 1.17,
+        "prompt_eval_duration": 0.68,
+        "generation_duration": 0.5,
+        "prompt_tokens_per_second": 292.78,
+        "generation_tokens_per_second": 84.71
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-Umdsk8/fixture/store.js\"}"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "elapsedMs": 16262,
+      "usage": {
+        "prompt_tokens": 2341,
+        "completion_tokens": 1052,
+        "total_tokens": 3393,
+        "input_tokens": 2341,
+        "output_tokens": 1052,
+        "prompt_tokens_details": {
+          "cached_tokens": 2246
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 955
+        },
+        "time_to_first_token": 0.5,
+        "time_to_first_visible_token": 0.5,
+        "total_time": 16.25,
+        "prompt_eval_duration": 0.5,
+        "generation_duration": 15.75,
+        "prompt_tokens_per_second": 189.58,
+        "generation_tokens_per_second": 66.8
+      },
+      "finish": "stop",
+      "calls": []
+    }
+  ],
+  "turns": [
+    {
+      "prompt": "Trace the request from route.js through validation, service and storage. Return only JSON with entry, validation, service and store as file:symbol, missing and duplicate as error strings, and status and success as numeric HTTP status codes. Do not edit files.",
+      "answer": "```json\n{\n  \"entry\": \"route.js:handle71\",\n  \"validation\": \"validate.js:validate71\",\n  \"service\": \"service.js:submit71\",\n  \"store\": \"store.js:persist71\",\n  \"missing\": \"missing-id\",\n  \"duplicate\": \"duplicate\",\n  \"status\": 400,\n  \"success\": 201\n}\n```",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "entry": true,
+          "validation": true,
+          "service": true,
+          "store": true,
+          "missing": true,
+          "duplicate": true,
+          "status": true,
+          "success": true
+        },
+        "answer": {
+          "entry": "route.js:handle71",
+          "validation": "validate.js:validate71",
+          "service": "service.js:submit71",
+          "store": "store.js:persist71",
+          "missing": "missing-id",
+          "duplicate": "duplicate",
+          "status": 400,
+          "success": 201
+        }
+      },
+      "startRequest": 0,
+      "endRequest": 6,
+      "elapsedMs": 26412
+    }
+  ],
+  "start": 1797472367786,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1745,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 28998935,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "rows": [
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.6452770000000783,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6538,
+        "estimatedTokens": 1635
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6538,
+        "estimatedTokens": 1635
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.1978659999995216,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 268,
+          "call": 46,
+          "result": 112,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6964,
+        "estimatedTokens": 1741
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 268,
+          "call": 46,
+          "result": 112,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6964,
+        "estimatedTokens": 1741
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.19633300000077725,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 438,
+          "call": 93,
+          "result": 224,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 7293,
+        "estimatedTokens": 1824
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 438,
+          "call": 93,
+          "result": 224,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 7293,
+        "estimatedTokens": 1824
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.19525100000009843,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 578,
+          "call": 148,
+          "result": 541,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 7805,
+        "estimatedTokens": 1952
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 578,
+          "call": 148,
+          "result": 541,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 7805,
+        "estimatedTokens": 1952
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.2436230000002979,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 699,
+          "call": 263,
+          "result": 806,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 8306,
+        "estimatedTokens": 2077
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 699,
+          "call": 263,
+          "result": 806,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 8306,
+        "estimatedTokens": 2077
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.16870100000051025,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 729,
+          "call": 318,
+          "result": 933,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 8518,
+        "estimatedTokens": 2130
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 259,
+          "assistant": 0,
+          "reasoning": 729,
+          "call": 318,
+          "result": 933,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 8518,
+        "estimatedTokens": 2130
+      }
+    }
+  ],
+  "status": "COMPLETED",
+  "end": 1797472394232
+}

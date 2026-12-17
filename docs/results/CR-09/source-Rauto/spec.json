@@ -1,0 +1,16 @@
+{
+  "name": "source-Rauto",
+  "kind": "source",
+  "seed": 71,
+  "output": "docs/results/CR-09/source-Rauto",
+  "requestTimeoutMs": 600000,
+  "turnTimeoutMs": 720000,
+  "plugin": true,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": true,
+  "requireRead": true,
+  "context": 96000,
+  "realWorld": true,
+  "guardRepeat": true,
+  "delivery": "note"
+}

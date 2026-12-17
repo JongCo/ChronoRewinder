@@ -1,0 +1,1 @@
+{"id": "20261216T222418Z-B-Causal", "chapter": "CR-04", "context": 96000, "buffer": 16000, "command": ["node", "lab/live.js", "--pipeline", "--xhigh", "--receipt", "--guard", "directed"], "order": "1,4,6,2,5,3", "fresh": false, "secondsLimit": 1800, "startUnix": 1797459858.5500581, "status": "COMPLETED", "endUnix": 1797460016.2010424, "exitCode": 0}

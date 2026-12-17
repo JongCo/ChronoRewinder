@@ -1,0 +1,24 @@
+{
+  "command": [
+    "python3",
+    "lab/research-trial.py",
+    "CR-04",
+    "B-Permuted",
+    "--mode",
+    "directed",
+    "--delivery",
+    "receipt",
+    "--seconds",
+    "1800",
+    "--capture",
+    "--context",
+    "96000",
+    "--order",
+    "1,4,6,2,5,3"
+  ],
+  "timeoutSeconds": 1900,
+  "environment": {
+    "CHRONO_PLUGIN_ROOT": ".lab/variants/static"
+  },
+  "orderTime": 1797459073.3751175
+}

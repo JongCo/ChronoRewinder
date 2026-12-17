@@ -1,0 +1,9 @@
+file:///lab/host.js:203
+      if (code !== 0) throw Error('OpenCode exit ' + code + ' ' + stderr.slice(-600))
+                            ^
+
+Error: OpenCode exit 1 
+    at Object.run (file:///lab/host.js:203:29)
+    at async file:///lab/research-compaction-mock.js:40:40
+
+Node.js v26.15.0

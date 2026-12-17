@@ -1,0 +1,13 @@
+{
+  "name": "B-long-A0",
+  "kind": "long",
+  "seed": 32,
+  "output": "docs/results/CR-05/B-long-A0",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": true,
+  "force": false,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": false,
+  "requireRead": true
+}

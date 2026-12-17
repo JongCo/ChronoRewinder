@@ -1,0 +1,17 @@
+{
+  "name": "forced-C4",
+  "kind": "ledger",
+  "seed": 62,
+  "output": "docs/results/CR-08/forced-C4",
+  "requestTimeoutMs": 600000,
+  "turnTimeoutMs": 720000,
+  "plugin": true,
+  "pluginRoot": ".lab/variants/static",
+  "largeLedger": true,
+  "boundary": "C4",
+  "boundaryForced": true,
+  "context": 48000,
+  "buffer": 24000,
+  "delivery": "note",
+  "requireRead": true
+}

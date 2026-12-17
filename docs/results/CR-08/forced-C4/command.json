@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    "lab/research-task.js",
+    "docs/results/CR-08/forced-C4/spec.json"
+  ],
+  "timeoutSeconds": 5400,
+  "environment": {},
+  "orderTime": 1797471825.0183191
+}

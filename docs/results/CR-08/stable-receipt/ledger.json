@@ -1,0 +1,206 @@
+[
+  {
+    "fact_id": "JOB-11200",
+    "introduced_at": 1,
+    "source": "current.txt:1",
+    "expected_value": {
+      "id": "JOB-11200",
+      "rate": 24,
+      "multiplier": 60,
+      "delay": 1440,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      1
+    ]
+  },
+  {
+    "fact_id": "JOB-11201",
+    "introduced_at": 1,
+    "source": "current.txt:2",
+    "expected_value": {
+      "id": "JOB-11201",
+      "rate": 35,
+      "multiplier": 65,
+      "delay": 2275,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      2
+    ]
+  },
+  {
+    "fact_id": "JOB-11202",
+    "introduced_at": 1,
+    "source": "current.txt:3",
+    "expected_value": {
+      "id": "JOB-11202",
+      "rate": 46,
+      "multiplier": 23,
+      "delay": 1058,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      3
+    ]
+  },
+  {
+    "fact_id": "JOB-11203",
+    "introduced_at": 1,
+    "source": "current.txt:4",
+    "expected_value": {
+      "id": "JOB-11203",
+      "rate": 57,
+      "multiplier": 28,
+      "delay": 1596,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      4
+    ]
+  },
+  {
+    "fact_id": "JOB-11204",
+    "introduced_at": 1,
+    "source": "current.txt:5",
+    "expected_value": {
+      "id": "JOB-11204",
+      "rate": 68,
+      "multiplier": 33,
+      "delay": 2244,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      5
+    ]
+  },
+  {
+    "fact_id": "JOB-11205",
+    "introduced_at": 1,
+    "source": "current.txt:6",
+    "expected_value": {
+      "id": "JOB-11205",
+      "rate": 20,
+      "multiplier": 38,
+      "delay": 760,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      6
+    ]
+  },
+  {
+    "fact_id": "JOB-11206",
+    "introduced_at": 1,
+    "source": "current.txt:7",
+    "expected_value": {
+      "id": "JOB-11206",
+      "rate": 31,
+      "multiplier": 43,
+      "delay": 1333,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      7
+    ]
+  },
+  {
+    "fact_id": "JOB-11207",
+    "introduced_at": 1,
+    "source": "current.txt:8",
+    "expected_value": {
+      "id": "JOB-11207",
+      "rate": 42,
+      "multiplier": 48,
+      "delay": 2016,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      8
+    ]
+  },
+  {
+    "fact_id": "JOB-11208",
+    "introduced_at": 1,
+    "source": "current.txt:9",
+    "expected_value": {
+      "id": "JOB-11208",
+      "rate": 53,
+      "multiplier": 53,
+      "delay": 2809,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      9
+    ]
+  },
+  {
+    "fact_id": "JOB-11209",
+    "introduced_at": 1,
+    "source": "current.txt:10",
+    "expected_value": {
+      "id": "JOB-11209",
+      "rate": 64,
+      "multiplier": 58,
+      "delay": 3712,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      10
+    ]
+  },
+  {
+    "fact_id": "JOB-11210",
+    "introduced_at": 1,
+    "source": "current.txt:11",
+    "expected_value": {
+      "id": "JOB-11210",
+      "rate": 75,
+      "multiplier": 63,
+      "delay": 4725,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      11
+    ]
+  },
+  {
+    "fact_id": "JOB-11211",
+    "introduced_at": 1,
+    "source": "current.txt:12",
+    "expected_value": {
+      "id": "JOB-11211",
+      "rate": 27,
+      "multiplier": 21,
+      "delay": 567,
+      "unit": "ms"
+    },
+    "status": "active",
+    "supersedes": null,
+    "required_at": [
+      12
+    ]
+  }
+]

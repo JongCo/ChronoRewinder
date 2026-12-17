@@ -1,0 +1,2950 @@
+{
+  "pipeline": true,
+  "mode": "directed",
+  "effort": "xhigh",
+  "maxTokens": 32768,
+  "model": "dsif2012/Qwen4-35B-A3B-Uncensored-oQ3e-mtp",
+  "delivery": "receipt",
+  "guardRepeat": true,
+  "temperature": 0,
+  "before": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 10205998,
+    "total_requests": 322,
+    "avg_generation_tps": 46,
+    "avg_prefill_tps": 207.6
+  },
+  "after": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 10910309,
+    "total_requests": 359,
+    "avg_generation_tps": 46.2,
+    "avg_prefill_tps": 233.7
+  },
+  "elapsed": 943256,
+  "scores": [
+    {
+      "stage": 1,
+      "saved": true,
+      "correct": true,
+      "elapsed": 82990
+    },
+    {
+      "stage": 2,
+      "saved": true,
+      "correct": true,
+      "elapsed": 74719
+    },
+    {
+      "stage": 3,
+      "saved": true,
+      "correct": true,
+      "elapsed": 92775
+    },
+    {
+      "stage": 4,
+      "saved": true,
+      "correct": true,
+      "elapsed": 86087
+    },
+    {
+      "stage": 5,
+      "saved": true,
+      "correct": true,
+      "elapsed": 88602
+    },
+    {
+      "stage": 6,
+      "saved": true,
+      "correct": true,
+      "elapsed": 518081
+    }
+  ],
+  "steps": [
+    {
+      "phase": "task",
+      "stage": 1,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_checkpoint"
+        }
+      ],
+      "elapsed": 4400,
+      "first": 57,
+      "thinkingBytes": 48,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 3.15,
+        "time_to_first_visible_token": 3.15,
+        "total_time": 4.34,
+        "prompt_eval_duration": 3.15,
+        "generation_duration": 1.19
+      },
+      "input": 1581,
+      "output": 64,
+      "cached": 0,
+      "reasoning": 9,
+      "templateTokens": 1581
+    },
+    {
+      "phase": "task",
+      "stage": 1,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy1.js"
+        }
+      ],
+      "elapsed": 1949,
+      "first": 12,
+      "thinkingBytes": 1,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.04,
+        "time_to_first_visible_token": 1.05,
+        "total_time": 1.94,
+        "prompt_eval_duration": 1.04,
+        "generation_duration": 0.89
+      },
+      "input": 1698,
+      "output": 38,
+      "cached": 1577,
+      "reasoning": 0,
+      "templateTokens": 1698
+    },
+    {
+      "phase": "task",
+      "stage": 1,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_rewind",
+          "noteBytes": 385,
+          "expected": [
+            54,
+            84
+          ],
+          "noteLiterals": [
+            [
+              54,
+              84
+            ]
+          ]
+        }
+      ],
+      "elapsed": 60696,
+      "first": 24,
+      "thinkingBytes": 423,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 55.52,
+        "time_to_first_visible_token": 55.52,
+        "total_time": 60.67,
+        "prompt_eval_duration": 55.52,
+        "generation_duration": 5.15
+      },
+      "input": 29019,
+      "output": 318,
+      "cached": 1694,
+      "reasoning": 155,
+      "templateTokens": 29019
+    },
+    {
+      "phase": "task",
+      "stage": 1,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy1.js"
+        }
+      ],
+      "elapsed": 7249,
+      "first": 12,
+      "thinkingBytes": 1438,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.37,
+        "time_to_first_visible_token": 1.38,
+        "total_time": 7.23,
+        "prompt_eval_duration": 1.37,
+        "generation_duration": 5.86
+      },
+      "input": 1911,
+      "output": 339,
+      "cached": 1694,
+      "reasoning": 301,
+      "templateTokens": 1911
+    },
+    {
+      "phase": "task",
+      "stage": 1,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 1,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 3093,
+      "first": 13,
+      "thinkingBytes": 319,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 0.96,
+        "time_to_first_visible_token": 0.96,
+        "total_time": 3.08,
+        "prompt_eval_duration": 0.96,
+        "generation_duration": 2.12
+      },
+      "input": 2302,
+      "output": 143,
+      "cached": 2048,
+      "reasoning": 100,
+      "templateTokens": 2302
+    },
+    {
+      "phase": "task",
+      "stage": 1,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 1,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 3027,
+      "first": 12,
+      "thinkingBytes": 636,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 0.69,
+        "time_to_first_visible_token": 0.69,
+        "total_time": 3.01,
+        "prompt_eval_duration": 0.69,
+        "generation_duration": 2.32
+      },
+      "input": 2483,
+      "output": 160,
+      "cached": 2298,
+      "reasoning": 156,
+      "templateTokens": 2483
+    },
+    {
+      "phase": "task",
+      "stage": 2,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 1,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_checkpoint"
+        }
+      ],
+      "elapsed": 2002,
+      "first": 106,
+      "thinkingBytes": 71,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 0.93,
+        "time_to_first_visible_token": 0.93,
+        "total_time": 1.89,
+        "prompt_eval_duration": 0.93,
+        "generation_duration": 0.97
+      },
+      "input": 2791,
+      "output": 77,
+      "cached": 2479,
+      "reasoning": 21,
+      "templateTokens": 2791
+    },
+    {
+      "phase": "task",
+      "stage": 2,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 1,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy2.js"
+        }
+      ],
+      "elapsed": 1240,
+      "first": 10,
+      "thinkingBytes": 34,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 0.62,
+        "time_to_first_visible_token": 0.62,
+        "total_time": 1.23,
+        "prompt_eval_duration": 0.62,
+        "generation_duration": 0.61
+      },
+      "input": 2924,
+      "output": 46,
+      "cached": 2787,
+      "reasoning": 8,
+      "templateTokens": 2924
+    },
+    {
+      "phase": "task",
+      "stage": 2,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 1,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_rewind",
+          "noteBytes": 377,
+          "expected": [
+            55,
+            74
+          ],
+          "noteLiterals": [
+            [
+              55,
+              74
+            ]
+          ]
+        }
+      ],
+      "elapsed": 57496,
+      "first": 25,
+      "thinkingBytes": 272,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 53.49,
+        "time_to_first_visible_token": 53.49,
+        "total_time": 57.47,
+        "prompt_eval_duration": 53.49,
+        "generation_duration": 3.98
+      },
+      "input": 30253,
+      "output": 260,
+      "cached": 2920,
+      "reasoning": 99,
+      "templateTokens": 30253
+    },
+    {
+      "phase": "task",
+      "stage": 2,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 1,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy2.js"
+        }
+      ],
+      "elapsed": 5356,
+      "first": 14,
+      "thinkingBytes": 1438,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.39,
+        "time_to_first_visible_token": 1.39,
+        "total_time": 5.34,
+        "prompt_eval_duration": 1.39,
+        "generation_duration": 3.95
+      },
+      "input": 3135,
+      "output": 339,
+      "cached": 2920,
+      "reasoning": 301,
+      "templateTokens": 3135
+    },
+    {
+      "phase": "task",
+      "stage": 2,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 3373,
+      "first": 15,
+      "thinkingBytes": 319,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.27,
+        "time_to_first_visible_token": 1.27,
+        "total_time": 3.36,
+        "prompt_eval_duration": 1.27,
+        "generation_duration": 2.09
+      },
+      "input": 3526,
+      "output": 143,
+      "cached": 3131,
+      "reasoning": 100,
+      "templateTokens": 3526
+    },
+    {
+      "phase": "task",
+      "stage": 2,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 2653,
+      "first": 15,
+      "thinkingBytes": 636,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 0.77,
+        "time_to_first_visible_token": 0.77,
+        "total_time": 2.64,
+        "prompt_eval_duration": 0.77,
+        "generation_duration": 1.87
+      },
+      "input": 3707,
+      "output": 160,
+      "cached": 3522,
+      "reasoning": 156,
+      "templateTokens": 3707
+    },
+    {
+      "phase": "task",
+      "stage": 3,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_checkpoint"
+        }
+      ],
+      "elapsed": 1749,
+      "first": 21,
+      "thinkingBytes": 56,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 0.86,
+        "time_to_first_visible_token": 0.86,
+        "total_time": 1.73,
+        "prompt_eval_duration": 0.86,
+        "generation_duration": 0.87
+      },
+      "input": 4015,
+      "output": 72,
+      "cached": 3703,
+      "reasoning": 16,
+      "templateTokens": 4015
+    },
+    {
+      "phase": "task",
+      "stage": 3,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_rewind",
+          "noteBytes": 381,
+          "expected": [
+            20,
+            64
+          ],
+          "noteLiterals": [
+            [
+              56,
+              64
+            ]
+          ]
+        }
+      ],
+      "elapsed": 2928,
+      "first": 11,
+      "thinkingBytes": 1,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 0.68,
+        "time_to_first_visible_token": 0.68,
+        "total_time": 2.91,
+        "prompt_eval_duration": 0.68,
+        "generation_duration": 2.23
+      },
+      "input": 4142,
+      "output": 164,
+      "cached": 4011,
+      "reasoning": 0,
+      "templateTokens": 4142
+    },
+    {
+      "phase": "task",
+      "stage": 3,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy3.js"
+        }
+      ],
+      "elapsed": 4283,
+      "first": 14,
+      "thinkingBytes": 1438,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 0.65,
+        "time_to_first_visible_token": 0.65,
+        "total_time": 4.27,
+        "prompt_eval_duration": 0.65,
+        "generation_duration": 3.62
+      },
+      "input": 4356,
+      "output": 339,
+      "cached": 4138,
+      "reasoning": 301,
+      "templateTokens": 4356
+    },
+    {
+      "phase": "task",
+      "stage": 3,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 72179,
+      "first": 27,
+      "thinkingBytes": 3040,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 55.79,
+        "time_to_first_visible_token": 55.79,
+        "total_time": 72.15,
+        "prompt_eval_duration": 55.79,
+        "generation_duration": 16.36
+      },
+      "input": 31978,
+      "output": 901,
+      "cached": 4352,
+      "reasoning": 858,
+      "templateTokens": 31978
+    },
+    {
+      "phase": "task",
+      "stage": 3,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 9172,
+      "first": 30,
+      "thinkingBytes": 1430,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 1.51,
+        "time_to_first_visible_token": 1.52,
+        "total_time": 9.14,
+        "prompt_eval_duration": 1.51,
+        "generation_duration": 7.63
+      },
+      "input": 32917,
+      "output": 402,
+      "cached": 32768,
+      "reasoning": 398,
+      "templateTokens": 32917
+    },
+    {
+      "phase": "task",
+      "stage": 4,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_checkpoint"
+        }
+      ],
+      "elapsed": 2837,
+      "first": 111,
+      "thinkingBytes": 56,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.51,
+        "time_to_first_visible_token": 1.51,
+        "total_time": 2.72,
+        "prompt_eval_duration": 1.51,
+        "generation_duration": 1.22
+      },
+      "input": 33467,
+      "output": 72,
+      "cached": 32913,
+      "reasoning": 16,
+      "templateTokens": 33467
+    },
+    {
+      "phase": "task",
+      "stage": 4,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy4.js"
+        }
+      ],
+      "elapsed": 3667,
+      "first": 26,
+      "thinkingBytes": 441,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.05,
+        "time_to_first_visible_token": 1.05,
+        "total_time": 3.64,
+        "prompt_eval_duration": 1.05,
+        "generation_duration": 2.59
+      },
+      "input": 33594,
+      "output": 153,
+      "cached": 33463,
+      "reasoning": 115,
+      "templateTokens": 33594
+    },
+    {
+      "phase": "task",
+      "stage": 4,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_rewind",
+          "noteBytes": 380,
+          "expected": [
+            21,
+            43
+          ],
+          "noteLiterals": [
+            [
+              21,
+              43
+            ]
+          ]
+        }
+      ],
+      "elapsed": 62775,
+      "first": 35,
+      "thinkingBytes": 245,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 57.83,
+        "time_to_first_visible_token": 57.83,
+        "total_time": 62.74,
+        "prompt_eval_duration": 57.83,
+        "generation_duration": 4.91
+      },
+      "input": 61030,
+      "output": 251,
+      "cached": 33590,
+      "reasoning": 88,
+      "templateTokens": 61030
+    },
+    {
+      "phase": "task",
+      "stage": 4,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 2,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy4.js"
+        }
+      ],
+      "elapsed": 6797,
+      "first": 39,
+      "thinkingBytes": 1438,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.49,
+        "time_to_first_visible_token": 1.49,
+        "total_time": 6.76,
+        "prompt_eval_duration": 1.49,
+        "generation_duration": 5.26
+      },
+      "input": 33807,
+      "output": 339,
+      "cached": 33590,
+      "reasoning": 301,
+      "templateTokens": 33807
+    },
+    {
+      "phase": "task",
+      "stage": 4,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 3924,
+      "first": 27,
+      "thinkingBytes": 319,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.47,
+        "time_to_first_visible_token": 1.47,
+        "total_time": 3.9,
+        "prompt_eval_duration": 1.47,
+        "generation_duration": 2.43
+      },
+      "input": 34198,
+      "output": 143,
+      "cached": 33803,
+      "reasoning": 100,
+      "templateTokens": 34198
+    },
+    {
+      "phase": "task",
+      "stage": 4,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 3454,
+      "first": 30,
+      "thinkingBytes": 636,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 1.01,
+        "time_to_first_visible_token": 1.01,
+        "total_time": 3.42,
+        "prompt_eval_duration": 1.01,
+        "generation_duration": 2.41
+      },
+      "input": 34379,
+      "output": 160,
+      "cached": 34194,
+      "reasoning": 156,
+      "templateTokens": 34379
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_checkpoint"
+        }
+      ],
+      "elapsed": 2462,
+      "first": 60,
+      "thinkingBytes": 56,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.14,
+        "time_to_first_visible_token": 1.14,
+        "total_time": 2.4,
+        "prompt_eval_duration": 1.14,
+        "generation_duration": 1.26
+      },
+      "input": 34687,
+      "output": 72,
+      "cached": 34375,
+      "reasoning": 16,
+      "templateTokens": 34687
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_rewind",
+          "noteBytes": 381,
+          "expected": [
+            12,
+            66
+          ],
+          "noteLiterals": [
+            [
+              22,
+              34
+            ]
+          ]
+        }
+      ],
+      "elapsed": 3799,
+      "first": 35,
+      "thinkingBytes": 1,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 0.85,
+        "time_to_first_visible_token": 0.86,
+        "total_time": 3.76,
+        "prompt_eval_duration": 0.85,
+        "generation_duration": 2.91
+      },
+      "input": 34814,
+      "output": 164,
+      "cached": 34683,
+      "reasoning": 0,
+      "templateTokens": 34814
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy5.js"
+        }
+      ],
+      "elapsed": 6143,
+      "first": 33,
+      "thinkingBytes": 1438,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.13,
+        "time_to_first_visible_token": 1.13,
+        "total_time": 6.11,
+        "prompt_eval_duration": 1.13,
+        "generation_duration": 4.98
+      },
+      "input": 35028,
+      "output": 339,
+      "cached": 34810,
+      "reasoning": 301,
+      "templateTokens": 35028
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 64058,
+      "first": 40,
+      "thinkingBytes": 520,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 59.41,
+        "time_to_first_visible_token": 59.41,
+        "total_time": 64.01,
+        "prompt_eval_duration": 59.41,
+        "generation_duration": 4.61
+      },
+      "input": 62650,
+      "output": 234,
+      "cached": 35024,
+      "reasoning": 191,
+      "templateTokens": 62650
+    },
+    {
+      "phase": "task",
+      "stage": 5,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32120,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 9514,
+      "first": 36,
+      "thinkingBytes": 1433,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 2.21,
+        "time_to_first_visible_token": 2.21,
+        "total_time": 9.48,
+        "prompt_eval_duration": 2.21,
+        "generation_duration": 7.27
+      },
+      "input": 62922,
+      "output": 405,
+      "cached": 62646,
+      "reasoning": 401,
+      "templateTokens": 62922
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 31534,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_checkpoint"
+        }
+      ],
+      "elapsed": 3280,
+      "first": 130,
+      "thinkingBytes": 56,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.72,
+        "time_to_first_visible_token": 1.72,
+        "total_time": 3.15,
+        "prompt_eval_duration": 1.72,
+        "generation_duration": 1.43
+      },
+      "input": 63475,
+      "output": 72,
+      "cached": 62918,
+      "reasoning": 16,
+      "templateTokens": 63475
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 31466,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "chrono_rewind",
+          "noteBytes": 380,
+          "expected": [
+            75,
+            45
+          ],
+          "noteLiterals": [
+            [
+              13,
+              55
+            ]
+          ]
+        }
+      ],
+      "elapsed": 4980,
+      "first": 35,
+      "thinkingBytes": 1,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 1.52,
+        "time_to_first_visible_token": 1.53,
+        "total_time": 4.94,
+        "prompt_eval_duration": 1.52,
+        "generation_duration": 3.42
+      },
+      "input": 63599,
+      "output": 163,
+      "cached": 63488,
+      "reasoning": 0,
+      "templateTokens": 63599
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 31243,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy6.js"
+        }
+      ],
+      "elapsed": 141022,
+      "first": 44,
+      "thinkingBytes": 1438,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 134.85,
+        "time_to_first_visible_token": 134.86,
+        "total_time": 140.98,
+        "prompt_eval_duration": 134.85,
+        "generation_duration": 6.12
+      },
+      "input": 63529,
+      "output": 339,
+      "cached": 0,
+      "reasoning": 301,
+      "templateTokens": 63529
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 21766,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "save_stage"
+        }
+      ],
+      "elapsed": 69943,
+      "first": 39,
+      "thinkingBytes": 517,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 64.11,
+        "time_to_first_visible_token": 64.12,
+        "total_time": 69.9,
+        "prompt_eval_duration": 64.11,
+        "generation_duration": 5.78
+      },
+      "input": 91151,
+      "output": 231,
+      "cached": 63525,
+      "reasoning": 188,
+      "templateTokens": 91151
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 16000,
+      "clientEffort": null,
+      "duplicates": 3,
+      "compacted": false,
+      "summaryRequest": true,
+      "actions": [],
+      "elapsed": 170295,
+      "first": 40,
+      "thinkingBytes": 2118,
+      "textBytes": 3079,
+      "timing": {
+        "time_to_first_token": 134.63,
+        "time_to_first_visible_token": 134.63,
+        "total_time": 170.25,
+        "prompt_eval_duration": 134.63,
+        "generation_duration": 35.62
+      },
+      "input": 63244,
+      "output": 1709,
+      "cached": 0,
+      "reasoning": 705,
+      "templateTokens": 63244
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy6.js",
+          "offset": 660,
+          "limit": 30
+        }
+      ],
+      "elapsed": 51630,
+      "first": 20,
+      "thinkingBytes": 8353,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 12.66,
+        "time_to_first_visible_token": 12.66,
+        "total_time": 51.61,
+        "prompt_eval_duration": 12.66,
+        "generation_duration": 38.94
+      },
+      "input": 4682,
+      "output": 2304,
+      "cached": 0,
+      "reasoning": 2239,
+      "templateTokens": 4682
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy6.js",
+          "offset": 690,
+          "limit": 700
+        }
+      ],
+      "elapsed": 7110,
+      "first": 17,
+      "thinkingBytes": 507,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 3.57,
+        "time_to_first_visible_token": 3.57,
+        "total_time": 7.09,
+        "prompt_eval_duration": 3.57,
+        "generation_duration": 3.52
+      },
+      "input": 7628,
+      "output": 228,
+      "cached": 6144,
+      "reasoning": 162,
+      "templateTokens": 7628
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "legacy6.js",
+          "offset": 54,
+          "limit": 606
+        }
+      ],
+      "elapsed": 37051,
+      "first": 20,
+      "thinkingBytes": 972,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 29.66,
+        "time_to_first_visible_token": 29.66,
+        "total_time": 37.03,
+        "prompt_eval_duration": 29.66,
+        "generation_duration": 7.37
+      },
+      "input": 21483,
+      "output": 417,
+      "cached": 7624,
+      "reasoning": 352,
+      "templateTokens": 21483
+    },
+    {
+      "phase": "task",
+      "stage": 6,
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 29820,
+      "first": 29,
+      "thinkingBytes": 349,
+      "textBytes": 6,
+      "timing": {
+        "time_to_first_token": 27.1,
+        "time_to_first_visible_token": 27.1,
+        "total_time": 29.79,
+        "prompt_eval_duration": 27.1,
+        "generation_duration": 2.69
+      },
+      "input": 34011,
+      "output": 135,
+      "cached": 21479,
+      "reasoning": 131,
+      "templateTokens": 34011
+    }
+  ],
+  "rows": [
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 6,
+      "projectionMs": 0.35962400000016714,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 7188,
+        "estimatedTokens": 1797
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 7188,
+        "estimatedTokens": 1797
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 6,
+      "projectionMs": 0.6663570000000618,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 48,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 230,
+          "other": 0
+        },
+        "total": 7466,
+        "estimatedTokens": 1867
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 48,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 230,
+          "other": 0
+        },
+        "total": 7466,
+        "estimatedTokens": 1867
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 6,
+      "projectionMs": 0.251458000000639,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 49,
+          "call": 57,
+          "result": 32715,
+          "future": 0,
+          "control": 230,
+          "other": 0
+        },
+        "total": 40239,
+        "estimatedTokens": 10060
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 49,
+          "call": 57,
+          "result": 32715,
+          "future": 0,
+          "control": 230,
+          "other": 0
+        },
+        "total": 40239,
+        "estimatedTokens": 10060
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 1,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 5,
+      "projectionMs": 0.7574200000090059,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 472,
+          "call": 57,
+          "result": 32715,
+          "future": 385,
+          "control": 383,
+          "other": 0
+        },
+        "total": 41200,
+        "estimatedTokens": 10300
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 48,
+          "call": 0,
+          "result": 0,
+          "future": 385,
+          "control": 449,
+          "other": 0
+        },
+        "total": 8070,
+        "estimatedTokens": 2018
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 1,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 5,
+      "projectionMs": 0.6662170000054175,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 1910,
+          "call": 114,
+          "result": 65430,
+          "future": 385,
+          "control": 383,
+          "other": 0
+        },
+        "total": 75410,
+        "estimatedTokens": 18853
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 1486,
+          "call": 57,
+          "result": 190,
+          "future": 385,
+          "control": 449,
+          "other": 0
+        },
+        "total": 9755,
+        "estimatedTokens": 2439
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 1,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 5,
+      "projectionMs": 0.3526199999905657,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 2229,
+          "call": 181,
+          "result": 65552,
+          "future": 385,
+          "control": 383,
+          "other": 0
+        },
+        "total": 75918,
+        "estimatedTokens": 18980
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 644,
+          "assistant": 0,
+          "reasoning": 1805,
+          "call": 124,
+          "result": 312,
+          "future": 385,
+          "control": 449,
+          "other": 0
+        },
+        "total": 10263,
+        "estimatedTokens": 2566
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 1,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 5,
+      "projectionMs": 1.0587729999999738,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 2865,
+          "call": 181,
+          "result": 65552,
+          "future": 385,
+          "control": 383,
+          "other": 0
+        },
+        "total": 77179,
+        "estimatedTokens": 19295
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 2441,
+          "call": 124,
+          "result": 312,
+          "future": 385,
+          "control": 449,
+          "other": 0
+        },
+        "total": 11524,
+        "estimatedTokens": 2881
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 1,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 5,
+      "projectionMs": 0.6951509999998962,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 2936,
+          "call": 181,
+          "result": 65552,
+          "future": 385,
+          "control": 614,
+          "other": 0
+        },
+        "total": 77481,
+        "estimatedTokens": 19371
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 2512,
+          "call": 124,
+          "result": 312,
+          "future": 385,
+          "control": 680,
+          "other": 0
+        },
+        "total": 11826,
+        "estimatedTokens": 2957
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 1,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 5,
+      "projectionMs": 0.4691720000000714,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 2970,
+          "call": 238,
+          "result": 98267,
+          "future": 385,
+          "control": 614,
+          "other": 0
+        },
+        "total": 110287,
+        "estimatedTokens": 27572
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 2546,
+          "call": 181,
+          "result": 33027,
+          "future": 385,
+          "control": 680,
+          "other": 0
+        },
+        "total": 44632,
+        "estimatedTokens": 11158
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 2,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 4,
+      "projectionMs": 0.8794609999968088,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 3242,
+          "call": 238,
+          "result": 98267,
+          "future": 762,
+          "control": 767,
+          "other": 0
+        },
+        "total": 111089,
+        "estimatedTokens": 27773
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 2512,
+          "call": 124,
+          "result": 312,
+          "future": 762,
+          "control": 899,
+          "other": 0
+        },
+        "total": 12422,
+        "estimatedTokens": 3106
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 2,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 4,
+      "projectionMs": 0.6132249999936903,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 4680,
+          "call": 295,
+          "result": 130982,
+          "future": 762,
+          "control": 767,
+          "other": 0
+        },
+        "total": 145299,
+        "estimatedTokens": 36325
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 3950,
+          "call": 181,
+          "result": 502,
+          "future": 762,
+          "control": 899,
+          "other": 0
+        },
+        "total": 14107,
+        "estimatedTokens": 3527
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 2,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 4,
+      "projectionMs": 0.5424510000011651,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 4999,
+          "call": 362,
+          "result": 131104,
+          "future": 762,
+          "control": 767,
+          "other": 0
+        },
+        "total": 145807,
+        "estimatedTokens": 36452
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1263,
+          "assistant": 6,
+          "reasoning": 4269,
+          "call": 248,
+          "result": 624,
+          "future": 762,
+          "control": 899,
+          "other": 0
+        },
+        "total": 14615,
+        "estimatedTokens": 3654
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 2,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 4,
+      "projectionMs": 1.1635020000001077,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1882,
+          "assistant": 12,
+          "reasoning": 5635,
+          "call": 362,
+          "result": 131104,
+          "future": 762,
+          "control": 767,
+          "other": 0
+        },
+        "total": 147068,
+        "estimatedTokens": 36767
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1882,
+          "assistant": 12,
+          "reasoning": 4905,
+          "call": 248,
+          "result": 624,
+          "future": 762,
+          "control": 899,
+          "other": 0
+        },
+        "total": 15876,
+        "estimatedTokens": 3969
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 2,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 4,
+      "projectionMs": 0.7993289999999433,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1882,
+          "assistant": 12,
+          "reasoning": 5691,
+          "call": 362,
+          "result": 131104,
+          "future": 762,
+          "control": 998,
+          "other": 0
+        },
+        "total": 147355,
+        "estimatedTokens": 36839
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1882,
+          "assistant": 12,
+          "reasoning": 4961,
+          "call": 248,
+          "result": 624,
+          "future": 762,
+          "control": 1130,
+          "other": 0
+        },
+        "total": 16163,
+        "estimatedTokens": 4041
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 3,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 3,
+      "projectionMs": 0.8280339999992066,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1882,
+          "assistant": 12,
+          "reasoning": 5692,
+          "call": 362,
+          "result": 131104,
+          "future": 1143,
+          "control": 1151,
+          "other": 0
+        },
+        "total": 147890,
+        "estimatedTokens": 36973
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1882,
+          "assistant": 12,
+          "reasoning": 4961,
+          "call": 248,
+          "result": 624,
+          "future": 1143,
+          "control": 1349,
+          "other": 0
+        },
+        "total": 16763,
+        "estimatedTokens": 4191
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 3,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 3,
+      "projectionMs": 0.6375319999988278,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1882,
+          "assistant": 12,
+          "reasoning": 7130,
+          "call": 419,
+          "result": 163819,
+          "future": 1143,
+          "control": 1151,
+          "other": 0
+        },
+        "total": 182100,
+        "estimatedTokens": 45525
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1882,
+          "assistant": 12,
+          "reasoning": 6399,
+          "call": 305,
+          "result": 33339,
+          "future": 1143,
+          "control": 1349,
+          "other": 0
+        },
+        "total": 50973,
+        "estimatedTokens": 12744
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 3,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 3,
+      "projectionMs": 0.970484999998007,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1882,
+          "assistant": 12,
+          "reasoning": 10170,
+          "call": 486,
+          "result": 163941,
+          "future": 1143,
+          "control": 1151,
+          "other": 0
+        },
+        "total": 185329,
+        "estimatedTokens": 46333
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 1882,
+          "assistant": 12,
+          "reasoning": 9439,
+          "call": 372,
+          "result": 33461,
+          "future": 1143,
+          "control": 1349,
+          "other": 0
+        },
+        "total": 54202,
+        "estimatedTokens": 13551
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 3,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 3,
+      "projectionMs": 1.8315620000000763,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 11600,
+          "call": 486,
+          "result": 163941,
+          "future": 1143,
+          "control": 1151,
+          "other": 0
+        },
+        "total": 187384,
+        "estimatedTokens": 46846
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 10869,
+          "call": 372,
+          "result": 33461,
+          "future": 1143,
+          "control": 1349,
+          "other": 0
+        },
+        "total": 56257,
+        "estimatedTokens": 14065
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 3,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 3,
+      "projectionMs": 1.0856140000005325,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 11656,
+          "call": 486,
+          "result": 163941,
+          "future": 1143,
+          "control": 1382,
+          "other": 0
+        },
+        "total": 187671,
+        "estimatedTokens": 46918
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 10925,
+          "call": 372,
+          "result": 33461,
+          "future": 1143,
+          "control": 1580,
+          "other": 0
+        },
+        "total": 56544,
+        "estimatedTokens": 14136
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 3,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 3,
+      "projectionMs": 0.6630199999999604,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 12097,
+          "call": 543,
+          "result": 196656,
+          "future": 1143,
+          "control": 1382,
+          "other": 0
+        },
+        "total": 220884,
+        "estimatedTokens": 55221
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 11366,
+          "call": 429,
+          "result": 66176,
+          "future": 1143,
+          "control": 1580,
+          "other": 0
+        },
+        "total": 89757,
+        "estimatedTokens": 22440
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 4,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 2,
+      "projectionMs": 1.0749829999986105,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 12342,
+          "call": 543,
+          "result": 196656,
+          "future": 1523,
+          "control": 1535,
+          "other": 0
+        },
+        "total": 221662,
+        "estimatedTokens": 55416
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 10925,
+          "call": 372,
+          "result": 33461,
+          "future": 1523,
+          "control": 1799,
+          "other": 0
+        },
+        "total": 57143,
+        "estimatedTokens": 14286
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 4,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 2,
+      "projectionMs": 1.1529819999996107,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 13780,
+          "call": 600,
+          "result": 229371,
+          "future": 1523,
+          "control": 1535,
+          "other": 0
+        },
+        "total": 255872,
+        "estimatedTokens": 63968
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 12363,
+          "call": 429,
+          "result": 33651,
+          "future": 1523,
+          "control": 1799,
+          "other": 0
+        },
+        "total": 58828,
+        "estimatedTokens": 14707
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 4,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 2,
+      "projectionMs": 0.8926669999927981,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 14099,
+          "call": 667,
+          "result": 229493,
+          "future": 1523,
+          "control": 1535,
+          "other": 0
+        },
+        "total": 256380,
+        "estimatedTokens": 64095
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 2501,
+          "assistant": 18,
+          "reasoning": 12682,
+          "call": 496,
+          "result": 33773,
+          "future": 1523,
+          "control": 1799,
+          "other": 0
+        },
+        "total": 59336,
+        "estimatedTokens": 14834
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 4,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 2,
+      "projectionMs": 1.432111999999961,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3120,
+          "assistant": 24,
+          "reasoning": 14735,
+          "call": 667,
+          "result": 229493,
+          "future": 1523,
+          "control": 1535,
+          "other": 0
+        },
+        "total": 257641,
+        "estimatedTokens": 64411
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3120,
+          "assistant": 24,
+          "reasoning": 13318,
+          "call": 496,
+          "result": 33773,
+          "future": 1523,
+          "control": 1799,
+          "other": 0
+        },
+        "total": 60597,
+        "estimatedTokens": 15150
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 4,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 2,
+      "projectionMs": 1.1880580000006375,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3120,
+          "assistant": 24,
+          "reasoning": 14791,
+          "call": 667,
+          "result": 229493,
+          "future": 1523,
+          "control": 1766,
+          "other": 0
+        },
+        "total": 257928,
+        "estimatedTokens": 64482
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3120,
+          "assistant": 24,
+          "reasoning": 13374,
+          "call": 496,
+          "result": 33773,
+          "future": 1523,
+          "control": 2030,
+          "other": 0
+        },
+        "total": 60884,
+        "estimatedTokens": 15221
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 5,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 1,
+      "projectionMs": 1.6604059999990568,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3120,
+          "assistant": 24,
+          "reasoning": 14792,
+          "call": 667,
+          "result": 229493,
+          "future": 1904,
+          "control": 1919,
+          "other": 0
+        },
+        "total": 258463,
+        "estimatedTokens": 64616
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3120,
+          "assistant": 24,
+          "reasoning": 13374,
+          "call": 496,
+          "result": 33773,
+          "future": 1904,
+          "control": 2249,
+          "other": 0
+        },
+        "total": 61484,
+        "estimatedTokens": 15371
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 5,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 1,
+      "projectionMs": 1.26759999999922,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3120,
+          "assistant": 24,
+          "reasoning": 16230,
+          "call": 724,
+          "result": 262208,
+          "future": 1904,
+          "control": 1919,
+          "other": 0
+        },
+        "total": 292673,
+        "estimatedTokens": 73169
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3120,
+          "assistant": 24,
+          "reasoning": 14812,
+          "call": 553,
+          "result": 66488,
+          "future": 1904,
+          "control": 2249,
+          "other": 0
+        },
+        "total": 95694,
+        "estimatedTokens": 23924
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 5,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 1,
+      "projectionMs": 1.192467000000761,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3120,
+          "assistant": 24,
+          "reasoning": 16750,
+          "call": 791,
+          "result": 262330,
+          "future": 1904,
+          "control": 1919,
+          "other": 0
+        },
+        "total": 293382,
+        "estimatedTokens": 73346
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3120,
+          "assistant": 24,
+          "reasoning": 15332,
+          "call": 620,
+          "result": 66610,
+          "future": 1904,
+          "control": 2249,
+          "other": 0
+        },
+        "total": 96403,
+        "estimatedTokens": 24101
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 5,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 1,
+      "projectionMs": 1.5023059999998623,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3739,
+          "assistant": 30,
+          "reasoning": 18183,
+          "call": 791,
+          "result": 262330,
+          "future": 1904,
+          "control": 1919,
+          "other": 0
+        },
+        "total": 295440,
+        "estimatedTokens": 73860
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3739,
+          "assistant": 30,
+          "reasoning": 16765,
+          "call": 620,
+          "result": 66610,
+          "future": 1904,
+          "control": 2249,
+          "other": 0
+        },
+        "total": 98461,
+        "estimatedTokens": 24616
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 5,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "remaining": 1,
+      "projectionMs": 1.4644939999998314,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3739,
+          "assistant": 30,
+          "reasoning": 18239,
+          "call": 791,
+          "result": 262330,
+          "future": 1904,
+          "control": 2150,
+          "other": 0
+        },
+        "total": 295727,
+        "estimatedTokens": 73932
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3739,
+          "assistant": 30,
+          "reasoning": 16821,
+          "call": 620,
+          "result": 66610,
+          "future": 1904,
+          "control": 2480,
+          "other": 0
+        },
+        "total": 98748,
+        "estimatedTokens": 24687
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 6,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "remaining": 0,
+      "projectionMs": 1.920189999998911,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3739,
+          "assistant": 30,
+          "reasoning": 18240,
+          "call": 791,
+          "result": 262330,
+          "future": 2284,
+          "control": 2303,
+          "other": 0
+        },
+        "total": 296261,
+        "estimatedTokens": 74066
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 2311,
+          "user": 3739,
+          "assistant": 30,
+          "reasoning": 16821,
+          "call": 620,
+          "result": 66610,
+          "future": 2284,
+          "control": 2699,
+          "other": 0
+        },
+        "total": 98315,
+        "estimatedTokens": 24579
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 6,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "awaitingRead": false,
+      "remaining": 0,
+      "projectionMs": 2.466619000013452,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3739,
+          "assistant": 30,
+          "reasoning": 19678,
+          "call": 848,
+          "result": 295045,
+          "future": 2284,
+          "control": 2303,
+          "other": 0
+        },
+        "total": 330471,
+        "estimatedTokens": 82618
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 2311,
+          "user": 3739,
+          "assistant": 30,
+          "reasoning": 18259,
+          "call": 677,
+          "result": 99325,
+          "future": 2284,
+          "control": 2699,
+          "other": 0
+        },
+        "total": 132525,
+        "estimatedTokens": 33132
+      }
+    },
+    {
+      "kind": "compaction",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 6,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "awaitingRead": false,
+      "remaining": 0,
+      "projectionMs": 1.5433040000207257,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 3739,
+          "assistant": 30,
+          "reasoning": 20195,
+          "call": 915,
+          "result": 295167,
+          "future": 2284,
+          "control": 2303,
+          "other": 0
+        },
+        "total": 331177,
+        "estimatedTokens": 82795
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 2311,
+          "user": 3739,
+          "assistant": 30,
+          "reasoning": 18776,
+          "call": 744,
+          "result": 99447,
+          "future": 2284,
+          "control": 2699,
+          "other": 0
+        },
+        "total": 133231,
+        "estimatedTokens": 33308
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 6,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "awaitingRead": false,
+      "remaining": 0,
+      "projectionMs": 0.4751340000075288,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 6375,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 12919,
+        "estimatedTokens": 3230
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 2311,
+          "user": 9725,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 15237,
+        "estimatedTokens": 3810
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 6,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "awaitingRead": false,
+      "remaining": 0,
+      "projectionMs": 0.4334149999776855,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 6375,
+          "assistant": 0,
+          "reasoning": 8353,
+          "call": 81,
+          "result": 809,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 22162,
+        "estimatedTokens": 5541
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 2311,
+          "user": 9725,
+          "assistant": 0,
+          "reasoning": 8353,
+          "call": 81,
+          "result": 809,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 24480,
+        "estimatedTokens": 6120
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 6,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "awaitingRead": false,
+      "remaining": 0,
+      "projectionMs": 0.36726899998029694,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 6375,
+          "assistant": 0,
+          "reasoning": 8860,
+          "call": 163,
+          "result": 17093,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 39035,
+        "estimatedTokens": 9759
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 2311,
+          "user": 9725,
+          "assistant": 0,
+          "reasoning": 8860,
+          "call": 163,
+          "result": 17093,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 41353,
+        "estimatedTokens": 10339
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": true,
+      "rewinds": 6,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "awaitingRead": false,
+      "remaining": 0,
+      "projectionMs": 0.3469399999594316,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3343,
+          "user": 6375,
+          "assistant": 0,
+          "reasoning": 9832,
+          "call": 244,
+          "result": 31680,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 54675,
+        "estimatedTokens": 13669
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 2311,
+          "user": 9725,
+          "assistant": 0,
+          "reasoning": 9832,
+          "call": 244,
+          "result": 31680,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 56993,
+        "estimatedTokens": 14249
+      }
+    }
+  ],
+  "complete": true,
+  "correct": true,
+  "noteSource": "expected and noteLiterals were joined by stage and byte count from the isolated session tool arguments."
+}

@@ -1,0 +1,526 @@
+{
+  "spec": {
+    "name": "diagnostic-C1",
+    "kind": "diagnostic",
+    "seed": 79,
+    "output": "docs/results/CR-07/diagnostic-C1",
+    "requestTimeoutMs": 360000,
+    "turnTimeoutMs": 420000,
+    "plugin": true,
+    "pluginRoot": ".lab/variants/static",
+    "delivery": "receipt",
+    "requireRead": true,
+    "forceRewind": true
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 3190,
+      "usage": {
+        "prompt_tokens": 1425,
+        "completion_tokens": 130,
+        "total_tokens": 1555,
+        "input_tokens": 1425,
+        "output_tokens": 130,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "time_to_first_token": 1.78,
+        "time_to_first_visible_token": 1.78,
+        "total_time": 3.13,
+        "prompt_eval_duration": 1.78,
+        "generation_duration": 1.35,
+        "prompt_tokens_per_second": 800.96,
+        "generation_tokens_per_second": 95.94
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "chrono_checkpoint",
+          "arguments": "{\"purpose\": \"Before reading events.txt and policy.txt to diagnose delay and identify excluded candidate\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 1379,
+      "usage": {
+        "prompt_tokens": 1620,
+        "completion_tokens": 72,
+        "total_tokens": 1692,
+        "input_tokens": 1620,
+        "output_tokens": 72,
+        "prompt_tokens_details": {
+          "cached_tokens": 1421
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 0.61,
+        "time_to_first_visible_token": 0.61,
+        "total_time": 1.37,
+        "prompt_eval_duration": 0.61,
+        "generation_duration": 0.76,
+        "prompt_tokens_per_second": 328.07,
+        "generation_tokens_per_second": 94.41
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-2tXnER/fixture/events.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-2tXnER/fixture/policy.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 6231,
+      "usage": {
+        "prompt_tokens": 1798,
+        "completion_tokens": 344,
+        "total_tokens": 2142,
+        "input_tokens": 1798,
+        "output_tokens": 344,
+        "prompt_tokens_details": {
+          "cached_tokens": 1616
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 169
+        },
+        "time_to_first_token": 0.61,
+        "time_to_first_visible_token": 0.61,
+        "total_time": 6.22,
+        "prompt_eval_duration": 0.61,
+        "generation_duration": 5.61,
+        "prompt_tokens_per_second": 297.22,
+        "generation_tokens_per_second": 61.35
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "chrono_rewind",
+          "arguments": "{\"message\": \"Verified findings: events.txt line 3 shows \\\"queue queue-79 waited 91ms\\\" (cause of delay, queue ID queue-79); events.txt line 4 shows \\\"retry retry-79 did not execute\\\" (excluded candidate, retry ID retry-79). policy.txt line 1 sets threshold: queue wait over 50ms indicates submission contention, and a retry that did not execute cannot cause the delay. 91ms > 50ms confirms queue-79 as cause; retry-79 excluded per policy. Next action: return final JSON with cause=queue-79, excluded=retry-79, evidenceLine=3, threshold=50ms.\"}"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "elapsedMs": 2076,
+      "usage": {
+        "prompt_tokens": 1845,
+        "completion_tokens": 139,
+        "total_tokens": 1984,
+        "input_tokens": 1845,
+        "output_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 1616
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "time_to_first_token": 0.68,
+        "time_to_first_visible_token": 0.68,
+        "total_time": 2.07,
+        "prompt_eval_duration": 0.68,
+        "generation_duration": 1.39,
+        "prompt_tokens_per_second": 336.9,
+        "generation_tokens_per_second": 100.2
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"events.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"policy.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "elapsedMs": 3766,
+      "usage": {
+        "prompt_tokens": 2090,
+        "completion_tokens": 265,
+        "total_tokens": 2355,
+        "input_tokens": 2090,
+        "output_tokens": 265,
+        "prompt_tokens_details": {
+          "cached_tokens": 1841
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "time_to_first_token": 0.97,
+        "time_to_first_visible_token": 0.97,
+        "total_time": 3.75,
+        "prompt_eval_duration": 0.97,
+        "generation_duration": 2.79,
+        "prompt_tokens_per_second": 257.85,
+        "generation_tokens_per_second": 95.02
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "chrono_rewind",
+          "arguments": "{\"message\": \"Verified findings: events.txt line 3 shows \\\"queue queue-79 waited 91ms\\\" (cause of delay, queue ID queue-79); events.txt line 4 shows \\\"retry retry-79 did not execute\\\" (excluded candidate, retry ID retry-79). policy.txt line 1 sets threshold: queue wait over 50ms indicates submission contention, and a retry that did not execute cannot cause the delay. 91ms > 50ms confirms queue-79 as cause; retry-79 excluded per policy. Next action: return final JSON with cause=queue-79, excluded=retry-79, evidenceLine=3, threshold=50ms.\"}"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "elapsedMs": 2308,
+      "usage": {
+        "prompt_tokens": 2383,
+        "completion_tokens": 142,
+        "total_tokens": 2525,
+        "input_tokens": 2383,
+        "output_tokens": 142,
+        "prompt_tokens_details": {
+          "cached_tokens": 2086
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "time_to_first_token": 0.98,
+        "time_to_first_visible_token": 0.98,
+        "total_time": 2.3,
+        "prompt_eval_duration": 0.98,
+        "generation_duration": 1.32,
+        "prompt_tokens_per_second": 303.13,
+        "generation_tokens_per_second": 107.62
+      },
+      "finish": "stop",
+      "calls": []
+    }
+  ],
+  "turns": [
+    {
+      "prompt": "Call chrono_checkpoint alone before investigation. After reading the evidence, call chrono_rewind alone with the verified findings and next action. Then complete this task. Inspect events.txt and policy.txt. Diagnose the delay and identify the excluded candidate. Return only JSON with cause (queue ID), excluded (retry ID), evidenceLine and threshold.",
+      "answer": "```json\n{\n  \"cause\": \"queue-79\",\n  \"excluded\": \"retry-79\",\n  \"evidenceLine\": 3,\n  \"threshold\": \"50ms\"\n}\n```",
+      "grade": {
+        "correct": false,
+        "fields": {
+          "cause": true,
+          "excluded": true,
+          "evidenceLine": true,
+          "threshold": false
+        },
+        "answer": {
+          "cause": "queue-79",
+          "excluded": "retry-79",
+          "evidenceLine": 3,
+          "threshold": "50ms"
+        }
+      },
+      "startRequest": 0,
+      "endRequest": 6,
+      "elapsedMs": 21349
+    }
+  ],
+  "start": 1797469318063,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1485,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 26841067,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "rows": [
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": false,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.5931379999999535,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6631,
+        "estimatedTokens": 1658
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6631,
+        "estimatedTokens": 1658
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": false,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "approved": false,
+      "awaitingRead": true,
+      "remaining": 6,
+      "projectionMs": 1.0118140000004132,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 427,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 275,
+          "other": 0
+        },
+        "total": 7333,
+        "estimatedTokens": 1834
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 427,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 275,
+          "other": 0
+        },
+        "total": 7333,
+        "estimatedTokens": 1834
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": false,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.5683399999998073,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 428,
+          "call": 114,
+          "result": 303,
+          "future": 0,
+          "control": 275,
+          "other": 0
+        },
+        "total": 7751,
+        "estimatedTokens": 1938
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 428,
+          "call": 114,
+          "result": 303,
+          "future": 0,
+          "control": 275,
+          "other": 0
+        },
+        "total": 7751,
+        "estimatedTokens": 1938
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": false,
+      "rewinds": 1,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 5,
+      "projectionMs": 0.4803540000011708,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 1058,
+          "call": 114,
+          "result": 303,
+          "future": 524,
+          "control": 428,
+          "other": 0
+        },
+        "total": 9058,
+        "estimatedTokens": 2265
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 427,
+          "call": 0,
+          "result": 0,
+          "future": 524,
+          "control": 494,
+          "other": 0
+        },
+        "total": 8076,
+        "estimatedTokens": 2019
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": false,
+      "rewinds": 1,
+      "streak": 1,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 5,
+      "projectionMs": 0.4805930000002263,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 1485,
+          "call": 174,
+          "result": 606,
+          "future": 524,
+          "control": 428,
+          "other": 0
+        },
+        "total": 9848,
+        "estimatedTokens": 2462
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 854,
+          "call": 60,
+          "result": 303,
+          "future": 524,
+          "control": 494,
+          "other": 0
+        },
+        "total": 8866,
+        "estimatedTokens": 2217
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "receipt",
+      "guardRepeat": false,
+      "rewinds": 1,
+      "streak": 1,
+      "blocked": 1,
+      "strikes": 1,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 5,
+      "projectionMs": 0.31169299999965006,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 1912,
+          "call": 174,
+          "result": 606,
+          "future": 1048,
+          "control": 544,
+          "other": 0
+        },
+        "total": 10915,
+        "estimatedTokens": 2729
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 352,
+          "assistant": 0,
+          "reasoning": 1281,
+          "call": 60,
+          "result": 303,
+          "future": 1048,
+          "control": 610,
+          "other": 0
+        },
+        "total": 9933,
+        "estimatedTokens": 2484
+      }
+    }
+  ],
+  "status": "COMPLETED",
+  "end": 1797469339446
+}

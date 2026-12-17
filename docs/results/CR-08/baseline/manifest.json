@@ -1,0 +1,131 @@
+{
+  "spec": {
+    "name": "baseline",
+    "kind": "ledger",
+    "seed": 61,
+    "output": "docs/results/CR-08/baseline",
+    "requestTimeoutMs": 360000,
+    "turnTimeoutMs": 420000,
+    "plugin": false,
+    "pluginRoot": ".lab/variants/static",
+    "largeLedger": true,
+    "ledgerForce": false,
+    "delivery": "note",
+    "requireRead": true
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 2350,
+      "usage": {
+        "prompt_tokens": 1098,
+        "completion_tokens": 74,
+        "total_tokens": 1172,
+        "input_tokens": 1098,
+        "output_tokens": 74,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 40
+        },
+        "time_to_first_token": 1.52,
+        "time_to_first_visible_token": 1.53,
+        "total_time": 2.28,
+        "prompt_eval_duration": 1.52,
+        "generation_duration": 0.75,
+        "prompt_tokens_per_second": 720.08,
+        "generation_tokens_per_second": 98.35
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-Lfdvr3/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 26971,
+      "usage": {
+        "prompt_tokens": 13399,
+        "completion_tokens": 307,
+        "total_tokens": 13706,
+        "input_tokens": 13399,
+        "output_tokens": 307,
+        "prompt_tokens_details": {
+          "cached_tokens": 1094
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 231
+        },
+        "time_to_first_token": 22.29,
+        "time_to_first_visible_token": 22.29,
+        "total_time": 26.95,
+        "prompt_eval_duration": 22.29,
+        "generation_duration": 4.66,
+        "prompt_tokens_per_second": 552.14,
+        "generation_tokens_per_second": 65.86
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-Lfdvr3/fixture/current.txt\", \"offset\": 429}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 23613,
+      "usage": {
+        "prompt_tokens": 26101,
+        "completion_tokens": 80,
+        "total_tokens": 26181,
+        "input_tokens": 26101,
+        "output_tokens": 80,
+        "prompt_tokens_details": {
+          "cached_tokens": 13395
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32
+        },
+        "time_to_first_token": 22.15,
+        "time_to_first_visible_token": 22.15,
+        "total_time": 23.59,
+        "prompt_eval_duration": 22.15,
+        "generation_duration": 1.44,
+        "prompt_tokens_per_second": 573.58,
+        "generation_tokens_per_second": 55.68
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 855, \"path\": \"/tmp/chrono-Lfdvr3/fixture/current.txt\"}"
+        }
+      ]
+    }
+  ],
+  "turns": [],
+  "start": 1797469553790,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1530,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 26970015,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "status": "FAILED",
+  "error": "AbortError: This operation was aborted",
+  "end": 1797469638380
+}

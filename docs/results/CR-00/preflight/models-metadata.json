@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "models": [
+    {
+      "id": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+      "object": "model",
+      "model_type": "vlm",
+      "max_model_len": 96000
+    }
+  ]
+}

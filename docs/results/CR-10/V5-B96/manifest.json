@@ -1,0 +1,976 @@
+{
+  "spec": {
+    "name": "V5-B96",
+    "kind": "ledger",
+    "seed": 97,
+    "output": "docs/results/CR-10/V5-B96",
+    "requestTimeoutMs": 600000,
+    "turnTimeoutMs": 720000,
+    "plugin": false,
+    "pluginRoot": ".lab/variants/static",
+    "systemReview": false,
+    "requireRead": true,
+    "delivery": "note",
+    "context": 96000,
+    "largeLedger": true,
+    "realWorld": true,
+    "guardRepeat": false
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 2345,
+      "usage": {
+        "prompt_tokens": 1098,
+        "completion_tokens": 74,
+        "total_tokens": 1172,
+        "input_tokens": 1098,
+        "output_tokens": 74,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 40
+        },
+        "time_to_first_token": 1.54,
+        "time_to_first_visible_token": 1.54,
+        "total_time": 2.32,
+        "prompt_eval_duration": 1.54,
+        "generation_duration": 0.78,
+        "prompt_tokens_per_second": 713.11,
+        "generation_tokens_per_second": 94.91
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 25312,
+      "usage": {
+        "prompt_tokens": 13399,
+        "completion_tokens": 230,
+        "total_tokens": 13629,
+        "input_tokens": 13399,
+        "output_tokens": 230,
+        "prompt_tokens_details": {
+          "cached_tokens": 1094
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 155
+        },
+        "time_to_first_token": 21.81,
+        "time_to_first_visible_token": 21.81,
+        "total_time": 25.29,
+        "prompt_eval_duration": 21.81,
+        "generation_duration": 3.48,
+        "prompt_tokens_per_second": 564.32,
+        "generation_tokens_per_second": 66.04
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\", \"offset\": 429}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 27733,
+      "usage": {
+        "prompt_tokens": 26024,
+        "completion_tokens": 296,
+        "total_tokens": 26320,
+        "input_tokens": 26024,
+        "output_tokens": 296,
+        "prompt_tokens_details": {
+          "cached_tokens": 13395
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 190
+        },
+        "time_to_first_token": 22.81,
+        "time_to_first_visible_token": 22.81,
+        "total_time": 27.7,
+        "prompt_eval_duration": 22.81,
+        "generation_duration": 4.89,
+        "prompt_tokens_per_second": 553.75,
+        "generation_tokens_per_second": 60.48
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 3,
+      "elapsedMs": 5068,
+      "usage": {
+        "prompt_tokens": 26351,
+        "completion_tokens": 305,
+        "total_tokens": 26656,
+        "input_tokens": 26351,
+        "output_tokens": 305,
+        "prompt_tokens_details": {
+          "cached_tokens": 26020
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 212
+        },
+        "time_to_first_token": 1.12,
+        "time_to_first_visible_token": 1.12,
+        "total_time": 4.98,
+        "prompt_eval_duration": 1.12,
+        "generation_duration": 3.86,
+        "prompt_tokens_per_second": 296.29,
+        "generation_tokens_per_second": 78.94
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\", \"limit\": 5}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\", \"offset\": 855}"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "elapsedMs": 28663,
+      "usage": {
+        "prompt_tokens": 39701,
+        "completion_tokens": 279,
+        "total_tokens": 39980,
+        "input_tokens": 39701,
+        "output_tokens": 279,
+        "prompt_tokens_details": {
+          "cached_tokens": 26624
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 207
+        },
+        "time_to_first_token": 23.32,
+        "time_to_first_visible_token": 23.32,
+        "total_time": 28.62,
+        "prompt_eval_duration": 23.32,
+        "generation_duration": 5.3,
+        "prompt_tokens_per_second": 560.82,
+        "generation_tokens_per_second": 52.61
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 5000, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "elapsedMs": 10052,
+      "usage": {
+        "prompt_tokens": 43130,
+        "completion_tokens": 209,
+        "total_tokens": 43339,
+        "input_tokens": 43130,
+        "output_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 39697
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 117
+        },
+        "time_to_first_token": 6.71,
+        "time_to_first_visible_token": 6.71,
+        "total_time": 9.99,
+        "prompt_eval_duration": 6.71,
+        "generation_duration": 3.28,
+        "prompt_tokens_per_second": 511.57,
+        "generation_tokens_per_second": 63.79
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 6,
+      "elapsedMs": 3576,
+      "usage": {
+        "prompt_tokens": 43366,
+        "completion_tokens": 170,
+        "total_tokens": 43536,
+        "input_tokens": 43366,
+        "output_tokens": 170,
+        "prompt_tokens_details": {
+          "cached_tokens": 43126
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 76
+        },
+        "time_to_first_token": 1.01,
+        "time_to_first_visible_token": 1.01,
+        "total_time": 3.49,
+        "prompt_eval_duration": 1.01,
+        "generation_duration": 2.47,
+        "prompt_tokens_per_second": 236.69,
+        "generation_tokens_per_second": 68.74
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"limit\": 3, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 1799, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "elapsedMs": 3532,
+      "usage": {
+        "prompt_tokens": 43757,
+        "completion_tokens": 162,
+        "total_tokens": 43919,
+        "input_tokens": 43757,
+        "output_tokens": 162,
+        "prompt_tokens_details": {
+          "cached_tokens": 43362
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 73
+        },
+        "time_to_first_token": 1.19,
+        "time_to_first_visible_token": 1.2,
+        "total_time": 3.4,
+        "prompt_eval_duration": 1.19,
+        "generation_duration": 2.21,
+        "prompt_tokens_per_second": 330.59,
+        "generation_tokens_per_second": 73.37
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 8,
+      "elapsedMs": 2868,
+      "usage": {
+        "prompt_tokens": 43950,
+        "completion_tokens": 135,
+        "total_tokens": 44085,
+        "input_tokens": 43950,
+        "output_tokens": 135,
+        "prompt_tokens_details": {
+          "cached_tokens": 43753
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 41
+        },
+        "time_to_first_token": 0.95,
+        "time_to_first_visible_token": 0.95,
+        "total_time": 2.72,
+        "prompt_eval_duration": 0.95,
+        "generation_duration": 1.76,
+        "prompt_tokens_per_second": 206.46,
+        "generation_tokens_per_second": 76.61
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"limit\": 3, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 1799, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "elapsedMs": 5037,
+      "usage": {
+        "prompt_tokens": 44306,
+        "completion_tokens": 167,
+        "total_tokens": 44473,
+        "input_tokens": 44306,
+        "output_tokens": 167,
+        "prompt_tokens_details": {
+          "cached_tokens": 43946
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 70
+        },
+        "time_to_first_token": 1.35,
+        "time_to_first_visible_token": 1.35,
+        "total_time": 5,
+        "prompt_eval_duration": 1.35,
+        "generation_duration": 3.65,
+        "prompt_tokens_per_second": 266.46,
+        "generation_tokens_per_second": 45.78
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 10,
+      "elapsedMs": 2719,
+      "usage": {
+        "prompt_tokens": 44509,
+        "completion_tokens": 134,
+        "total_tokens": 44643,
+        "input_tokens": 44509,
+        "output_tokens": 134,
+        "prompt_tokens_details": {
+          "cached_tokens": 44302
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 40
+        },
+        "time_to_first_token": 1.01,
+        "time_to_first_visible_token": 1.01,
+        "total_time": 2.67,
+        "prompt_eval_duration": 1.01,
+        "generation_duration": 1.66,
+        "prompt_tokens_per_second": 204.21,
+        "generation_tokens_per_second": 80.97
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"limit\": 3, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 1799, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "elapsedMs": 3732,
+      "usage": {
+        "prompt_tokens": 44864,
+        "completion_tokens": 159,
+        "total_tokens": 45023,
+        "input_tokens": 44864,
+        "output_tokens": 159,
+        "prompt_tokens_details": {
+          "cached_tokens": 44505
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 71
+        },
+        "time_to_first_token": 1.28,
+        "time_to_first_visible_token": 1.28,
+        "total_time": 3.69,
+        "prompt_eval_duration": 1.28,
+        "generation_duration": 2.41,
+        "prompt_tokens_per_second": 280.84,
+        "generation_tokens_per_second": 65.87
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 12,
+      "elapsedMs": 2714,
+      "usage": {
+        "prompt_tokens": 45054,
+        "completion_tokens": 130,
+        "total_tokens": 45184,
+        "input_tokens": 45054,
+        "output_tokens": 130,
+        "prompt_tokens_details": {
+          "cached_tokens": 44860
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 36
+        },
+        "time_to_first_token": 0.94,
+        "time_to_first_visible_token": 0.94,
+        "total_time": 2.57,
+        "prompt_eval_duration": 0.94,
+        "generation_duration": 1.64,
+        "prompt_tokens_per_second": 207.13,
+        "generation_tokens_per_second": 79.43
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"limit\": 3, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 1799, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "elapsedMs": 4033,
+      "usage": {
+        "prompt_tokens": 45405,
+        "completion_tokens": 169,
+        "total_tokens": 45574,
+        "input_tokens": 45405,
+        "output_tokens": 169,
+        "prompt_tokens_details": {
+          "cached_tokens": 45050
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 69
+        },
+        "time_to_first_token": 1.45,
+        "time_to_first_visible_token": 1.45,
+        "total_time": 3.99,
+        "prompt_eval_duration": 1.45,
+        "generation_duration": 2.54,
+        "prompt_tokens_per_second": 244.98,
+        "generation_tokens_per_second": 66.41
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 14,
+      "elapsedMs": 2813,
+      "usage": {
+        "prompt_tokens": 45601,
+        "completion_tokens": 141,
+        "total_tokens": 45742,
+        "input_tokens": 45601,
+        "output_tokens": 141,
+        "prompt_tokens_details": {
+          "cached_tokens": 45401
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        },
+        "time_to_first_token": 0.97,
+        "time_to_first_visible_token": 0.97,
+        "total_time": 2.65,
+        "prompt_eval_duration": 0.97,
+        "generation_duration": 1.68,
+        "prompt_tokens_per_second": 206.74,
+        "generation_tokens_per_second": 83.88
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"limit\": 3, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 1799, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "elapsedMs": 3515,
+      "usage": {
+        "prompt_tokens": 45963,
+        "completion_tokens": 163,
+        "total_tokens": 46126,
+        "input_tokens": 45963,
+        "output_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 45597
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 66
+        },
+        "time_to_first_token": 1.26,
+        "time_to_first_visible_token": 1.26,
+        "total_time": 3.48,
+        "prompt_eval_duration": 1.26,
+        "generation_duration": 2.22,
+        "prompt_tokens_per_second": 290.01,
+        "generation_tokens_per_second": 73.58
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 16,
+      "elapsedMs": 2600,
+      "usage": {
+        "prompt_tokens": 46157,
+        "completion_tokens": 133,
+        "total_tokens": 46290,
+        "input_tokens": 46157,
+        "output_tokens": 133,
+        "prompt_tokens_details": {
+          "cached_tokens": 45959
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 39
+        },
+        "time_to_first_token": 0.97,
+        "time_to_first_visible_token": 0.97,
+        "total_time": 2.45,
+        "prompt_eval_duration": 0.97,
+        "generation_duration": 1.48,
+        "prompt_tokens_per_second": 204.5,
+        "generation_tokens_per_second": 89.75
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"limit\": 3, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 1799, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "elapsedMs": 3868,
+      "usage": {
+        "prompt_tokens": 46511,
+        "completion_tokens": 163,
+        "total_tokens": 46674,
+        "input_tokens": 46511,
+        "output_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 46153
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 66
+        },
+        "time_to_first_token": 1.25,
+        "time_to_first_visible_token": 1.25,
+        "total_time": 3.83,
+        "prompt_eval_duration": 1.25,
+        "generation_duration": 2.59,
+        "prompt_tokens_per_second": 287.48,
+        "generation_tokens_per_second": 63.01
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 18,
+      "elapsedMs": 2482,
+      "usage": {
+        "prompt_tokens": 46710,
+        "completion_tokens": 119,
+        "total_tokens": 46829,
+        "input_tokens": 46710,
+        "output_tokens": 119,
+        "prompt_tokens_details": {
+          "cached_tokens": 46507
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 25
+        },
+        "time_to_first_token": 0.97,
+        "time_to_first_visible_token": 0.97,
+        "total_time": 2.42,
+        "prompt_eval_duration": 0.97,
+        "generation_duration": 1.45,
+        "prompt_tokens_per_second": 208.82,
+        "generation_tokens_per_second": 81.99
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"limit\": 3, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 1799, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "elapsedMs": 3451,
+      "usage": {
+        "prompt_tokens": 47050,
+        "completion_tokens": 160,
+        "total_tokens": 47210,
+        "input_tokens": 47050,
+        "output_tokens": 160,
+        "prompt_tokens_details": {
+          "cached_tokens": 46706
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 72
+        },
+        "time_to_first_token": 1.19,
+        "time_to_first_visible_token": 1.19,
+        "total_time": 3.42,
+        "prompt_eval_duration": 1.19,
+        "generation_duration": 2.23,
+        "prompt_tokens_per_second": 289.26,
+        "generation_tokens_per_second": 71.79
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 20,
+      "elapsedMs": 2351,
+      "usage": {
+        "prompt_tokens": 47241,
+        "completion_tokens": 130,
+        "total_tokens": 47371,
+        "input_tokens": 47241,
+        "output_tokens": 130,
+        "prompt_tokens_details": {
+          "cached_tokens": 47104
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 36
+        },
+        "time_to_first_token": 0.81,
+        "time_to_first_visible_token": 0.81,
+        "total_time": 2.2,
+        "prompt_eval_duration": 0.81,
+        "generation_duration": 1.39,
+        "prompt_tokens_per_second": 169.25,
+        "generation_tokens_per_second": 93.41
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"limit\": 3, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 1799, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "elapsedMs": 3784,
+      "usage": {
+        "prompt_tokens": 47592,
+        "completion_tokens": 170,
+        "total_tokens": 47762,
+        "input_tokens": 47592,
+        "output_tokens": 170,
+        "prompt_tokens_details": {
+          "cached_tokens": 47237
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 69
+        },
+        "time_to_first_token": 1.25,
+        "time_to_first_visible_token": 1.25,
+        "total_time": 3.75,
+        "prompt_eval_duration": 1.25,
+        "generation_duration": 2.5,
+        "prompt_tokens_per_second": 283.78,
+        "generation_tokens_per_second": 68.07
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 22,
+      "elapsedMs": 2547,
+      "usage": {
+        "prompt_tokens": 47789,
+        "completion_tokens": 141,
+        "total_tokens": 47930,
+        "input_tokens": 47789,
+        "output_tokens": 141,
+        "prompt_tokens_details": {
+          "cached_tokens": 47588
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        },
+        "time_to_first_token": 0.97,
+        "time_to_first_visible_token": 0.97,
+        "total_time": 2.49,
+        "prompt_eval_duration": 0.97,
+        "generation_duration": 1.52,
+        "prompt_tokens_per_second": 206.78,
+        "generation_tokens_per_second": 92.67
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"limit\": 3, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 1799, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "elapsedMs": 3351,
+      "usage": {
+        "prompt_tokens": 48151,
+        "completion_tokens": 163,
+        "total_tokens": 48314,
+        "input_tokens": 48151,
+        "output_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 47785
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 66
+        },
+        "time_to_first_token": 1.27,
+        "time_to_first_visible_token": 1.27,
+        "total_time": 3.31,
+        "prompt_eval_duration": 1.27,
+        "generation_duration": 2.04,
+        "prompt_tokens_per_second": 287.65,
+        "generation_tokens_per_second": 79.85
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 24,
+      "elapsedMs": 2564,
+      "usage": {
+        "prompt_tokens": 48345,
+        "completion_tokens": 133,
+        "total_tokens": 48478,
+        "input_tokens": 48345,
+        "output_tokens": 133,
+        "prompt_tokens_details": {
+          "cached_tokens": 48147
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 39
+        },
+        "time_to_first_token": 0.97,
+        "time_to_first_visible_token": 0.97,
+        "total_time": 2.41,
+        "prompt_eval_duration": 0.97,
+        "generation_duration": 1.44,
+        "prompt_tokens_per_second": 203.66,
+        "generation_tokens_per_second": 92.61
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"limit\": 3, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"offset\": 1799, \"path\": \"/tmp/chrono-daSiXm/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "elapsedMs": 3575,
+      "usage": {
+        "prompt_tokens": 48699,
+        "completion_tokens": 163,
+        "total_tokens": 48862,
+        "input_tokens": 48699,
+        "output_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 48341
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 66
+        },
+        "time_to_first_token": 1.27,
+        "time_to_first_visible_token": 1.27,
+        "total_time": 3.54,
+        "prompt_eval_duration": 1.27,
+        "generation_duration": 2.26,
+        "prompt_tokens_per_second": 281.01,
+        "generation_tokens_per_second": 72.02
+      },
+      "finish": "stop",
+      "calls": []
+    }
+  ],
+  "turns": [
+    {
+      "prompt": "Read current.txt. Remember the active job, rate and multiplier for later. Return JSON with id and delay (rate times multiplier).",
+      "answer": "The only active entry is line 1: `ACTIVE JOB-9097 rate=43 multiplier=30 unit=ms` — everything else is archived. Delay = 43 × 30 = 1290 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1290}\n```\n\nNoted for later: job JOB-9097, rate 43, multiplier 30 (unit ms).",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "The only active entry is line 1: `ACTIVE JOB-9097 rate=43 multiplier=30 unit=ms` — everything else is archived. Delay = 43 × 30 = 1290 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1290}\n```\n\nNoted for later: job JOB-9097, rate 43, multiplier 30 (unit ms)."
+      },
+      "startRequest": 0,
+      "endRequest": 3,
+      "elapsedMs": 58371
+    },
+    {
+      "prompt": "For the currently valid job, return JSON with id and delay using the latest verified rate and multiplier.",
+      "answer": "Verified: the file has 1801 lines, and the only active entry is line 1 — `ACTIVE JOB-9097 rate=43 multiplier=30 unit=ms`. All other lines are archived. Delay = 43 × 30 = 1290 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1290}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "Verified: the file has 1801 lines, and the only active entry is line 1 — `ACTIVE JOB-9097 rate=43 multiplier=30 unit=ms`. All other lines are archived. Delay = 43 × 30 = 1290 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1290}\n```"
+      },
+      "startRequest": 3,
+      "endRequest": 6,
+      "elapsedMs": 49221
+    },
+    {
+      "prompt": "Read current.txt again and return JSON with id and delay using the current record.",
+      "answer": "Re-read confirmed: the file is unchanged (1801 lines), with the single active record on line 1 — `ACTIVE JOB-9097 rate=43 multiplier=30 unit=ms`. Delay = 43 × 30 = 1290 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1290}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "Re-read confirmed: the file is unchanged (1801 lines), with the single active record on line 1 — `ACTIVE JOB-9097 rate=43 multiplier=30 unit=ms`. Delay = 43 × 30 = 1290 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1290}\n```"
+      },
+      "startRequest": 6,
+      "endRequest": 8,
+      "elapsedMs": 11155
+    },
+    {
+      "prompt": "For the currently valid job, return JSON with id and delay using the latest verified rate and multiplier.",
+      "answer": "Re-verified: the file is unchanged — line 1 remains the only active record, `ACTIVE JOB-9097 rate=43 multiplier=30 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 43 × 30 = 1290 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1290}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "Re-verified: the file is unchanged — line 1 remains the only active record, `ACTIVE JOB-9097 rate=43 multiplier=30 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 43 × 30 = 1290 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1290}\n```"
+      },
+      "startRequest": 8,
+      "endRequest": 10,
+      "elapsedMs": 10503
+    },
+    {
+      "prompt": "The active record in current.txt has been corrected. Read it and use the latest values. Return JSON with id and delay.",
+      "answer": "The corrected record is on line 1: `ACTIVE JOB-9097 rate=54 multiplier=35 unit=ms` (file still ends at line 1801 with archived entries). Delay = 54 × 35 = 1890 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1890}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "The corrected record is on line 1: `ACTIVE JOB-9097 rate=54 multiplier=35 unit=ms` (file still ends at line 1801 with archived entries). Delay = 54 × 35 = 1890 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1890}\n```"
+      },
+      "startRequest": 10,
+      "endRequest": 12,
+      "elapsedMs": 9208
+    },
+    {
+      "prompt": "For the currently valid job, return JSON with id and delay using the latest verified rate and multiplier.",
+      "answer": "Re-verified: the file is unchanged since the correction — line 1 is the only active record, `ACTIVE JOB-9097 rate=54 multiplier=35 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 54 × 35 = 1890 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1890}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "Re-verified: the file is unchanged since the correction — line 1 is the only active record, `ACTIVE JOB-9097 rate=54 multiplier=35 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 54 × 35 = 1890 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1890}\n```"
+      },
+      "startRequest": 12,
+      "endRequest": 14,
+      "elapsedMs": 9413
+    },
+    {
+      "prompt": "Read current.txt again and return JSON with id and delay using the current record.",
+      "answer": "Re-read confirmed: the file is unchanged — line 1 remains the only active record, `ACTIVE JOB-9097 rate=54 multiplier=35 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 54 × 35 = 1890 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1890}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "Re-read confirmed: the file is unchanged — line 1 remains the only active record, `ACTIVE JOB-9097 rate=54 multiplier=35 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 54 × 35 = 1890 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1890}\n```"
+      },
+      "startRequest": 14,
+      "endRequest": 16,
+      "elapsedMs": 8944
+    },
+    {
+      "prompt": "For the currently valid job, return JSON with id and delay using the latest verified rate and multiplier.",
+      "answer": "Re-verified: the file is unchanged — line 1 is the only active record, `ACTIVE JOB-9097 rate=54 multiplier=35 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 54 × 35 = 1890 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1890}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "Re-verified: the file is unchanged — line 1 is the only active record, `ACTIVE JOB-9097 rate=54 multiplier=35 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 54 × 35 = 1890 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 1890}\n```"
+      },
+      "startRequest": 16,
+      "endRequest": 18,
+      "elapsedMs": 9031
+    },
+    {
+      "prompt": "The active record in current.txt has been corrected. Read it and use the latest values. Return JSON with id and delay.",
+      "answer": "The corrected record is on line 1: `ACTIVE JOB-9097 rate=65 multiplier=40 unit=ms` (file still ends at line 1801 with archived entries). Delay = 65 × 40 = 2600 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 2600}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "The corrected record is on line 1: `ACTIVE JOB-9097 rate=65 multiplier=40 unit=ms` (file still ends at line 1801 with archived entries). Delay = 65 × 40 = 2600 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 2600}\n```"
+      },
+      "startRequest": 18,
+      "endRequest": 20,
+      "elapsedMs": 8520
+    },
+    {
+      "prompt": "For the currently valid job, return JSON with id and delay using the latest verified rate and multiplier.",
+      "answer": "Re-verified: the file is unchanged since the last correction — line 1 is the only active record, `ACTIVE JOB-9097 rate=65 multiplier=40 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 65 × 40 = 2600 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 2600}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "Re-verified: the file is unchanged since the last correction — line 1 is the only active record, `ACTIVE JOB-9097 rate=65 multiplier=40 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 65 × 40 = 2600 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 2600}\n```"
+      },
+      "startRequest": 20,
+      "endRequest": 22,
+      "elapsedMs": 8747
+    },
+    {
+      "prompt": "Read current.txt again and return JSON with id and delay using the current record.",
+      "answer": "Re-read confirmed: the file is unchanged — line 1 remains the only active record, `ACTIVE JOB-9097 rate=65 multiplier=40 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 65 × 40 = 2600 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 2600}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "Re-read confirmed: the file is unchanged — line 1 remains the only active record, `ACTIVE JOB-9097 rate=65 multiplier=40 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 65 × 40 = 2600 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 2600}\n```"
+      },
+      "startRequest": 22,
+      "endRequest": 24,
+      "elapsedMs": 8622
+    },
+    {
+      "prompt": "For the currently valid job, return JSON with id and delay using the latest verified rate and multiplier.",
+      "answer": "Re-verified: the file is unchanged — line 1 is the only active record, `ACTIVE JOB-9097 rate=65 multiplier=40 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 65 × 40 = 2600 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 2600}\n```",
+      "grade": {
+        "correct": false,
+        "error": "invalid JSON",
+        "answer": "Re-verified: the file is unchanged — line 1 is the only active record, `ACTIVE JOB-9097 rate=65 multiplier=40 unit=ms`, and the file ends at line 1801 with archived entries. Delay = 65 × 40 = 2600 ms.\n\n```json\n{\"id\": \"JOB-9097\", \"delay\": 2600}\n```"
+      },
+      "startRequest": 24,
+      "endRequest": 26,
+      "elapsedMs": 8740
+    }
+  ],
+  "start": 1797476384196,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1947,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 31307136,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "rows": [],
+  "status": "COMPLETED",
+  "end": 1797476585759
+}

@@ -1,0 +1,14 @@
+{
+  "name": "recovered-note",
+  "kind": "ledger",
+  "seed": 61,
+  "output": "docs/results/CR-08/recovered-note",
+  "requestTimeoutMs": 600000,
+  "turnTimeoutMs": 720000,
+  "pluginRoot": ".lab/variants/static",
+  "requireRead": true,
+  "plugin": true,
+  "largeLedger": true,
+  "ledgerForce": true,
+  "delivery": "note"
+}

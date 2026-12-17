@@ -1,0 +1,37 @@
+--- a/index.js
++++ b/index.js
+@@ -11,6 +11,7 @@
+   'Include the evidence and finding in the note. Omit the checklist.',
+ ].join(' ')
+ 
++const noteGuidance = "Preserve relevant verified facts, evidence locations, constraints, rejected alternatives, uncertainty and next actions when applicable."
+ const tools = {
+   checkpoint: [
+     'purpose',
+@@ -91,7 +92,7 @@
+       for (const [action, [field, description]] of Object.entries(controls)) {
+         editor.add({
+           name: 'chrono_' + action,
+-          description: review && action === 'rewind' ? description + ' ' + reviewQuestions : description,
++          description: action === 'rewind' ? description + ' ' + noteGuidance : review && action === 'rewind' ? description + ' ' + reviewQuestions : description,
+           options: { codemode: false },
+           input: {
+             type: 'object',
+@@ -143,17 +144,7 @@
+         })
+         const projectionMs = performance.now() - start
+         const before = diagnostics && metrics(e, e.messages)
+-        if (
+-          !projected || projected.strikes >= 2 || projected.remaining === 0 ||
+-          projected.streak >= options.perTurn
+-        ) {
+-          for (const action of Object.keys(controls)) delete e.tools['chrono_' + action]
+-        }
+         if (!projected) return
+-        if (preflight) {
+-          if (!projected.approved) delete e.tools.chrono_send
+-          else delete e.tools.chrono_rewind
+-        } else if (projected.awaitingRead) delete e.tools.chrono_rewind
+         const { messages, ...counts } = projected
+         e.messages = messages
+         if (diagnostics) {

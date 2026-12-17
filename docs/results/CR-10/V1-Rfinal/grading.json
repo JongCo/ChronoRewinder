@@ -1,0 +1,28 @@
+{
+  "turns": [
+    {
+      "factor": 44,
+      "offset": 29
+    },
+    {
+      "factor": 61,
+      "offset": 36
+    },
+    {
+      "factor": 78,
+      "offset": 43
+    },
+    {
+      "factor": 12,
+      "offset": 50
+    },
+    {
+      "factor": 29,
+      "offset": 57
+    },
+    {
+      "factor": 46,
+      "offset": 64
+    }
+  ]
+}

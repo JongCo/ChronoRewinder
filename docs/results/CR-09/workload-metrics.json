@@ -1,0 +1,134 @@
+{
+  "analysis-B96": {
+    "status": "COMPLETED",
+    "correct": 0,
+    "turns": 1,
+    "seconds": 44.708,
+    "approved": null,
+    "reads": 6,
+    "testsCalled": 0,
+    "publicTests": "N/A",
+    "requests": 5
+  },
+  "analysis-Bsmall": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 25.973,
+    "approved": null,
+    "reads": 6,
+    "testsCalled": 0,
+    "publicTests": "N/A",
+    "requests": 6
+  },
+  "analysis-Rauto": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 26.446,
+    "approved": 0,
+    "reads": 6,
+    "testsCalled": 0,
+    "publicTests": "N/A",
+    "requests": 6
+  },
+  "fix-B96": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 18.778,
+    "approved": null,
+    "reads": 6,
+    "testsCalled": 1,
+    "publicTests": "PASS",
+    "requests": 7
+  },
+  "fix-Bsmall": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 17.719,
+    "approved": null,
+    "reads": 6,
+    "testsCalled": 1,
+    "publicTests": "PASS",
+    "requests": 6
+  },
+  "fix-Rauto": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 18.919,
+    "approved": 0,
+    "reads": 6,
+    "testsCalled": 1,
+    "publicTests": "PASS",
+    "requests": 6
+  },
+  "feature-B96": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 16.035,
+    "approved": null,
+    "reads": 5,
+    "testsCalled": 1,
+    "publicTests": "PASS",
+    "requests": 5
+  },
+  "feature-Bsmall": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 16.991,
+    "approved": null,
+    "reads": 5,
+    "testsCalled": 1,
+    "publicTests": "PASS",
+    "requests": 5
+  },
+  "feature-Rauto": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 19.382,
+    "approved": 0,
+    "reads": 6,
+    "testsCalled": 1,
+    "publicTests": "PASS",
+    "requests": 6
+  },
+  "source-B96": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 35.135,
+    "approved": null,
+    "reads": 9,
+    "testsCalled": 2,
+    "publicTests": "PASS",
+    "requests": 9
+  },
+  "source-Bsmall": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 41.49,
+    "approved": null,
+    "reads": 9,
+    "testsCalled": 2,
+    "publicTests": "PASS",
+    "requests": 8
+  },
+  "source-Rauto": {
+    "status": "COMPLETED",
+    "correct": 1,
+    "turns": 1,
+    "seconds": 44.886,
+    "approved": 0,
+    "reads": 18,
+    "testsCalled": 2,
+    "publicTests": "PASS",
+    "requests": 15
+  }
+}

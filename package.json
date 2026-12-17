@@ -1,0 +1,26 @@
+{
+  "name": "chrono-rewinder",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Carry evidence across read-only exploration windows in OpenCode 2",
+  "exports": {
+    ".": "./index.js",
+    "./server": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "README.md",
+    "docs",
+    "test",
+    "lab"
+  ],
+  "scripts": {
+    "test": "node --test --experimental-test-isolation=none test/*.test.js",
+    "test:integration": "node lab/mock.js",
+    "bench:omlx": "node lab/live.js"
+  },
+  "engines": {
+    "node": ">=22.8"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "expected": {
+    "id": "JOB-7029",
+    "rate": 78,
+    "multiplier": 62,
+    "delay": 4836,
+    "line": 13
+  },
+  "turns": []
+}

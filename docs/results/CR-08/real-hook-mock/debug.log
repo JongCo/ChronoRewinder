@@ -1,0 +1,12 @@
+file:///lab/host.js:203
+      if (code !== 0) throw Error('OpenCode exit ' + code + ' ' + stderr.slice(-600) +
+                            ^
+
+Error: OpenCode exit 1  stdout: elay=7ms\n10: JOB-108 delay=8ms\n11: JOB-739 delay=33ms\n12: JOB-109 delay=9ms\n13: JOB-110 delay=10ms\n14: JOB-111 delay=11ms\n15: JOB-112 delay=12ms\n16: JOB-113 delay=13ms\n17: JOB-114 delay=14ms\n18: JOB-115 delay=15ms\n19: JOB-116 delay=16ms\n20: JOB-117 delay=17ms\n21: JOB-118 delay=18ms\n22: JOB-119 delay=19ms\n23: JOB-120 delay=20ms\n24: JOB-121 delay=21ms\n25: JOB-122 delay=22ms\n26: JOB-123 delay=23ms\n27: JOB-124 delay=24ms\n28: JOB-125 delay=25ms\n29: JOB-126 delay=26ms\n30: JOB-127 delay=27ms\n31: JOB-128 delay=28ms\n32: JOB-129 delay=29ms\n33: JOB-130 delay=30ms\n34: JOB-131 delay=31ms\n35: JOB-132 delay=32ms\n36: JOB-133 delay=33ms\n37: JOB-134 delay=34ms\n38: JOB-135 delay=35ms\n39: JOB-136 delay=36ms\n40: JOB-137 delay=37ms\n41: JOB-138 delay=38ms\n42: JOB-139 delay=39ms\n43: JOB-140 delay=40ms\n44: JOB-141 delay=41ms\n45: JOB-142 delay=42ms\n46: JOB-143 delay=43ms\n47: JOB-144 delay=44ms\n48: JOB-145 delay=45ms\n49: JOB-146 delay=46ms\n50: JOB-147 delay=47ms\n51: JOB-148 delay=48ms\n52: JOB-149 delay=49ms\n53: JOB-150 delay=50ms\n54: JOB-151 delay=51ms\n55: JOB-152 delay=52ms\n56: JOB-153 delay=53ms\n57: JOB-154 delay=54ms\n58: JOB-155 delay=55ms\n59: JOB-156 delay=56ms\n60: JOB-157 delay=57ms\n61: JOB-158 delay=58ms\n62: JOB-159 delay=59ms"}],"providerCall":{"executed":false},"providerResult":{"executed":false},"rawInput":"{\"path\":\"alpha.txt\"}"},"time":{"start":1797477739706,"end":1797477739722}}}}
+{"type":"step_finish","timestamp":1797477739726,"sessionID":"ses_d7dfa5737ffexVFnz6KNKrWl48","part":{"id":"prt_28205acce001cPVr6Cccs7K55t","sessionID":"ses_d7dfa5737ffexVFnz6KNKrWl48","messageID":"msg_28205ac9f001XKwpnOQIeR289z","type":"step-finish","reason":"tool-calls","cost":0,"tokens":{"input":83000,"output":30,"reasoning":0,"cache":{"read":0,"write":0}}}}
+{"type":"error","timestamp":1797477739822,"sessionID":"ses_d7dfa5737ffexVFnz6KNKrWl48","error":{"type":"compaction.failed","message":"Compaction summary did not match the required template"}}
+
+    at Object.run (file:///lab/host.js:203:29)
+    at async file:///lab/research-compaction-mock.js:40:40
+
+Node.js v26.15.0

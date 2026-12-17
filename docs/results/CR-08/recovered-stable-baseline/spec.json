@@ -1,0 +1,13 @@
+{
+  "name": "recovered-stable-baseline",
+  "kind": "ledger",
+  "seed": 60,
+  "output": "docs/results/CR-08/recovered-stable-baseline",
+  "requestTimeoutMs": 600000,
+  "turnTimeoutMs": 720000,
+  "pluginRoot": ".lab/variants/static",
+  "requireRead": true,
+  "plugin": false,
+  "stableLedger": true,
+  "delivery": "receipt"
+}

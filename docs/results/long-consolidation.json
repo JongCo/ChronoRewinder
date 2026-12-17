@@ -1,0 +1,208 @@
+{
+  "long": true,
+  "mode": "consolidation",
+  "delivery": "note",
+  "model": "dsif2012/Qwen4-35B-A3B-Uncensored-oQ3e-mtp",
+  "before": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 9603766,
+    "total_requests": 280,
+    "avg_generation_tps": 45.9,
+    "avg_prefill_tps": 167.6
+  },
+  "after": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 9669887,
+    "total_requests": 286,
+    "avg_generation_tps": 45.9,
+    "avg_prefill_tps": 173.2
+  },
+  "elapsed": 53511,
+  "correct": true,
+  "complete": true,
+  "steps": [
+    {
+      "phase": "setup",
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 1171,
+      "first": 55,
+      "thinkingBytes": 117,
+      "textBytes": 3,
+      "input": 1086,
+      "output": 32,
+      "cached": 945,
+      "reasoning": 30,
+      "templateTokens": 1086,
+      "deltas": {
+        "reasoning": 0,
+        "user": 15,
+        "system": 738,
+        "assistant": 0,
+        "result": 0,
+        "future": 0,
+        "noteArgument": 0,
+        "args": 0,
+        "definitions": 311
+      },
+      "commonPrefix": 0
+    },
+    {
+      "phase": "setup",
+      "compacted": false,
+      "summaryRequest": true,
+      "actions": [],
+      "elapsed": 35009,
+      "first": 57,
+      "thinkingBytes": 731,
+      "textBytes": 677,
+      "input": 14723,
+      "output": 365,
+      "cached": 0,
+      "reasoning": 176,
+      "templateTokens": 14723,
+      "deltas": {
+        "reasoning": 30,
+        "user": 13920,
+        "system": 738,
+        "assistant": 1,
+        "result": 0,
+        "future": 0,
+        "noteArgument": 0,
+        "args": 0,
+        "definitions": 0
+      },
+      "commonPrefix": 11
+    },
+    {
+      "phase": "setup",
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 28124,
+      "first": 62,
+      "thinkingBytes": 73,
+      "textBytes": 3,
+      "input": 14640,
+      "output": 21,
+      "cached": 945,
+      "reasoning": 19,
+      "templateTokens": 14640,
+      "deltas": {
+        "reasoning": 0,
+        "user": 13569,
+        "system": 738,
+        "assistant": 0,
+        "result": 0,
+        "future": 0,
+        "noteArgument": 0,
+        "args": 0,
+        "definitions": 311
+      },
+      "commonPrefix": 11
+    },
+    {
+      "phase": "task",
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "alpha.txt"
+        },
+        {
+          "name": "read",
+          "path": "beta.txt"
+        }
+      ],
+      "elapsed": 3074,
+      "first": 29,
+      "thinkingBytes": 419,
+      "textBytes": 0,
+      "input": 14783,
+      "output": 165,
+      "cached": 14636,
+      "reasoning": 96,
+      "templateTokens": 14783,
+      "deltas": {
+        "reasoning": 19,
+        "user": 13680,
+        "system": 738,
+        "assistant": 1,
+        "result": 0,
+        "future": 0,
+        "noteArgument": 0,
+        "args": 0,
+        "definitions": 311
+      },
+      "commonPrefix": 14640
+    },
+    {
+      "phase": "task",
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "verdict.txt"
+        }
+      ],
+      "elapsed": 45611,
+      "first": 28,
+      "thinkingBytes": 740,
+      "textBytes": 327,
+      "input": 34518,
+      "output": 333,
+      "cached": 14779,
+      "reasoning": 201,
+      "templateTokens": 34518,
+      "deltas": {
+        "reasoning": 115,
+        "user": 13680,
+        "system": 738,
+        "assistant": 1,
+        "result": 19552,
+        "future": 0,
+        "noteArgument": 0,
+        "args": 44,
+        "definitions": 311
+      },
+      "commonPrefix": 14783
+    },
+    {
+      "phase": "task",
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 2852,
+      "first": 29,
+      "thinkingBytes": 146,
+      "textBytes": 128,
+      "input": 34879,
+      "output": 97,
+      "cached": 34816,
+      "reasoning": 49,
+      "templateTokens": 34879,
+      "deltas": {
+        "reasoning": 316,
+        "user": 13680,
+        "system": 738,
+        "assistant": 97,
+        "result": 19568,
+        "future": 0,
+        "noteArgument": 0,
+        "args": 67,
+        "definitions": 311
+      },
+      "commonPrefix": 34518
+    }
+  ],
+  "rows": []
+}

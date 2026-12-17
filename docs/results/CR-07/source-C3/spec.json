@@ -1,0 +1,13 @@
+{
+  "name": "source-C3",
+  "kind": "source",
+  "seed": 79,
+  "output": "docs/results/CR-07/source-C3",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": true,
+  "pluginRoot": ".lab/variants/structured",
+  "delivery": "receipt",
+  "requireRead": true,
+  "forceRewind": true
+}

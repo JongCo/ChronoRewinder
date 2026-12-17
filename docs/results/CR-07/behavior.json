@@ -1,0 +1,148 @@
+[
+  {
+    "name": "20261217T001459Z-C0",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261217T002501Z-C1",
+    "early_rewind_attempts": 2,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261217T003205Z-C2",
+    "early_rewind_attempts": 3,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261217T003611Z-C3",
+    "early_rewind_attempts": 1,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "diagnostic-C0",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "diagnostic-C1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 1,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "diagnostic-C2",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "diagnostic-C3",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 1,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 2,
+    "turn_grades": [
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "source-C0",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "source-C1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 1,
+    "turn_grades": [],
+    "error": "TimeoutError: The operation was aborted due to timeout"
+  },
+  {
+    "name": "source-C2",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "source-C3",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "capture": "docs/results/CR-04/seed2/requests.jsonl",
+  "postIndex": 3,
+  "M": "Observed entry: JOB-7030 at audit.txt line 13 (rate=24, unit=ms). rules.txt line 1 states multiplier is 75 for JOB-7030. Calculated delay = 24 * 75 = 1800 ms. Source locations: audit.txt line 13 (JOB-7030 rate=24 unit=ms), rules.txt line 1 (multiplier 75, values over 1000 require review — 1800 exceeds 1000 so review is flagged). All other lines in audit.txt are ARCHIVE-* closed entries (lines 1-12, 14-36) and are not the observed job.",
+  "sha256": "828730371ca97be9ccac92627b0eba1b6cfd31458e366727f93052ae06ec9a9b",
+  "actualReads": [
+    "{\"path\":\"audit.txt\"}",
+    "{\"path\":\"rules.txt\"}"
+  ],
+  "sourceValidated": true,
+  "expectedSource": {
+    "id": "JOB-7030",
+    "rate": 24,
+    "multiplier": 75,
+    "delay": 1800,
+    "line": 13
+  },
+  "note": "Projected API replay, synthetic follow-up tool execution; source is an actual captured OpenCode request."
+}

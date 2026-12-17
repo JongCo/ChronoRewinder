@@ -1,0 +1,34 @@
+[
+  {
+    "name": "20261216T203126Z-B-DYNAMIC",
+    "early_rewind_attempts": 3,
+    "approved_rewinds": 3,
+    "blocked": 3,
+    "commits": 3,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T204311Z-B-STATIC",
+    "early_rewind_attempts": 1,
+    "approved_rewinds": 0,
+    "blocked": 1,
+    "commits": 9,
+    "checkpoints": 7,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "seed",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 0,
+    "blocked": 0,
+    "commits": 1,
+    "checkpoints": 1,
+    "turn_grades": [
+      false
+    ],
+    "error": null
+  }
+]

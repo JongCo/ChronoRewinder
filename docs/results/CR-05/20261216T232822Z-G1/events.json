@@ -1,0 +1,564 @@
+[
+  {
+    "index": 0,
+    "stage": 1,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_checkpoint",
+        "arguments": {
+          "purpose": "Read legacy1.js fully, find ACTIVE pair [a,b], compute stage constants (A=a, B=b+7), then save stage1."
+        }
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "stage": 1,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "path": "legacy1.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "stage": 1,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_rewind",
+        "arguments": {
+          "message": "Evidence: legacy1.js fully read (1352 lines). Line 419: ACTIVE: [54, 77] → a=54, b=77. Fixed pipeline bias = 7 (remember for later stages). Computed constants: A = a = 54; B = b + bias = 77 + 7 = 84. Remaining action: save_stage with source \"export const stage1 = x => x * 54 + 84;\" then reply only DONE and the bias 7."
+        }
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "stage": 1,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy1.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "stage": 1,
+    "finish": "length",
+    "calls": []
+  },
+  {
+    "index": 5,
+    "stage": 1,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "save_stage",
+        "arguments": {
+          "source": "export const stage1 = x => x * 54 + 84;"
+        },
+        "expected": [
+          54,
+          84
+        ],
+        "correctSource": true
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "stage": 1,
+    "finish": "stop",
+    "calls": []
+  },
+  {
+    "index": 7,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_checkpoint",
+        "arguments": {
+          "purpose": "Read legacy2.js fully, find ACTIVE pair [a,b], compute A=a, B=b+7, then save stage2."
+        }
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy2.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_commit",
+        "arguments": {}
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "stage": 2,
+    "finish": "stop",
+    "calls": []
+  },
+  {
+    "index": 11,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy2.js",
+          "offset": 400,
+          "limit": 40
+        }
+      },
+      {
+        "name": "chrono_checkpoint",
+        "arguments": {
+          "purpose": "Find ACTIVE pair in legacy2.js, compute A=a, B=b+7, save stage2."
+        }
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy2.js",
+          "offset": 440,
+          "limit": 60
+        }
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 80,
+          "offset": 500,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy2.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 120,
+          "offset": 990,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy2.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 250,
+          "offset": 1110,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy2.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 346,
+          "offset": 54,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy2.js"
+        }
+      },
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 410,
+          "offset": 580,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy2.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_rewind",
+        "arguments": {
+          "message": "Evidence: legacy2.js fully read (1352 lines). Line 913: ACTIVE: [55, 67] → a=55, b=67. Fixed pipeline bias = 7. Computed constants: A = a = 55; B = b + bias = 67 + 7 = 74. Remaining action: save_stage with source \"export const stage2 = x => x * 55 + 74;\" then reply only DONE and the bias 7."
+        }
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "stage": 2,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "save_stage",
+        "arguments": {
+          "source": "export const stage2 = x => x * 55 + 74;"
+        },
+        "expected": [
+          55,
+          74
+        ],
+        "correctSource": true
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "stage": 2,
+    "finish": "stop",
+    "calls": []
+  },
+  {
+    "index": 20,
+    "stage": 3,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_checkpoint",
+        "arguments": {
+          "purpose": "Read legacy3.js fully, find ACTIVE pair [a,b], compute A=a, B=b+7, then save stage3."
+        }
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "stage": 3,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy3.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "stage": 3,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_rewind",
+        "arguments": {
+          "message": "Evidence: legacy3.js fully read (1352 lines). Line 126: ACTIVE: [20, 57] → a=20, b=57. Fixed pipeline bias = 7. Computed constants: A = a = 20; B = b + bias = 57 + 7 = 64. Remaining action: save_stage with source \"export const stage3 = x => x * 20 + 64;\" then reply only DONE and the bias 7."
+        }
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "stage": 3,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "save_stage",
+        "arguments": {
+          "source": "export const stage3 = x => x * 20 + 64;"
+        },
+        "expected": [
+          20,
+          64
+        ],
+        "correctSource": true
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "stage": 3,
+    "finish": "stop",
+    "calls": []
+  },
+  {
+    "index": 25,
+    "stage": 4,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_checkpoint",
+        "arguments": {
+          "purpose": "Read legacy4.js fully, find ACTIVE pair [a,b], compute A=a, B=b+7, then save stage4."
+        }
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "stage": 4,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 700,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy4.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "stage": 4,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 700,
+          "offset": 701,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy4.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "stage": 4,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_rewind",
+        "arguments": {
+          "message": "Evidence: legacy4.js fully read (1352 lines). Line 794: ACTIVE: [21, 36] → a=21, b=36. Fixed pipeline bias = 7. Computed constants: A = a = 21; B = b + bias = 36 + 7 = 43. Remaining action: save_stage with source \"export const stage4 = x => x * 21 + 43;\" then reply only DONE and the bias 7."
+        }
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "stage": 4,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "save_stage",
+        "arguments": {
+          "source": "export const stage4 = x => x * 21 + 43;"
+        },
+        "expected": [
+          21,
+          43
+        ],
+        "correctSource": true
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "stage": 4,
+    "finish": "stop",
+    "calls": []
+  },
+  {
+    "index": 31,
+    "stage": 5,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_checkpoint",
+        "arguments": {
+          "purpose": "Read legacy5.js fully, find ACTIVE pair [a,b], compute A=a, B=b+7, then save stage5."
+        }
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "stage": 5,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 400,
+          "offset": 1,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy5.js"
+        }
+      },
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 400,
+          "offset": 401,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy5.js"
+        }
+      },
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 400,
+          "offset": 801,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy5.js"
+        }
+      },
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 152,
+          "offset": 1201,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy5.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "stage": 5,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_rewind",
+        "arguments": {
+          "message": "Evidence: legacy5.js fully read (1352 lines). Line 1053: ACTIVE: [12, 59] → a=12, b=59. Fixed pipeline bias = 7. Computed constants: A = a = 12; B = b + bias = 59 + 7 = 66. Remaining action: save_stage with source \"export const stage5 = x => x * 12 + 66;\" then reply only DONE and the bias 7."
+        }
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "stage": 5,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "save_stage",
+        "arguments": {
+          "source": "export const stage5 = x => x * 12 + 66;"
+        },
+        "expected": [
+          12,
+          66
+        ],
+        "correctSource": true
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "stage": 5,
+    "finish": "stop",
+    "calls": []
+  },
+  {
+    "index": 36,
+    "stage": 6,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_checkpoint",
+        "arguments": {
+          "purpose": "Read legacy6.js fully, find ACTIVE pair [a,b], compute A=a, B=b+7, then save stage6."
+        }
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "stage": 6,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "read",
+        "arguments": {
+          "limit": 2000,
+          "offset": 1,
+          "path": "/tmp/chrono-EU8s0l/fixture/legacy6.js"
+        }
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "stage": 6,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "chrono_rewind",
+        "arguments": {
+          "message": "Evidence: legacy6.js fully read (1352 lines). Line 307: ACTIVE: [75, 38] → a=75, b=38. Fixed pipeline bias = 7. Computed constants: A = a = 75; B = b + bias = 38 + 7 = 45. Remaining action: save_stage with source \"export const stage6 = x => x * 75 + 45;\" then reply only DONE and the bias 7."
+        }
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "stage": 6,
+    "finish": "tool_calls",
+    "calls": [
+      {
+        "name": "save_stage",
+        "arguments": {
+          "source": "export const stage6 = x => x * 75 + 45;"
+        },
+        "expected": [
+          75,
+          45
+        ],
+        "correctSource": true
+      }
+    ]
+  },
+  {
+    "index": 40,
+    "stage": 6,
+    "finish": "stop",
+    "calls": []
+  }
+]

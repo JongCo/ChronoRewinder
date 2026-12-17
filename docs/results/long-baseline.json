@@ -1,0 +1,174 @@
+{
+  "long": true,
+  "mode": "baseline",
+  "model": "dsif2012/Qwen4-35B-A3B-Uncensored-oQ3e-mtp",
+  "before": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 9458619,
+    "total_requests": 266,
+    "avg_generation_tps": 45.8,
+    "avg_prefill_tps": 153
+  },
+  "after": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 9489927,
+    "total_requests": 271,
+    "avg_generation_tps": 45.9,
+    "avg_prefill_tps": 159.2
+  },
+  "elapsed": 48156,
+  "correct": true,
+  "complete": true,
+  "steps": [
+    {
+      "phase": "setup",
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 1048,
+      "first": 116,
+      "thinkingBytes": 81,
+      "textBytes": 3,
+      "input": 1090,
+      "output": 22,
+      "cached": 945,
+      "reasoning": 20,
+      "templateTokens": 1090,
+      "deltas": {
+        "reasoning": 0,
+        "user": 15,
+        "system": 742,
+        "assistant": 0,
+        "result": 0,
+        "future": 0,
+        "args": 0,
+        "definitions": 311
+      },
+      "commonPrefix": 0
+    },
+    {
+      "phase": "setup",
+      "compacted": false,
+      "summaryRequest": true,
+      "actions": [],
+      "elapsed": 32868,
+      "first": 137,
+      "thinkingBytes": 460,
+      "textBytes": 717,
+      "input": 14717,
+      "output": 311,
+      "cached": 0,
+      "reasoning": 109,
+      "templateTokens": 14717,
+      "deltas": {
+        "reasoning": 20,
+        "user": 13920,
+        "system": 742,
+        "assistant": 1,
+        "result": 0,
+        "future": 0,
+        "args": 0,
+        "definitions": 0
+      },
+      "commonPrefix": 11
+    },
+    {
+      "phase": "setup",
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 27917,
+      "first": 62,
+      "thinkingBytes": 70,
+      "textBytes": 3,
+      "input": 14657,
+      "output": 20,
+      "cached": 945,
+      "reasoning": 18,
+      "templateTokens": 14657,
+      "deltas": {
+        "reasoning": 0,
+        "user": 13582,
+        "system": 742,
+        "assistant": 0,
+        "result": 0,
+        "future": 0,
+        "args": 0,
+        "definitions": 311
+      },
+      "commonPrefix": 11
+    },
+    {
+      "phase": "task",
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "alpha.txt"
+        },
+        {
+          "name": "read",
+          "path": "beta.txt"
+        },
+        {
+          "name": "read",
+          "path": "verdict.txt"
+        }
+      ],
+      "elapsed": 3237,
+      "first": 53,
+      "thinkingBytes": 318,
+      "textBytes": 0,
+      "input": 14769,
+      "output": 186,
+      "cached": 14653,
+      "reasoning": 76,
+      "templateTokens": 14769,
+      "deltas": {
+        "reasoning": 18,
+        "user": 13663,
+        "system": 742,
+        "assistant": 1,
+        "result": 0,
+        "future": 0,
+        "args": 0,
+        "definitions": 311
+      },
+      "commonPrefix": 14657
+    },
+    {
+      "phase": "task",
+      "compacted": true,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 42933,
+      "first": 25,
+      "thinkingBytes": 457,
+      "textBytes": 253,
+      "input": 34547,
+      "output": 239,
+      "cached": 14765,
+      "reasoning": 138,
+      "templateTokens": 34547,
+      "deltas": {
+        "reasoning": 94,
+        "user": 13663,
+        "system": 742,
+        "assistant": 1,
+        "result": 19568,
+        "future": 0,
+        "args": 73,
+        "definitions": 311
+      },
+      "commonPrefix": 14769
+    }
+  ],
+  "rows": []
+}

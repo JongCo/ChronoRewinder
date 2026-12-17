@@ -1,0 +1,88 @@
+baseline 0 {"phase":"task","stage":1,"finish":"tool_calls","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":false,"summaryRequest":false,"actions":[{"name":"read","path":"legacy1.js"}],"elapsed":3144,"first":48,"thinkingBytes":147,"textBytes":0,"timing":{"time_to_first_token":2.24,"time_to_first_visible_token":2.24,"total_time":3.09,"prompt_eval_duration":2.24,"generation_duration":0.85},"input":1257,"output":74,"cached":0,"reasoning":37}
+baseline 1 {"phase":"task","stage":1,"finish":"tool_calls","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":false,"summaryRequest":false,"actions":[{"name":"save_stage"}],"elapsed":45962,"first":18,"thinkingBytes":303,"textBytes":0,"timing":{"time_to_first_token":43.77,"time_to_first_visible_token":43.77,"total_time":45.94,"prompt_eval_duration":43.77,"generation_duration":2.17},"input":28614,"output":158,"cached":1253,"reasoning":115}
+baseline 2 {"phase":"task","stage":1,"finish":"stop","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":false,"summaryRequest":false,"actions":[],"elapsed":1591,"first":25,"thinkingBytes":80,"textBytes":6,"timing":{"time_to_first_token":1.19,"time_to_first_visible_token":1.19,"total_time":1.57,"prompt_eval_duration":1.19,"generation_duration":0.38},"input":28810,"output":22,"cached":28672,"reasoning":18}
+baseline {
+  stage: 1,
+  saved: true,
+  correct: true,
+  elapsed: 53018,
+  saves: [ { stage: 1, timeMs: 51278, correct: true } ]
+}
+baseline 3 {"phase":"task","stage":2,"finish":"tool_calls","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":false,"summaryRequest":false,"actions":[{"name":"read","path":"legacy2.js"}],"elapsed":1488,"first":107,"thinkingBytes":72,"textBytes":0,"timing":{"time_to_first_token":0.74,"time_to_first_visible_token":0.74,"total_time":1.38,"prompt_eval_duration":0.74,"generation_duration":0.64},"input":28941,"output":54,"cached":28806,"reasoning":17}
+baseline 4 {"phase":"task","stage":2,"finish":"tool_calls","effort":"xhigh","maxTokens":24959,"clientEffort":null,"duplicates":0,"compacted":false,"summaryRequest":false,"actions":[{"name":"save_stage"}],"elapsed":47985,"first":30,"thinkingBytes":122,"textBytes":0,"timing":{"time_to_first_token":46.18,"time_to_first_visible_token":46.18,"total_time":47.95,"prompt_eval_duration":46.18,"generation_duration":1.77},"input":56278,"output":107,"cached":28937,"reasoning":64}
+baseline 5 {"phase":"task","stage":2,"finish":"stop","effort":"xhigh","maxTokens":16000,"clientEffort":null,"duplicates":0,"compacted":false,"summaryRequest":true,"actions":[],"elapsed":54217,"first":26,"thinkingBytes":1,"textBytes":1253,"timing":{"time_to_first_token":48.07,"time_to_first_visible_token":48.07,"total_time":54.19,"prompt_eval_duration":48.07,"generation_duration":6.12},"input":29032,"output":406,"cached":0,"reasoning":0}
+baseline 6 {"phase":"task","stage":2,"finish":"stop","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[],"elapsed":8656,"first":11,"thinkingBytes":1118,"textBytes":6,"timing":{"time_to_first_token":3.91,"time_to_first_visible_token":3.91,"total_time":8.64,"prompt_eval_duration":3.91,"generation_duration":4.73},"input":2814,"output":322,"cached":1026,"reasoning":318}
+baseline {
+  stage: 2,
+  saved: true,
+  correct: true,
+  elapsed: 114686,
+  saves: [
+    { stage: 1, timeMs: 51278, correct: true },
+    { stage: 2, timeMs: 104640, correct: true }
+  ]
+}
+baseline 7 {"phase":"task","stage":3,"finish":"tool_calls","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[{"name":"read","path":"legacy3.js"}],"elapsed":1755,"first":78,"thinkingBytes":89,"textBytes":0,"timing":{"time_to_first_token":0.96,"time_to_first_visible_token":0.96,"total_time":1.68,"prompt_eval_duration":0.96,"generation_duration":0.72},"input":3245,"output":61,"cached":2810,"reasoning":24}
+baseline 8 {"phase":"task","stage":3,"finish":"tool_calls","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[{"name":"save_stage"}],"elapsed":46351,"first":22,"thinkingBytes":136,"textBytes":0,"timing":{"time_to_first_token":44.85,"time_to_first_visible_token":44.85,"total_time":46.33,"prompt_eval_duration":44.85,"generation_duration":1.48},"input":30589,"output":107,"cached":3241,"reasoning":64}
+baseline 9 {"phase":"task","stage":3,"finish":"stop","effort":"xhigh","maxTokens":32628,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[],"elapsed":2238,"first":21,"thinkingBytes":107,"textBytes":6,"timing":{"time_to_first_token":1.44,"time_to_first_visible_token":1.44,"total_time":2.22,"prompt_eval_duration":1.44,"generation_duration":0.78},"input":30734,"output":52,"cached":30585,"reasoning":48}
+baseline {
+  stage: 3,
+  saved: true,
+  correct: true,
+  elapsed: 52568,
+  saves: [
+    { stage: 1, timeMs: 51278, correct: true },
+    { stage: 2, timeMs: 104640, correct: true },
+    { stage: 3, timeMs: 217889, correct: true }
+  ]
+}
+baseline 10 {"phase":"task","stage":4,"finish":"tool_calls","effort":"xhigh","maxTokens":32456,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[{"name":"read","path":"legacy4.js"}],"elapsed":1451,"first":79,"thinkingBytes":73,"textBytes":0,"timing":{"time_to_first_token":0.73,"time_to_first_visible_token":0.73,"total_time":1.37,"prompt_eval_duration":0.73,"generation_duration":0.64},"input":30895,"output":55,"cached":30730,"reasoning":18}
+baseline 11 {"phase":"task","stage":4,"finish":"tool_calls","effort":"xhigh","maxTokens":23004,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[{"name":"save_stage"}],"elapsed":48561,"first":27,"thinkingBytes":136,"textBytes":0,"timing":{"time_to_first_token":46.73,"time_to_first_visible_token":46.73,"total_time":48.53,"prompt_eval_duration":46.73,"generation_duration":1.8},"input":58233,"output":107,"cached":30891,"reasoning":64}
+baseline 12 {"phase":"task","stage":4,"finish":"stop","effort":"xhigh","maxTokens":16000,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":true,"actions":[],"elapsed":67088,"first":25,"thinkingBytes":1834,"textBytes":1831,"timing":{"time_to_first_token":53.06,"time_to_first_visible_token":53.06,"total_time":67.06,"prompt_eval_duration":53.06,"generation_duration":14},"input":31104,"output":1281,"cached":0,"reasoning":640}
+baseline 13 {"phase":"task","stage":4,"finish":"stop","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[],"elapsed":19290,"first":50,"thinkingBytes":4132,"textBytes":6,"timing":{"time_to_first_token":3.68,"time_to_first_visible_token":3.68,"total_time":19.28,"prompt_eval_duration":3.68,"generation_duration":15.6},"input":3049,"output":1020,"cached":1148,"reasoning":1016}
+baseline {
+  stage: 4,
+  saved: true,
+  correct: true,
+  elapsed: 138666,
+  saves: [
+    { stage: 1, timeMs: 51278, correct: true },
+    { stage: 2, timeMs: 104640, correct: true },
+    { stage: 3, timeMs: 217889, correct: true },
+    { stage: 4, timeMs: 272349, correct: true }
+  ]
+}
+baseline 14 {"phase":"task","stage":5,"finish":"tool_calls","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[{"name":"read","path":"legacy5.js"}],"elapsed":3476,"first":68,"thinkingBytes":212,"textBytes":0,"timing":{"time_to_first_token":2.21,"time_to_first_visible_token":2.21,"total_time":3.41,"prompt_eval_duration":2.21,"generation_duration":1.2},"input":4178,"output":104,"cached":3045,"reasoning":67}
+baseline 15 {"phase":"task","stage":5,"finish":"tool_calls","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[{"name":"save_stage"}],"elapsed":47485,"first":23,"thinkingBytes":151,"textBytes":0,"timing":{"time_to_first_token":45.81,"time_to_first_visible_token":45.81,"total_time":47.46,"prompt_eval_duration":45.81,"generation_duration":1.65},"input":31565,"output":112,"cached":4174,"reasoning":69}
+baseline 16 {"phase":"task","stage":5,"finish":"stop","effort":"xhigh","maxTokens":31647,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[],"elapsed":1780,"first":24,"thinkingBytes":87,"textBytes":6,"timing":{"time_to_first_token":1.34,"time_to_first_visible_token":1.34,"total_time":1.76,"prompt_eval_duration":1.34,"generation_duration":0.41},"input":31715,"output":23,"cached":31561,"reasoning":19}
+baseline {
+  stage: 5,
+  saved: true,
+  correct: true,
+  elapsed: 54999,
+  saves: [
+    { stage: 1, timeMs: 51278, correct: true },
+    { stage: 2, timeMs: 104640, correct: true },
+    { stage: 3, timeMs: 217889, correct: true },
+    { stage: 4, timeMs: 272349, correct: true },
+    { stage: 5, timeMs: 412028, correct: true }
+  ]
+}
+baseline 17 {"phase":"task","stage":6,"finish":"tool_calls","effort":"xhigh","maxTokens":31504,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[{"name":"read","path":"legacy6.js"}],"elapsed":1940,"first":61,"thinkingBytes":189,"textBytes":0,"timing":{"time_to_first_token":0.69,"time_to_first_visible_token":0.69,"total_time":1.88,"prompt_eval_duration":0.69,"generation_duration":1.18},"input":31847,"output":97,"cached":31711,"reasoning":60}
+baseline 18 {"phase":"task","stage":6,"finish":"tool_calls","effort":"xhigh","maxTokens":22010,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[{"name":"save_stage"}],"elapsed":49335,"first":33,"thinkingBytes":150,"textBytes":0,"timing":{"time_to_first_token":47.49,"time_to_first_visible_token":47.49,"total_time":49.3,"prompt_eval_duration":47.49,"generation_duration":1.81},"input":59227,"output":111,"cached":31843,"reasoning":68}
+baseline 19 {"phase":"task","stage":6,"finish":"stop","effort":"xhigh","maxTokens":16000,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":true,"actions":[],"elapsed":74731,"first":22,"thinkingBytes":2419,"textBytes":1793,"timing":{"time_to_first_token":53.57,"time_to_first_visible_token":53.57,"total_time":74.71,"prompt_eval_duration":53.57,"generation_duration":21.14},"input":32056,"output":1512,"cached":757,"reasoning":852}
+baseline 20 {"phase":"task","stage":6,"finish":"stop","effort":"xhigh","maxTokens":32768,"clientEffort":null,"duplicates":0,"compacted":true,"summaryRequest":false,"actions":[],"elapsed":31910,"first":11,"thinkingBytes":6744,"textBytes":6,"timing":{"time_to_first_token":3.51,"time_to_first_visible_token":3.51,"total_time":31.9,"prompt_eval_duration":3.51,"generation_duration":28.38},"input":3068,"output":1780,"cached":1148,"reasoning":1776}
+baseline {
+  stage: 6,
+  saved: true,
+  correct: true,
+  elapsed: 160263,
+  saves: [
+    { stage: 1, timeMs: 51278, correct: true },
+    { stage: 2, timeMs: 104640, correct: true },
+    { stage: 3, timeMs: 217889, correct: true },
+    { stage: 4, timeMs: 272349, correct: true },
+    { stage: 5, timeMs: 412028, correct: true },
+    { stage: 6, timeMs: 467338, correct: true }
+  ]
+}

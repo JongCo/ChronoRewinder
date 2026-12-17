@@ -1,0 +1,862 @@
+[
+  {
+    "seed": 23,
+    "name": "A-R",
+    "rendered": {
+      "count": 1832,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 17750,
+    "steps": [
+      {
+        "elapsedMs": 10755,
+        "usage": {
+          "prompt_tokens": 1832,
+          "completion_tokens": 697,
+          "total_tokens": 2529,
+          "input_tokens": 1832,
+          "output_tokens": 697,
+          "prompt_tokens_details": {
+            "cached_tokens": 1801
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 648
+          },
+          "time_to_first_token": 0.25,
+          "total_time": 10.73,
+          "prompt_eval_duration": 0.25,
+          "generation_duration": 10.48,
+          "prompt_tokens_per_second": 122.65,
+          "generation_tokens_per_second": 66.5
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 6994,
+        "usage": {
+          "prompt_tokens": 3315,
+          "completion_tokens": 282,
+          "total_tokens": 3597,
+          "input_tokens": 3315,
+          "output_tokens": 282,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 222
+          },
+          "time_to_first_token": 2.91,
+          "total_time": 6.98,
+          "prompt_eval_duration": 2.91,
+          "generation_duration": 4.07,
+          "prompt_tokens_per_second": 435.45,
+          "generation_tokens_per_second": 69.28
+        },
+        "calls": []
+      }
+    ],
+    "answer": "```json\n{\n  \"id\": \"JOB-7023\",\n  \"rate\": 47,\n  \"multiplier\": 51,\n  \"delay\": 2407,\n  \"line\": 13\n}\n```",
+    "grade": {
+      "correct": false,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": false,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7023",
+        "rate": 47,
+        "multiplier": 51,
+        "delay": 2407,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 23,
+    "name": "A-N",
+    "rendered": {
+      "count": 1760,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 14795,
+    "steps": [
+      {
+        "elapsedMs": 14795,
+        "usage": {
+          "prompt_tokens": 1760,
+          "completion_tokens": 771,
+          "total_tokens": 2531,
+          "input_tokens": 1760,
+          "output_tokens": 771,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 728
+          },
+          "time_to_first_token": 3.6,
+          "total_time": 14.78,
+          "prompt_eval_duration": 3.6,
+          "generation_duration": 11.18,
+          "prompt_tokens_per_second": 488.42,
+          "generation_tokens_per_second": 68.99
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7023\", \"rate\": 47, \"multiplier\": 51, \"delay\": 2407, \"line\": 13}",
+    "grade": {
+      "correct": false,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": false,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7023",
+        "rate": 47,
+        "multiplier": 51,
+        "delay": 2407,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 23,
+    "name": "A-F",
+    "rendered": {
+      "count": 2616,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 2635,
+    "steps": [
+      {
+        "elapsedMs": 2635,
+        "usage": {
+          "prompt_tokens": 2616,
+          "completion_tokens": 131,
+          "total_tokens": 2747,
+          "input_tokens": 2616,
+          "output_tokens": 131,
+          "prompt_tokens_details": {
+            "cached_tokens": 2400
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 88
+          },
+          "time_to_first_token": 0.9,
+          "total_time": 2.62,
+          "prompt_eval_duration": 0.9,
+          "generation_duration": 1.72,
+          "prompt_tokens_per_second": 240.87,
+          "generation_tokens_per_second": 76.01
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7023\", \"rate\": 47, \"multiplier\": 51, \"delay\": 2407, \"line\": 13}",
+    "grade": {
+      "correct": false,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": false,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7023",
+        "rate": 47,
+        "multiplier": 51,
+        "delay": 2407,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 23,
+    "name": "B-N",
+    "rendered": {
+      "count": 1760,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 9315,
+    "steps": [
+      {
+        "elapsedMs": 9315,
+        "usage": {
+          "prompt_tokens": 1760,
+          "completion_tokens": 569,
+          "total_tokens": 2329,
+          "input_tokens": 1760,
+          "output_tokens": 569,
+          "prompt_tokens_details": {
+            "cached_tokens": 1353
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 526
+          },
+          "time_to_first_token": 1.09,
+          "total_time": 9.3,
+          "prompt_eval_duration": 1.09,
+          "generation_duration": 8.22,
+          "prompt_tokens_per_second": 374.67,
+          "generation_tokens_per_second": 69.24
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7023\", \"rate\": 47, \"multiplier\": 51, \"delay\": 2407, \"line\": 13}",
+    "grade": {
+      "correct": false,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": false,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7023",
+        "rate": 47,
+        "multiplier": 51,
+        "delay": 2407,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 23,
+    "name": "B-F",
+    "rendered": {
+      "count": 1791,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10293,
+    "steps": [
+      {
+        "elapsedMs": 10293,
+        "usage": {
+          "prompt_tokens": 1791,
+          "completion_tokens": 592,
+          "total_tokens": 2383,
+          "input_tokens": 1791,
+          "output_tokens": 592,
+          "prompt_tokens_details": {
+            "cached_tokens": 1353
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 549
+          },
+          "time_to_first_token": 1.15,
+          "total_time": 10.27,
+          "prompt_eval_duration": 1.15,
+          "generation_duration": 9.12,
+          "prompt_tokens_per_second": 380.18,
+          "generation_tokens_per_second": 64.92
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7023\", \"rate\": 47, \"multiplier\": 51, \"delay\": 2407, \"line\": 13}",
+    "grade": {
+      "correct": false,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": false,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7023",
+        "rate": 47,
+        "multiplier": 51,
+        "delay": 2407,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 23,
+    "name": "B-E",
+    "rendered": {
+      "count": 1794,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10465,
+    "steps": [
+      {
+        "elapsedMs": 10465,
+        "usage": {
+          "prompt_tokens": 1794,
+          "completion_tokens": 605,
+          "total_tokens": 2399,
+          "input_tokens": 1794,
+          "output_tokens": 605,
+          "prompt_tokens_details": {
+            "cached_tokens": 1353
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 562
+          },
+          "time_to_first_token": 1.18,
+          "total_time": 10.45,
+          "prompt_eval_duration": 1.18,
+          "generation_duration": 9.27,
+          "prompt_tokens_per_second": 375.11,
+          "generation_tokens_per_second": 65.24
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7023\", \"rate\": 47, \"multiplier\": 51, \"delay\": 2407, \"line\": 13}",
+    "grade": {
+      "correct": false,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": false,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7023",
+        "rate": 47,
+        "multiplier": 51,
+        "delay": 2407,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 41,
+    "name": "A-R",
+    "rendered": {
+      "count": 1849,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 7491,
+    "steps": [
+      {
+        "elapsedMs": 3638,
+        "usage": {
+          "prompt_tokens": 1849,
+          "completion_tokens": 209,
+          "total_tokens": 2058,
+          "input_tokens": 1849,
+          "output_tokens": 209,
+          "prompt_tokens_details": {
+            "cached_tokens": 1801
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 160
+          },
+          "time_to_first_token": 0.37,
+          "total_time": 3.62,
+          "prompt_eval_duration": 0.37,
+          "generation_duration": 3.25,
+          "prompt_tokens_per_second": 129.27,
+          "generation_tokens_per_second": 64.26
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 3853,
+        "usage": {
+          "prompt_tokens": 2844,
+          "completion_tokens": 135,
+          "total_tokens": 2979,
+          "input_tokens": 2844,
+          "output_tokens": 135,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 92
+          },
+          "time_to_first_token": 1.92,
+          "total_time": 3.84,
+          "prompt_eval_duration": 1.92,
+          "generation_duration": 1.92,
+          "prompt_tokens_per_second": 414.14,
+          "generation_tokens_per_second": 70.4
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 41,
+    "name": "A-N",
+    "rendered": {
+      "count": 1777,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 29627,
+    "steps": [
+      {
+        "elapsedMs": 20752,
+        "usage": {
+          "prompt_tokens": 1777,
+          "completion_tokens": 1252,
+          "total_tokens": 3029,
+          "input_tokens": 1777,
+          "output_tokens": 1252,
+          "prompt_tokens_details": {
+            "cached_tokens": 1353
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1203
+          },
+          "time_to_first_token": 1.06,
+          "total_time": 20.74,
+          "prompt_eval_duration": 1.06,
+          "generation_duration": 19.68,
+          "prompt_tokens_per_second": 399.67,
+          "generation_tokens_per_second": 63.62
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 8875,
+        "usage": {
+          "prompt_tokens": 3815,
+          "completion_tokens": 370,
+          "total_tokens": 4185,
+          "input_tokens": 3815,
+          "output_tokens": 370,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 327
+          },
+          "time_to_first_token": 3.55,
+          "total_time": 8.86,
+          "prompt_eval_duration": 3.55,
+          "generation_duration": 5.31,
+          "prompt_tokens_per_second": 497.79,
+          "generation_tokens_per_second": 69.73
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 41,
+    "name": "A-F",
+    "rendered": {
+      "count": 2633,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 12844,
+    "steps": [
+      {
+        "elapsedMs": 7637,
+        "usage": {
+          "prompt_tokens": 2633,
+          "completion_tokens": 443,
+          "total_tokens": 3076,
+          "input_tokens": 2633,
+          "output_tokens": 443,
+          "prompt_tokens_details": {
+            "cached_tokens": 2400
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 394
+          },
+          "time_to_first_token": 0.97,
+          "total_time": 7.62,
+          "prompt_eval_duration": 0.97,
+          "generation_duration": 6.65,
+          "prompt_tokens_per_second": 240.28,
+          "generation_tokens_per_second": 66.58
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 5206,
+        "usage": {
+          "prompt_tokens": 3862,
+          "completion_tokens": 155,
+          "total_tokens": 4017,
+          "input_tokens": 3862,
+          "output_tokens": 155,
+          "prompt_tokens_details": {
+            "cached_tokens": 2629
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 112
+          },
+          "time_to_first_token": 2.77,
+          "total_time": 5.19,
+          "prompt_eval_duration": 2.77,
+          "generation_duration": 2.42,
+          "prompt_tokens_per_second": 445.7,
+          "generation_tokens_per_second": 64.02
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 41,
+    "name": "B-N",
+    "rendered": {
+      "count": 1777,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 12336,
+    "steps": [
+      {
+        "elapsedMs": 7195,
+        "usage": {
+          "prompt_tokens": 1777,
+          "completion_tokens": 412,
+          "total_tokens": 2189,
+          "input_tokens": 1777,
+          "output_tokens": 412,
+          "prompt_tokens_details": {
+            "cached_tokens": 1353
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 363
+          },
+          "time_to_first_token": 1.05,
+          "total_time": 7.18,
+          "prompt_eval_duration": 1.05,
+          "generation_duration": 6.13,
+          "prompt_tokens_per_second": 405.74,
+          "generation_tokens_per_second": 67.17
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 5141,
+        "usage": {
+          "prompt_tokens": 2975,
+          "completion_tokens": 203,
+          "total_tokens": 3178,
+          "input_tokens": 2975,
+          "output_tokens": 203,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 160
+          },
+          "time_to_first_token": 2.05,
+          "total_time": 5.13,
+          "prompt_eval_duration": 2.05,
+          "generation_duration": 3.08,
+          "prompt_tokens_per_second": 453.2,
+          "generation_tokens_per_second": 65.91
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 41,
+    "name": "B-F",
+    "rendered": {
+      "count": 1808,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10834,
+    "steps": [
+      {
+        "elapsedMs": 4565,
+        "usage": {
+          "prompt_tokens": 1808,
+          "completion_tokens": 218,
+          "total_tokens": 2026,
+          "input_tokens": 1808,
+          "output_tokens": 218,
+          "prompt_tokens_details": {
+            "cached_tokens": 1353
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 169
+          },
+          "time_to_first_token": 1.14,
+          "total_time": 4.55,
+          "prompt_eval_duration": 1.14,
+          "generation_duration": 3.41,
+          "prompt_tokens_per_second": 398.64,
+          "generation_tokens_per_second": 63.94
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 6269,
+        "usage": {
+          "prompt_tokens": 2812,
+          "completion_tokens": 247,
+          "total_tokens": 3059,
+          "input_tokens": 2812,
+          "output_tokens": 247,
+          "prompt_tokens_details": {
+            "cached_tokens": 1804
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 204
+          },
+          "time_to_first_token": 2.52,
+          "total_time": 6.25,
+          "prompt_eval_duration": 2.52,
+          "generation_duration": 3.73,
+          "prompt_tokens_per_second": 399.76,
+          "generation_tokens_per_second": 66.17
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 41,
+    "name": "B-E",
+    "rendered": {
+      "count": 1811,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 11805,
+    "steps": [
+      {
+        "elapsedMs": 5216,
+        "usage": {
+          "prompt_tokens": 1811,
+          "completion_tokens": 277,
+          "total_tokens": 2088,
+          "input_tokens": 1811,
+          "output_tokens": 277,
+          "prompt_tokens_details": {
+            "cached_tokens": 1353
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 228
+          },
+          "time_to_first_token": 1.11,
+          "total_time": 5.2,
+          "prompt_eval_duration": 1.11,
+          "generation_duration": 4.09,
+          "prompt_tokens_per_second": 413.69,
+          "generation_tokens_per_second": 67.64
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 6588,
+        "usage": {
+          "prompt_tokens": 2874,
+          "completion_tokens": 316,
+          "total_tokens": 3190,
+          "input_tokens": 2874,
+          "output_tokens": 316,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 273
+          },
+          "time_to_first_token": 1.96,
+          "total_time": 6.57,
+          "prompt_eval_duration": 1.96,
+          "generation_duration": 4.61,
+          "prompt_tokens_per_second": 421.52,
+          "generation_tokens_per_second": 68.49
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  }
+]

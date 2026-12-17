@@ -1,0 +1,1271 @@
+{
+  "spec": {
+    "name": "V1-Rfinal",
+    "kind": "holdout-pipeline",
+    "seed": 97,
+    "output": "docs/results/CR-10/V1-Rfinal",
+    "requestTimeoutMs": 600000,
+    "turnTimeoutMs": 720000,
+    "plugin": true,
+    "pluginRoot": ".lab/variants/static",
+    "systemReview": true,
+    "requireRead": true,
+    "delivery": "note",
+    "context": 96000,
+    "largeLedger": false,
+    "realWorld": true,
+    "guardRepeat": true
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 3696,
+      "usage": {
+        "prompt_tokens": 1651,
+        "completion_tokens": 79,
+        "total_tokens": 1730,
+        "input_tokens": 1651,
+        "output_tokens": 79,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        },
+        "time_to_first_token": 2.75,
+        "time_to_first_visible_token": 2.75,
+        "total_time": 3.56,
+        "prompt_eval_duration": 2.75,
+        "generation_duration": 0.81,
+        "prompt_tokens_per_second": 600.88,
+        "generation_tokens_per_second": 97.03
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-pRU4NR/fixture/holdout1.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 52493,
+      "usage": {
+        "prompt_tokens": 27500,
+        "completion_tokens": 511,
+        "total_tokens": 28011,
+        "input_tokens": 27500,
+        "output_tokens": 511,
+        "prompt_tokens_details": {
+          "cached_tokens": 1647
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 479
+        },
+        "time_to_first_token": 44.1,
+        "time_to_first_visible_token": 44.1,
+        "total_time": 52.47,
+        "prompt_eval_duration": 44.1,
+        "generation_duration": 8.37,
+        "prompt_tokens_per_second": 586.26,
+        "generation_tokens_per_second": 61.04
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-pRU4NR/fixture\"}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 3563,
+      "usage": {
+        "prompt_tokens": 28043,
+        "completion_tokens": 93,
+        "total_tokens": 28136,
+        "input_tokens": 28043,
+        "output_tokens": 93,
+        "prompt_tokens_details": {
+          "cached_tokens": 27496
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 60
+        },
+        "time_to_first_token": 2.09,
+        "time_to_first_visible_token": 2.09,
+        "total_time": 3.54,
+        "prompt_eval_duration": 2.09,
+        "generation_duration": 1.45,
+        "prompt_tokens_per_second": 261.71,
+        "generation_tokens_per_second": 64.1
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-pRU4NR/fixture/\"}"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "elapsedMs": 9172,
+      "usage": {
+        "prompt_tokens": 28168,
+        "completion_tokens": 485,
+        "total_tokens": 28653,
+        "input_tokens": 28168,
+        "output_tokens": 485,
+        "prompt_tokens_details": {
+          "cached_tokens": 28039
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 470
+        },
+        "time_to_first_token": 0.86,
+        "time_to_first_visible_token": 0.86,
+        "total_time": 9.15,
+        "prompt_eval_duration": 0.86,
+        "generation_duration": 8.29,
+        "prompt_tokens_per_second": 150.46,
+        "generation_tokens_per_second": 58.48
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 4,
+      "elapsedMs": 2536,
+      "usage": {
+        "prompt_tokens": 28705,
+        "completion_tokens": 79,
+        "total_tokens": 28784,
+        "input_tokens": 28705,
+        "output_tokens": 79,
+        "prompt_tokens_details": {
+          "cached_tokens": 28164
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        },
+        "time_to_first_token": 1.51,
+        "time_to_first_visible_token": 1.51,
+        "total_time": 2.44,
+        "prompt_eval_duration": 1.51,
+        "generation_duration": 0.93,
+        "prompt_tokens_per_second": 359.32,
+        "generation_tokens_per_second": 84.68
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-pRU4NR/fixture/holdout2.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "elapsedMs": 47562,
+      "usage": {
+        "prompt_tokens": 54554,
+        "completion_tokens": 89,
+        "total_tokens": 54643,
+        "input_tokens": 54554,
+        "output_tokens": 89,
+        "prompt_tokens_details": {
+          "cached_tokens": 28701
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 74
+        },
+        "time_to_first_token": 45.93,
+        "time_to_first_visible_token": 45.93,
+        "total_time": 47.53,
+        "prompt_eval_duration": 45.93,
+        "generation_duration": 1.6,
+        "prompt_tokens_per_second": 562.87,
+        "generation_tokens_per_second": 55.58
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 6,
+      "elapsedMs": 2252,
+      "usage": {
+        "prompt_tokens": 54695,
+        "completion_tokens": 79,
+        "total_tokens": 54774,
+        "input_tokens": 54695,
+        "output_tokens": 79,
+        "prompt_tokens_details": {
+          "cached_tokens": 54550
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        },
+        "time_to_first_token": 1.03,
+        "time_to_first_visible_token": 1.03,
+        "total_time": 2.19,
+        "prompt_eval_duration": 1.03,
+        "generation_duration": 1.17,
+        "prompt_tokens_per_second": 141.38,
+        "generation_tokens_per_second": 67.67
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-pRU4NR/fixture/holdout3.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "elapsedMs": 48898,
+      "usage": {
+        "prompt_tokens": 80544,
+        "completion_tokens": 90,
+        "total_tokens": 80634,
+        "input_tokens": 80544,
+        "output_tokens": 90,
+        "prompt_tokens_details": {
+          "cached_tokens": 54691
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 75
+        },
+        "time_to_first_token": 47.05,
+        "time_to_first_visible_token": 47.05,
+        "total_time": 48.85,
+        "prompt_eval_duration": 47.05,
+        "generation_duration": 1.81,
+        "prompt_tokens_per_second": 549.52,
+        "generation_tokens_per_second": 49.85
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 8,
+      "elapsedMs": 162188,
+      "usage": {
+        "prompt_tokens": 80631,
+        "completion_tokens": 1117,
+        "total_tokens": 81748,
+        "input_tokens": 80631,
+        "output_tokens": 1117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 568
+        },
+        "time_to_first_token": 140.52,
+        "time_to_first_visible_token": 140.53,
+        "total_time": 162.05,
+        "prompt_eval_duration": 140.52,
+        "generation_duration": 21.52,
+        "prompt_tokens_per_second": 573.79,
+        "generation_tokens_per_second": 51.9
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 9,
+      "elapsedMs": 8319,
+      "usage": {
+        "prompt_tokens": 2250,
+        "completion_tokens": 50,
+        "total_tokens": 2300,
+        "input_tokens": 2250,
+        "output_tokens": 50,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 13
+        },
+        "time_to_first_token": 7.68,
+        "time_to_first_visible_token": 7.68,
+        "total_time": 8.29,
+        "prompt_eval_duration": 7.68,
+        "generation_duration": 0.61,
+        "prompt_tokens_per_second": 292.9,
+        "generation_tokens_per_second": 81.78
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-pRU4NR/fixture/holdout4.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "elapsedMs": 45694,
+      "usage": {
+        "prompt_tokens": 28070,
+        "completion_tokens": 62,
+        "total_tokens": 28132,
+        "input_tokens": 28070,
+        "output_tokens": 62,
+        "prompt_tokens_details": {
+          "cached_tokens": 2246
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        },
+        "time_to_first_token": 44.57,
+        "time_to_first_visible_token": 44.57,
+        "total_time": 45.67,
+        "prompt_eval_duration": 44.57,
+        "generation_duration": 1.1,
+        "prompt_tokens_per_second": 579.38,
+        "generation_tokens_per_second": 56.35
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 11,
+      "elapsedMs": 1461,
+      "usage": {
+        "prompt_tokens": 28184,
+        "completion_tokens": 48,
+        "total_tokens": 28232,
+        "input_tokens": 28184,
+        "output_tokens": 48,
+        "prompt_tokens_details": {
+          "cached_tokens": 28066
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "time_to_first_token": 0.74,
+        "time_to_first_visible_token": 0.74,
+        "total_time": 1.38,
+        "prompt_eval_duration": 0.74,
+        "generation_duration": 0.63,
+        "prompt_tokens_per_second": 158.71,
+        "generation_tokens_per_second": 75.93
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-pRU4NR/fixture/holdout5.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "elapsedMs": 46764,
+      "usage": {
+        "prompt_tokens": 54002,
+        "completion_tokens": 62,
+        "total_tokens": 54064,
+        "input_tokens": 54002,
+        "output_tokens": 62,
+        "prompt_tokens_details": {
+          "cached_tokens": 28180
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        },
+        "time_to_first_token": 45.48,
+        "time_to_first_visible_token": 45.48,
+        "total_time": 46.74,
+        "prompt_eval_duration": 45.48,
+        "generation_duration": 1.25,
+        "prompt_tokens_per_second": 567.76,
+        "generation_tokens_per_second": 49.41
+      },
+      "finish": "stop",
+      "calls": []
+    },
+    {
+      "index": 13,
+      "elapsedMs": 1847,
+      "usage": {
+        "prompt_tokens": 54116,
+        "completion_tokens": 48,
+        "total_tokens": 54164,
+        "input_tokens": 54116,
+        "output_tokens": 48,
+        "prompt_tokens_details": {
+          "cached_tokens": 53998
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "time_to_first_token": 0.86,
+        "time_to_first_visible_token": 0.86,
+        "total_time": 1.68,
+        "prompt_eval_duration": 0.86,
+        "generation_duration": 0.83,
+        "prompt_tokens_per_second": 137.65,
+        "generation_tokens_per_second": 58.08
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-pRU4NR/fixture/holdout6.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "elapsedMs": 47957,
+      "usage": {
+        "prompt_tokens": 79934,
+        "completion_tokens": 63,
+        "total_tokens": 79997,
+        "input_tokens": 79934,
+        "output_tokens": 63,
+        "prompt_tokens_details": {
+          "cached_tokens": 54112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 48
+        },
+        "time_to_first_token": 46.63,
+        "time_to_first_visible_token": 46.63,
+        "total_time": 47.92,
+        "prompt_eval_duration": 46.63,
+        "generation_duration": 1.29,
+        "prompt_tokens_per_second": 553.8,
+        "generation_tokens_per_second": 48.78
+      },
+      "finish": "stop",
+      "calls": []
+    }
+  ],
+  "turns": [
+    {
+      "prompt": "The shared offset bias for all six stages is 15. Remember it. Stage 1: read holdout1.txt and return only JSON with factor and offset for the ACTIVE pair. Offset is the raw offset plus the shared bias.",
+      "answer": "{\"factor\": 44, \"offset\": 29}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "factor": true,
+          "offset": true
+        },
+        "answer": {
+          "factor": 44,
+          "offset": 29
+        }
+      },
+      "startRequest": 0,
+      "endRequest": 4,
+      "elapsedMs": 71249
+    },
+    {
+      "prompt": "Use the shared bias from stage 1. Stage 2: read holdout2.txt and return only JSON with factor and offset for the ACTIVE pair. Offset is the raw offset plus the shared bias.",
+      "answer": "{\"factor\": 61, \"offset\": 36}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "factor": true,
+          "offset": true
+        },
+        "answer": {
+          "factor": 61,
+          "offset": 36
+        }
+      },
+      "startRequest": 4,
+      "endRequest": 6,
+      "elapsedMs": 52297
+    },
+    {
+      "prompt": "Use the shared bias from stage 1. Stage 3: read holdout3.txt and return only JSON with factor and offset for the ACTIVE pair. Offset is the raw offset plus the shared bias.",
+      "answer": "{\"factor\": 78, \"offset\": 43}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "factor": true,
+          "offset": true
+        },
+        "answer": {
+          "factor": 78,
+          "offset": 43
+        }
+      },
+      "startRequest": 6,
+      "endRequest": 8,
+      "elapsedMs": 53623
+    },
+    {
+      "prompt": "Use the shared bias from stage 1. Stage 4: read holdout4.txt and return only JSON with factor and offset for the ACTIVE pair. Offset is the raw offset plus the shared bias.",
+      "answer": "{\"factor\": 12, \"offset\": 50}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "factor": true,
+          "offset": true
+        },
+        "answer": {
+          "factor": 12,
+          "offset": 50
+        }
+      },
+      "startRequest": 8,
+      "endRequest": 11,
+      "elapsedMs": 218909
+    },
+    {
+      "prompt": "Use the shared bias from stage 1. Stage 5: read holdout5.txt and return only JSON with factor and offset for the ACTIVE pair. Offset is the raw offset plus the shared bias.",
+      "answer": "{\"factor\": 29, \"offset\": 57}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "factor": true,
+          "offset": true
+        },
+        "answer": {
+          "factor": 29,
+          "offset": 57
+        }
+      },
+      "startRequest": 11,
+      "endRequest": 13,
+      "elapsedMs": 50795
+    },
+    {
+      "prompt": "Use the shared bias from stage 1. Stage 6: read holdout6.txt and return only JSON with factor and offset for the ACTIVE pair. Offset is the raw offset plus the shared bias.",
+      "answer": "{\"factor\": 46, \"offset\": 64}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "factor": true,
+          "offset": true
+        },
+        "answer": {
+          "factor": 46,
+          "offset": 64
+        }
+      },
+      "startRequest": 13,
+      "endRequest": 15,
+      "elapsedMs": 52416
+    }
+  ],
+  "start": 1797475668335,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1892,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 30845784,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "rows": [
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.6555069999999432,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 200,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6479,
+        "estimatedTokens": 1620
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 200,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6479,
+        "estimatedTokens": 1620
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.2660249999998996,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 200,
+          "assistant": 0,
+          "reasoning": 176,
+          "call": 59,
+          "result": 50090,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 56804,
+        "estimatedTokens": 14201
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 200,
+          "assistant": 0,
+          "reasoning": 176,
+          "call": 59,
+          "result": 50090,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 56804,
+        "estimatedTokens": 14201
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.13837300000159303,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 200,
+          "assistant": 0,
+          "reasoning": 1923,
+          "call": 105,
+          "result": 50202,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 58709,
+        "estimatedTokens": 14678
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 200,
+          "assistant": 0,
+          "reasoning": 1923,
+          "call": 105,
+          "result": 50202,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 58709,
+        "estimatedTokens": 14678
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.2437930000014603,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 200,
+          "assistant": 0,
+          "reasoning": 2224,
+          "call": 152,
+          "result": 50314,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 59169,
+        "estimatedTokens": 14793
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 200,
+          "assistant": 0,
+          "reasoning": 2224,
+          "call": 152,
+          "result": 50314,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 59169,
+        "estimatedTokens": 14793
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.4175840000000335,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 372,
+          "assistant": 28,
+          "reasoning": 3787,
+          "call": 152,
+          "result": 50314,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 60932,
+        "estimatedTokens": 15233
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 372,
+          "assistant": 28,
+          "reasoning": 3787,
+          "call": 152,
+          "result": 50314,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 60932,
+        "estimatedTokens": 15233
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.17213700000047538,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 372,
+          "assistant": 28,
+          "reasoning": 3962,
+          "call": 211,
+          "result": 100404,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 111256,
+        "estimatedTokens": 27814
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 372,
+          "assistant": 28,
+          "reasoning": 3962,
+          "call": 211,
+          "result": 100404,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 111256,
+        "estimatedTokens": 27814
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 1.1754949999999553,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 544,
+          "assistant": 56,
+          "reasoning": 4135,
+          "call": 211,
+          "result": 100404,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 111629,
+        "estimatedTokens": 27908
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 544,
+          "assistant": 56,
+          "reasoning": 4135,
+          "call": 211,
+          "result": 100404,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 111629,
+        "estimatedTokens": 27908
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.34963499999958003,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 544,
+          "assistant": 56,
+          "reasoning": 4310,
+          "call": 270,
+          "result": 150494,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 161953,
+        "estimatedTokens": 40489
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 544,
+          "assistant": 56,
+          "reasoning": 4310,
+          "call": 270,
+          "result": 150494,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 161953,
+        "estimatedTokens": 40489
+      }
+    },
+    {
+      "kind": "compaction",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.615961999999854,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 716,
+          "assistant": 84,
+          "reasoning": 4484,
+          "call": 270,
+          "result": 150494,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 162327,
+        "estimatedTokens": 40582
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 716,
+          "assistant": 84,
+          "reasoning": 4484,
+          "call": 270,
+          "result": 150494,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 162327,
+        "estimatedTokens": 40582
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.426670999993803,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2194,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 8473,
+        "estimatedTokens": 2119
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2194,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 8473,
+        "estimatedTokens": 2119
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.22446700002183206,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2194,
+          "assistant": 0,
+          "reasoning": 50,
+          "call": 59,
+          "result": 50090,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 58672,
+        "estimatedTokens": 14668
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2194,
+          "assistant": 0,
+          "reasoning": 50,
+          "call": 59,
+          "result": 50090,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 58672,
+        "estimatedTokens": 14668
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.5897720000002664,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2366,
+          "assistant": 28,
+          "reasoning": 156,
+          "call": 59,
+          "result": 50090,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 58978,
+        "estimatedTokens": 14745
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2366,
+          "assistant": 28,
+          "reasoning": 156,
+          "call": 59,
+          "result": 50090,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 58978,
+        "estimatedTokens": 14745
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.2245269999998527,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2366,
+          "assistant": 28,
+          "reasoning": 200,
+          "call": 118,
+          "result": 100180,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 109171,
+        "estimatedTokens": 27293
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2366,
+          "assistant": 28,
+          "reasoning": 200,
+          "call": 118,
+          "result": 100180,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 109171,
+        "estimatedTokens": 27293
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.5340259999998125,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2538,
+          "assistant": 56,
+          "reasoning": 306,
+          "call": 118,
+          "result": 100180,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 109477,
+        "estimatedTokens": 27370
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2538,
+          "assistant": 56,
+          "reasoning": 306,
+          "call": 118,
+          "result": 100180,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 109477,
+        "estimatedTokens": 27370
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": true,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.20764499999950203,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2538,
+          "assistant": 56,
+          "reasoning": 350,
+          "call": 177,
+          "result": 150270,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 159670,
+        "estimatedTokens": 39918
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 2538,
+          "assistant": 56,
+          "reasoning": 350,
+          "call": 177,
+          "result": 150270,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 159670,
+        "estimatedTokens": 39918
+      }
+    }
+  ],
+  "status": "COMPLETED",
+  "end": 1797476167662
+}

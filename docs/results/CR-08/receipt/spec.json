@@ -1,0 +1,14 @@
+{
+  "name": "receipt",
+  "kind": "ledger",
+  "seed": 61,
+  "output": "docs/results/CR-08/receipt",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": true,
+  "pluginRoot": ".lab/variants/static",
+  "largeLedger": true,
+  "ledgerForce": true,
+  "delivery": "receipt",
+  "requireRead": true
+}

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "audit.txt": "ARCHIVE-40000 status=closed rate=0\nARCHIVE-40001 status=closed rate=1\nARCHIVE-40002 status=closed rate=2\nARCHIVE-40003 status=closed rate=3\nARCHIVE-40004 status=closed rate=4\nARCHIVE-40005 status=closed rate=5\nARCHIVE-40006 status=closed rate=6\nARCHIVE-40007 status=closed rate=7\nARCHIVE-40008 status=closed rate=8\nARCHIVE-40009 status=closed rate=9\nARCHIVE-40010 status=closed rate=10\nARCHIVE-40011 status=closed rate=11\nJOB-7030 rate=24 unit=ms\nARCHIVE-40012 status=closed rate=12\nARCHIVE-40013 status=closed rate=13\nARCHIVE-40014 status=closed rate=14\nARCHIVE-40015 status=closed rate=15\nARCHIVE-40016 status=closed rate=16\nARCHIVE-40017 status=closed rate=17\nARCHIVE-40018 status=closed rate=18\nARCHIVE-40019 status=closed rate=0\nARCHIVE-40020 status=closed rate=1\nARCHIVE-40021 status=closed rate=2\nARCHIVE-40022 status=closed rate=3\nARCHIVE-40023 status=closed rate=4\nARCHIVE-40024 status=closed rate=5\nARCHIVE-40025 status=closed rate=6\nARCHIVE-40026 status=closed rate=7\nARCHIVE-40027 status=closed rate=8\nARCHIVE-40028 status=closed rate=9\nARCHIVE-40029 status=closed rate=10\nARCHIVE-40030 status=closed rate=11\nARCHIVE-40031 status=closed rate=12\nARCHIVE-40032 status=closed rate=13\nARCHIVE-40033 status=closed rate=14\nARCHIVE-40034 status=closed rate=15",
+    "rules.txt": "For JOB-7030 the multiplier is 75. Values over 1000 require review.",
+    "decoy.txt": "Historical closed job JOB-8030 rate=9 unit=ms"
+  },
+  "hashes": {
+    "audit.txt": "e25c5b02a49de8829d4245005886360185b6ad3ecbae9e8b699f011c6ea335b7",
+    "rules.txt": "ebde66e153a56fb64b369b5fb2c845581af386fe0f4f6b50d5e8b05cfbc5d417",
+    "decoy.txt": "05d571c3332fb0959c71df748a2dc98ba08a2bf7b4fe44b98d830139f029b25f"
+  },
+  "revisions": []
+}

@@ -1,0 +1,2026 @@
+[
+  {
+    "seed": 41,
+    "name": "A-R",
+    "rendered": {
+      "count": 1913,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10298,
+    "steps": [
+      {
+        "elapsedMs": 2524,
+        "usage": {
+          "prompt_tokens": 1913,
+          "completion_tokens": 134,
+          "total_tokens": 2047,
+          "input_tokens": 1913,
+          "output_tokens": 134,
+          "prompt_tokens_details": {
+            "cached_tokens": 1615
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 82
+          },
+          "time_to_first_token": 0.82,
+          "total_time": 2.51,
+          "prompt_eval_duration": 0.82,
+          "generation_duration": 1.69,
+          "prompt_tokens_per_second": 364.87,
+          "generation_tokens_per_second": 79.19
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt for the new task: find the active job's id, rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1522,
+        "usage": {
+          "prompt_tokens": 2072,
+          "completion_tokens": 49,
+          "total_tokens": 2121,
+          "input_tokens": 2072,
+          "output_tokens": 49,
+          "prompt_tokens_details": {
+            "cached_tokens": 1909
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "time_to_first_token": 0.82,
+          "total_time": 1.47,
+          "prompt_eval_duration": 0.82,
+          "generation_duration": 0.65,
+          "prompt_tokens_per_second": 197.94,
+          "generation_tokens_per_second": 75.89
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 6251,
+        "usage": {
+          "prompt_tokens": 2907,
+          "completion_tokens": 270,
+          "total_tokens": 3177,
+          "input_tokens": 2907,
+          "output_tokens": 270,
+          "prompt_tokens_details": {
+            "cached_tokens": 2068
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 227
+          },
+          "time_to_first_token": 2.03,
+          "total_time": 6.19,
+          "prompt_eval_duration": 2.03,
+          "generation_duration": 4.16,
+          "prompt_tokens_per_second": 413.04,
+          "generation_tokens_per_second": 64.9
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 41,
+    "name": "A-C",
+    "rendered": {
+      "count": 1958,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10809,
+    "steps": [
+      {
+        "elapsedMs": 3825,
+        "usage": {
+          "prompt_tokens": 1958,
+          "completion_tokens": 134,
+          "total_tokens": 2092,
+          "input_tokens": 1958,
+          "output_tokens": 134,
+          "prompt_tokens_details": {
+            "cached_tokens": 1229
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 82
+          },
+          "time_to_first_token": 1.87,
+          "total_time": 3.82,
+          "prompt_eval_duration": 1.87,
+          "generation_duration": 1.94,
+          "prompt_tokens_per_second": 389.16,
+          "generation_tokens_per_second": 69
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt for the new task: find the active job's id, rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1219,
+        "usage": {
+          "prompt_tokens": 2117,
+          "completion_tokens": 49,
+          "total_tokens": 2166,
+          "input_tokens": 2117,
+          "output_tokens": 49,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "time_to_first_token": 0.56,
+          "total_time": 1.16,
+          "prompt_eval_duration": 0.56,
+          "generation_duration": 0.61,
+          "prompt_tokens_per_second": 124.19,
+          "generation_tokens_per_second": 80.72
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 5765,
+        "usage": {
+          "prompt_tokens": 2952,
+          "completion_tokens": 265,
+          "total_tokens": 3217,
+          "input_tokens": 2952,
+          "output_tokens": 265,
+          "prompt_tokens_details": {
+            "cached_tokens": 2113
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 222
+          },
+          "time_to_first_token": 1.85,
+          "total_time": 5.75,
+          "prompt_eval_duration": 1.85,
+          "generation_duration": 3.9,
+          "prompt_tokens_per_second": 452.45,
+          "generation_tokens_per_second": 67.94
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 41,
+    "name": "A-N",
+    "rendered": {
+      "count": 1839,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 12303,
+    "steps": [
+      {
+        "elapsedMs": 2845,
+        "usage": {
+          "prompt_tokens": 1839,
+          "completion_tokens": 113,
+          "total_tokens": 1952,
+          "input_tokens": 1839,
+          "output_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 65
+          },
+          "time_to_first_token": 1.17,
+          "total_time": 2.83,
+          "prompt_eval_duration": 1.17,
+          "generation_duration": 1.66,
+          "prompt_tokens_per_second": 418.26,
+          "generation_tokens_per_second": 68.11
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt to find the active job's id, rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1554,
+        "usage": {
+          "prompt_tokens": 1977,
+          "completion_tokens": 68,
+          "total_tokens": 2045,
+          "input_tokens": 1977,
+          "output_tokens": 68,
+          "prompt_tokens_details": {
+            "cached_tokens": 1835
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 19
+          },
+          "time_to_first_token": 0.64,
+          "total_time": 1.5,
+          "prompt_eval_duration": 0.64,
+          "generation_duration": 0.86,
+          "prompt_tokens_per_second": 222.09,
+          "generation_tokens_per_second": 79.38
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 7904,
+        "usage": {
+          "prompt_tokens": 2831,
+          "completion_tokens": 374,
+          "total_tokens": 3205,
+          "input_tokens": 2831,
+          "output_tokens": 374,
+          "prompt_tokens_details": {
+            "cached_tokens": 1973
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 331
+          },
+          "time_to_first_token": 2.17,
+          "total_time": 7.88,
+          "prompt_eval_duration": 2.17,
+          "generation_duration": 5.72,
+          "prompt_tokens_per_second": 396.16,
+          "generation_tokens_per_second": 65.44
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 41,
+    "name": "A-F",
+    "rendered": {
+      "count": 2697,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10981,
+    "steps": [
+      {
+        "elapsedMs": 3470,
+        "usage": {
+          "prompt_tokens": 2697,
+          "completion_tokens": 170,
+          "total_tokens": 2867,
+          "input_tokens": 2697,
+          "output_tokens": 170,
+          "prompt_tokens_details": {
+            "cached_tokens": 2399
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 119
+          },
+          "time_to_first_token": 1.04,
+          "total_time": 3.46,
+          "prompt_eval_duration": 1.04,
+          "generation_duration": 2.41,
+          "prompt_tokens_per_second": 285.81,
+          "generation_tokens_per_second": 70.43
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt for the new task: find the active job, its rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1622,
+        "usage": {
+          "prompt_tokens": 2892,
+          "completion_tokens": 65,
+          "total_tokens": 2957,
+          "input_tokens": 2892,
+          "output_tokens": 65,
+          "prompt_tokens_details": {
+            "cached_tokens": 2693
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 16
+          },
+          "time_to_first_token": 0.82,
+          "total_time": 1.57,
+          "prompt_eval_duration": 0.82,
+          "generation_duration": 0.75,
+          "prompt_tokens_per_second": 242.78,
+          "generation_tokens_per_second": 86.65
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 5888,
+        "usage": {
+          "prompt_tokens": 3743,
+          "completion_tokens": 253,
+          "total_tokens": 3996,
+          "input_tokens": 3743,
+          "output_tokens": 253,
+          "prompt_tokens_details": {
+            "cached_tokens": 2888
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 210
+          },
+          "time_to_first_token": 1.97,
+          "total_time": 5.86,
+          "prompt_eval_duration": 1.97,
+          "generation_duration": 3.89,
+          "prompt_tokens_per_second": 434.5,
+          "generation_tokens_per_second": 65.08
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 41,
+    "name": "A-0",
+    "rendered": {
+      "count": 1407,
+      "reasoningFieldPresent": false,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 73152,
+    "steps": [
+      {
+        "elapsedMs": 2064,
+        "usage": {
+          "prompt_tokens": 1407,
+          "completion_tokens": 131,
+          "total_tokens": 1538,
+          "input_tokens": 1407,
+          "output_tokens": 131,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 78
+          },
+          "time_to_first_token": 0.4,
+          "total_time": 2.05,
+          "prompt_eval_duration": 0.4,
+          "generation_duration": 1.65,
+          "prompt_tokens_per_second": 143.24,
+          "generation_tokens_per_second": 79.45
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt to extract job parameters (id, rate, multiplier, delay) and locate the active job line number.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1635,
+        "usage": {
+          "prompt_tokens": 1563,
+          "completion_tokens": 78,
+          "total_tokens": 1641,
+          "input_tokens": 1563,
+          "output_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 1403
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 10
+          },
+          "time_to_first_token": 0.63,
+          "total_time": 1.58,
+          "prompt_eval_duration": 0.63,
+          "generation_duration": 0.95,
+          "prompt_tokens_per_second": 254.26,
+          "generation_tokens_per_second": 81.72
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 9505,
+        "usage": {
+          "prompt_tokens": 2427,
+          "completion_tokens": 459,
+          "total_tokens": 2886,
+          "input_tokens": 2427,
+          "output_tokens": 459,
+          "prompt_tokens_details": {
+            "cached_tokens": 1559
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 427
+          },
+          "time_to_first_token": 2.24,
+          "total_time": 9.48,
+          "prompt_eval_duration": 2.24,
+          "generation_duration": 7.24,
+          "prompt_tokens_per_second": 387.3,
+          "generation_tokens_per_second": 63.39
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 2952,
+        "usage": {
+          "prompt_tokens": 2902,
+          "completion_tokens": 90,
+          "total_tokens": 2992,
+          "input_tokens": 2902,
+          "output_tokens": 90,
+          "prompt_tokens_details": {
+            "cached_tokens": 2423
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 57
+          },
+          "time_to_first_token": 1.45,
+          "total_time": 2.94,
+          "prompt_eval_duration": 1.45,
+          "generation_duration": 1.48,
+          "prompt_tokens_per_second": 329.58,
+          "generation_tokens_per_second": 60.61
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 20513,
+        "usage": {
+          "prompt_tokens": 3008,
+          "completion_tokens": 1233,
+          "total_tokens": 4241,
+          "input_tokens": 3008,
+          "output_tokens": 1233,
+          "prompt_tokens_details": {
+            "cached_tokens": 2898
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1203
+          },
+          "time_to_first_token": 0.65,
+          "total_time": 20.5,
+          "prompt_eval_duration": 0.65,
+          "generation_duration": 19.85,
+          "prompt_tokens_per_second": 169.87,
+          "generation_tokens_per_second": 62.11
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 34376,
+        "usage": {
+          "prompt_tokens": 4257,
+          "completion_tokens": 2012,
+          "total_tokens": 6269,
+          "input_tokens": 4257,
+          "output_tokens": 2012,
+          "prompt_tokens_details": {
+            "cached_tokens": 4096
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1997
+          },
+          "time_to_first_token": 0.72,
+          "total_time": 34.36,
+          "prompt_eval_duration": 0.72,
+          "generation_duration": 33.64,
+          "prompt_tokens_per_second": 225.09,
+          "generation_tokens_per_second": 59.8
+        },
+        "calls": [
+          {
+            "name": "chrono_commit",
+            "arguments": "{}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 2106,
+        "usage": {
+          "prompt_tokens": 6288,
+          "completion_tokens": 93,
+          "total_tokens": 6381,
+          "input_tokens": 6288,
+          "output_tokens": 93,
+          "prompt_tokens_details": {
+            "cached_tokens": 6144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 50
+          },
+          "time_to_first_token": 0.74,
+          "total_time": 2.09,
+          "prompt_eval_duration": 0.74,
+          "generation_duration": 1.35,
+          "prompt_tokens_per_second": 195.15,
+          "generation_tokens_per_second": 68.83
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7041\", \"rate\": 69, \"multiplier\": 84, \"delay\": 5796, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7041",
+        "rate": 69,
+        "multiplier": 84,
+        "delay": 5796,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "name": "A-R",
+    "rendered": {
+      "count": 1913,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10172,
+    "steps": [
+      {
+        "elapsedMs": 3404,
+        "usage": {
+          "prompt_tokens": 1913,
+          "completion_tokens": 134,
+          "total_tokens": 2047,
+          "input_tokens": 1913,
+          "output_tokens": 134,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 82
+          },
+          "time_to_first_token": 1.45,
+          "total_time": 3.39,
+          "prompt_eval_duration": 1.45,
+          "generation_duration": 1.94,
+          "prompt_tokens_per_second": 388.35,
+          "generation_tokens_per_second": 69.01
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt for the new task: find the active job's id, rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1035,
+        "usage": {
+          "prompt_tokens": 2072,
+          "completion_tokens": 49,
+          "total_tokens": 2121,
+          "input_tokens": 2072,
+          "output_tokens": 49,
+          "prompt_tokens_details": {
+            "cached_tokens": 2068
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "time_to_first_token": 0.18,
+          "total_time": 0.98,
+          "prompt_eval_duration": 0.18,
+          "generation_duration": 0.8,
+          "prompt_tokens_per_second": 22.42,
+          "generation_tokens_per_second": 61.07
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 5733,
+        "usage": {
+          "prompt_tokens": 2907,
+          "completion_tokens": 250,
+          "total_tokens": 3157,
+          "input_tokens": 2907,
+          "output_tokens": 250,
+          "prompt_tokens_details": {
+            "cached_tokens": 2068
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 208
+          },
+          "time_to_first_token": 1.95,
+          "total_time": 5.72,
+          "prompt_eval_duration": 1.95,
+          "generation_duration": 3.77,
+          "prompt_tokens_per_second": 430.82,
+          "generation_tokens_per_second": 66.32
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7042\", \"rate\": 15, \"multiplier\": 30, \"delay\": 450, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7042",
+        "rate": 15,
+        "multiplier": 30,
+        "delay": 450,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "name": "A-C",
+    "rendered": {
+      "count": 1958,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10325,
+    "steps": [
+      {
+        "elapsedMs": 3280,
+        "usage": {
+          "prompt_tokens": 1958,
+          "completion_tokens": 134,
+          "total_tokens": 2092,
+          "input_tokens": 1958,
+          "output_tokens": 134,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 82
+          },
+          "time_to_first_token": 1.36,
+          "total_time": 3.27,
+          "prompt_eval_duration": 1.36,
+          "generation_duration": 1.91,
+          "prompt_tokens_per_second": 447.32,
+          "generation_tokens_per_second": 70.2
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt for the new task: find the active job's id, rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 863,
+        "usage": {
+          "prompt_tokens": 2117,
+          "completion_tokens": 49,
+          "total_tokens": 2166,
+          "input_tokens": 2117,
+          "output_tokens": 49,
+          "prompt_tokens_details": {
+            "cached_tokens": 2113
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "time_to_first_token": 0.13,
+          "total_time": 0.81,
+          "prompt_eval_duration": 0.13,
+          "generation_duration": 0.69,
+          "prompt_tokens_per_second": 31.74,
+          "generation_tokens_per_second": 71.5
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 6181,
+        "usage": {
+          "prompt_tokens": 2952,
+          "completion_tokens": 291,
+          "total_tokens": 3243,
+          "input_tokens": 2952,
+          "output_tokens": 291,
+          "prompt_tokens_details": {
+            "cached_tokens": 2113
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 249
+          },
+          "time_to_first_token": 1.96,
+          "total_time": 6.17,
+          "prompt_eval_duration": 1.96,
+          "generation_duration": 4.2,
+          "prompt_tokens_per_second": 427.39,
+          "generation_tokens_per_second": 69.23
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7042\", \"rate\": 15, \"multiplier\": 30, \"delay\": 450, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7042",
+        "rate": 15,
+        "multiplier": 30,
+        "delay": 450,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "name": "A-N",
+    "rendered": {
+      "count": 1839,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 11894,
+    "steps": [
+      {
+        "elapsedMs": 2847,
+        "usage": {
+          "prompt_tokens": 1839,
+          "completion_tokens": 113,
+          "total_tokens": 1952,
+          "input_tokens": 1839,
+          "output_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 65
+          },
+          "time_to_first_token": 1.15,
+          "total_time": 2.83,
+          "prompt_eval_duration": 1.15,
+          "generation_duration": 1.69,
+          "prompt_tokens_per_second": 426.85,
+          "generation_tokens_per_second": 67.04
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt to find the active job's id, rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1632,
+        "usage": {
+          "prompt_tokens": 1977,
+          "completion_tokens": 87,
+          "total_tokens": 2064,
+          "input_tokens": 1977,
+          "output_tokens": 87,
+          "prompt_tokens_details": {
+            "cached_tokens": 1973
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 19
+          },
+          "time_to_first_token": 0.17,
+          "total_time": 1.58,
+          "prompt_eval_duration": 0.17,
+          "generation_duration": 1.41,
+          "prompt_tokens_per_second": 23.68,
+          "generation_tokens_per_second": 61.82
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 7415,
+        "usage": {
+          "prompt_tokens": 2850,
+          "completion_tokens": 341,
+          "total_tokens": 3191,
+          "input_tokens": 2850,
+          "output_tokens": 341,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 299
+          },
+          "time_to_first_token": 1.87,
+          "total_time": 7.39,
+          "prompt_eval_duration": 1.87,
+          "generation_duration": 5.52,
+          "prompt_tokens_per_second": 428.88,
+          "generation_tokens_per_second": 61.72
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7042\", \"rate\": 15, \"multiplier\": 30, \"delay\": 450, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7042",
+        "rate": 15,
+        "multiplier": 30,
+        "delay": 450,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "name": "A-F",
+    "rendered": {
+      "count": 2697,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10278,
+    "steps": [
+      {
+        "elapsedMs": 4267,
+        "usage": {
+          "prompt_tokens": 2697,
+          "completion_tokens": 166,
+          "total_tokens": 2863,
+          "input_tokens": 2697,
+          "output_tokens": 166,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 119
+          },
+          "time_to_first_token": 1.71,
+          "total_time": 4.26,
+          "prompt_eval_duration": 1.71,
+          "generation_duration": 2.55,
+          "prompt_tokens_per_second": 380.4,
+          "generation_tokens_per_second": 65.1
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt to find the active job, its rate, multiplier, and calculated delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1555,
+        "usage": {
+          "prompt_tokens": 2888,
+          "completion_tokens": 65,
+          "total_tokens": 2953,
+          "input_tokens": 2888,
+          "output_tokens": 65,
+          "prompt_tokens_details": {
+            "cached_tokens": 2693
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 16
+          },
+          "time_to_first_token": 0.78,
+          "total_time": 1.5,
+          "prompt_eval_duration": 0.78,
+          "generation_duration": 0.71,
+          "prompt_tokens_per_second": 248.73,
+          "generation_tokens_per_second": 91.1
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 4456,
+        "usage": {
+          "prompt_tokens": 3739,
+          "completion_tokens": 167,
+          "total_tokens": 3906,
+          "input_tokens": 3739,
+          "output_tokens": 167,
+          "prompt_tokens_details": {
+            "cached_tokens": 2884
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 125
+          },
+          "time_to_first_token": 1.94,
+          "total_time": 4.44,
+          "prompt_eval_duration": 1.94,
+          "generation_duration": 2.51,
+          "prompt_tokens_per_second": 441.59,
+          "generation_tokens_per_second": 66.65
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7042\", \"rate\": 15, \"multiplier\": 30, \"delay\": 450, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7042",
+        "rate": 15,
+        "multiplier": 30,
+        "delay": 450,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "name": "A-0",
+    "rendered": {
+      "count": 1407,
+      "reasoningFieldPresent": false,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 40283,
+    "steps": [
+      {
+        "elapsedMs": 2056,
+        "usage": {
+          "prompt_tokens": 1407,
+          "completion_tokens": 131,
+          "total_tokens": 1538,
+          "input_tokens": 1407,
+          "output_tokens": 131,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 78
+          },
+          "time_to_first_token": 0.4,
+          "total_time": 2.04,
+          "prompt_eval_duration": 0.4,
+          "generation_duration": 1.64,
+          "prompt_tokens_per_second": 146.21,
+          "generation_tokens_per_second": 79.9
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt to extract job parameters (id, rate, multiplier, delay) and locate the active job line number.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1603,
+        "usage": {
+          "prompt_tokens": 1563,
+          "completion_tokens": 78,
+          "total_tokens": 1641,
+          "input_tokens": 1563,
+          "output_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 1403
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 10
+          },
+          "time_to_first_token": 0.62,
+          "total_time": 1.54,
+          "prompt_eval_duration": 0.62,
+          "generation_duration": 0.92,
+          "prompt_tokens_per_second": 257.03,
+          "generation_tokens_per_second": 84.72
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 10424,
+        "usage": {
+          "prompt_tokens": 2427,
+          "completion_tokens": 507,
+          "total_tokens": 2934,
+          "input_tokens": 2427,
+          "output_tokens": 507,
+          "prompt_tokens_details": {
+            "cached_tokens": 1559
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 475
+          },
+          "time_to_first_token": 2.25,
+          "total_time": 10.41,
+          "prompt_eval_duration": 2.25,
+          "generation_duration": 8.16,
+          "prompt_tokens_per_second": 385.28,
+          "generation_tokens_per_second": 62.14
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 2587,
+        "usage": {
+          "prompt_tokens": 2950,
+          "completion_tokens": 64,
+          "total_tokens": 3014,
+          "input_tokens": 2950,
+          "output_tokens": 64,
+          "prompt_tokens_details": {
+            "cached_tokens": 2423
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 31
+          },
+          "time_to_first_token": 1.51,
+          "total_time": 2.57,
+          "prompt_eval_duration": 1.51,
+          "generation_duration": 1.06,
+          "prompt_tokens_per_second": 348.95,
+          "generation_tokens_per_second": 60.3
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1981,
+        "usage": {
+          "prompt_tokens": 3030,
+          "completion_tokens": 91,
+          "total_tokens": 3121,
+          "input_tokens": 3030,
+          "output_tokens": 91,
+          "prompt_tokens_details": {
+            "cached_tokens": 2946
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 61
+          },
+          "time_to_first_token": 0.54,
+          "total_time": 1.92,
+          "prompt_eval_duration": 0.54,
+          "generation_duration": 1.38,
+          "prompt_tokens_per_second": 155.47,
+          "generation_tokens_per_second": 65.76
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 6414,
+        "usage": {
+          "prompt_tokens": 3137,
+          "completion_tokens": 369,
+          "total_tokens": 3506,
+          "input_tokens": 3137,
+          "output_tokens": 369,
+          "prompt_tokens_details": {
+            "cached_tokens": 3026
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 320
+          },
+          "time_to_first_token": 0.6,
+          "total_time": 6.4,
+          "prompt_eval_duration": 0.6,
+          "generation_duration": 5.8,
+          "prompt_tokens_per_second": 185.64,
+          "generation_tokens_per_second": 63.62
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\", \"offset\": 1, \"limit\": 5}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 3823,
+        "usage": {
+          "prompt_tokens": 4250,
+          "completion_tokens": 58,
+          "total_tokens": 4308,
+          "input_tokens": 4250,
+          "output_tokens": 58,
+          "prompt_tokens_details": {
+            "cached_tokens": 3133
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 34
+          },
+          "time_to_first_token": 2.87,
+          "total_time": 3.81,
+          "prompt_eval_duration": 2.87,
+          "generation_duration": 0.95,
+          "prompt_tokens_per_second": 389.63,
+          "generation_tokens_per_second": 61.35
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \".\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 11395,
+        "usage": {
+          "prompt_tokens": 4324,
+          "completion_tokens": 671,
+          "total_tokens": 4995,
+          "input_tokens": 4324,
+          "output_tokens": 671,
+          "prompt_tokens_details": {
+            "cached_tokens": 4246
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 656
+          },
+          "time_to_first_token": 0.57,
+          "total_time": 11.38,
+          "prompt_eval_duration": 0.57,
+          "generation_duration": 10.81,
+          "prompt_tokens_per_second": 137.38,
+          "generation_tokens_per_second": 62.07
+        },
+        "calls": [
+          {
+            "name": "chrono_commit",
+            "arguments": "{}"
+          }
+        ]
+      }
+    ],
+    "answer": "",
+    "grade": {
+      "correct": false,
+      "error": "invalid JSON",
+      "answer": ""
+    }
+  },
+  {
+    "seed": 43,
+    "name": "A-R",
+    "rendered": {
+      "count": 1913,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 9092,
+    "steps": [
+      {
+        "elapsedMs": 2057,
+        "usage": {
+          "prompt_tokens": 1913,
+          "completion_tokens": 134,
+          "total_tokens": 2047,
+          "input_tokens": 1913,
+          "output_tokens": 134,
+          "prompt_tokens_details": {
+            "cached_tokens": 1909
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 82
+          },
+          "time_to_first_token": 0.16,
+          "total_time": 2.05,
+          "prompt_eval_duration": 0.16,
+          "generation_duration": 1.89,
+          "prompt_tokens_per_second": 25.43,
+          "generation_tokens_per_second": 70.82
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt for the new task: find the active job's id, rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 967,
+        "usage": {
+          "prompt_tokens": 2072,
+          "completion_tokens": 49,
+          "total_tokens": 2121,
+          "input_tokens": 2072,
+          "output_tokens": 49,
+          "prompt_tokens_details": {
+            "cached_tokens": 2068
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "time_to_first_token": 0.12,
+          "total_time": 0.9,
+          "prompt_eval_duration": 0.12,
+          "generation_duration": 0.79,
+          "prompt_tokens_per_second": 34.07,
+          "generation_tokens_per_second": 62.22
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 6068,
+        "usage": {
+          "prompt_tokens": 2907,
+          "completion_tokens": 291,
+          "total_tokens": 3198,
+          "input_tokens": 2907,
+          "output_tokens": 291,
+          "prompt_tokens_details": {
+            "cached_tokens": 2068
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 248
+          },
+          "time_to_first_token": 2.02,
+          "total_time": 6.04,
+          "prompt_eval_duration": 2.02,
+          "generation_duration": 4.02,
+          "prompt_tokens_per_second": 414.35,
+          "generation_tokens_per_second": 72.47
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7043\", \"rate\": 32, \"multiplier\": 43, \"delay\": 1376, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7043",
+        "rate": 32,
+        "multiplier": 43,
+        "delay": 1376,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "name": "A-C",
+    "rendered": {
+      "count": 1958,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10057,
+    "steps": [
+      {
+        "elapsedMs": 3303,
+        "usage": {
+          "prompt_tokens": 1958,
+          "completion_tokens": 134,
+          "total_tokens": 2092,
+          "input_tokens": 1958,
+          "output_tokens": 134,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 82
+          },
+          "time_to_first_token": 1.32,
+          "total_time": 3.28,
+          "prompt_eval_duration": 1.32,
+          "generation_duration": 1.96,
+          "prompt_tokens_per_second": 460.2,
+          "generation_tokens_per_second": 68.41
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt for the new task: find the active job's id, rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 855,
+        "usage": {
+          "prompt_tokens": 2117,
+          "completion_tokens": 49,
+          "total_tokens": 2166,
+          "input_tokens": 2117,
+          "output_tokens": 49,
+          "prompt_tokens_details": {
+            "cached_tokens": 2113
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "time_to_first_token": 0.13,
+          "total_time": 0.8,
+          "prompt_eval_duration": 0.13,
+          "generation_duration": 0.67,
+          "prompt_tokens_per_second": 32,
+          "generation_tokens_per_second": 72.62
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 5899,
+        "usage": {
+          "prompt_tokens": 2952,
+          "completion_tokens": 266,
+          "total_tokens": 3218,
+          "input_tokens": 2952,
+          "output_tokens": 266,
+          "prompt_tokens_details": {
+            "cached_tokens": 2113
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 223
+          },
+          "time_to_first_token": 1.94,
+          "total_time": 5.88,
+          "prompt_eval_duration": 1.94,
+          "generation_duration": 3.94,
+          "prompt_tokens_per_second": 432.73,
+          "generation_tokens_per_second": 67.44
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7043\", \"rate\": 32, \"multiplier\": 43, \"delay\": 1376, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7043",
+        "rate": 32,
+        "multiplier": 43,
+        "delay": 1376,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "name": "A-N",
+    "rendered": {
+      "count": 1839,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10963,
+    "steps": [
+      {
+        "elapsedMs": 1739,
+        "usage": {
+          "prompt_tokens": 1839,
+          "completion_tokens": 113,
+          "total_tokens": 1952,
+          "input_tokens": 1839,
+          "output_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 1835
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 65
+          },
+          "time_to_first_token": 0.18,
+          "total_time": 1.68,
+          "prompt_eval_duration": 0.18,
+          "generation_duration": 1.5,
+          "prompt_tokens_per_second": 21.73,
+          "generation_tokens_per_second": 75.38
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt to find the active job's id, rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1484,
+        "usage": {
+          "prompt_tokens": 1977,
+          "completion_tokens": 87,
+          "total_tokens": 2064,
+          "input_tokens": 1977,
+          "output_tokens": 87,
+          "prompt_tokens_details": {
+            "cached_tokens": 1973
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 19
+          },
+          "time_to_first_token": 0.11,
+          "total_time": 1.41,
+          "prompt_eval_duration": 0.11,
+          "generation_duration": 1.3,
+          "prompt_tokens_per_second": 36.08,
+          "generation_tokens_per_second": 66.84
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 7740,
+        "usage": {
+          "prompt_tokens": 2850,
+          "completion_tokens": 367,
+          "total_tokens": 3217,
+          "input_tokens": 2850,
+          "output_tokens": 367,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 324
+          },
+          "time_to_first_token": 1.92,
+          "total_time": 7.72,
+          "prompt_eval_duration": 1.92,
+          "generation_duration": 5.8,
+          "prompt_tokens_per_second": 417.09,
+          "generation_tokens_per_second": 63.26
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7043\", \"rate\": 32, \"multiplier\": 43, \"delay\": 1376, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7043",
+        "rate": 32,
+        "multiplier": 43,
+        "delay": 1376,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "name": "A-F",
+    "rendered": {
+      "count": 2697,
+      "reasoningFieldPresent": true,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 10749,
+    "steps": [
+      {
+        "elapsedMs": 4207,
+        "usage": {
+          "prompt_tokens": 2697,
+          "completion_tokens": 170,
+          "total_tokens": 2867,
+          "input_tokens": 2697,
+          "output_tokens": 170,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 119
+          },
+          "time_to_first_token": 1.69,
+          "total_time": 4.19,
+          "prompt_eval_duration": 1.69,
+          "generation_duration": 2.5,
+          "prompt_tokens_per_second": 383.62,
+          "generation_tokens_per_second": 67.93
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt for the new task: find the active job, its rate, multiplier, and calculate delay.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1583,
+        "usage": {
+          "prompt_tokens": 2892,
+          "completion_tokens": 65,
+          "total_tokens": 2957,
+          "input_tokens": 2892,
+          "output_tokens": 65,
+          "prompt_tokens_details": {
+            "cached_tokens": 2693
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 16
+          },
+          "time_to_first_token": 0.81,
+          "total_time": 1.53,
+          "prompt_eval_duration": 0.81,
+          "generation_duration": 0.72,
+          "prompt_tokens_per_second": 246.85,
+          "generation_tokens_per_second": 90.06
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 4959,
+        "usage": {
+          "prompt_tokens": 3743,
+          "completion_tokens": 193,
+          "total_tokens": 3936,
+          "input_tokens": 3743,
+          "output_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 2888
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 150
+          },
+          "time_to_first_token": 1.94,
+          "total_time": 4.94,
+          "prompt_eval_duration": 1.94,
+          "generation_duration": 3,
+          "prompt_tokens_per_second": 441.33,
+          "generation_tokens_per_second": 64.28
+        },
+        "calls": []
+      }
+    ],
+    "answer": "{\"id\": \"JOB-7043\", \"rate\": 32, \"multiplier\": 43, \"delay\": 1376, \"line\": 13}",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7043",
+        "rate": 32,
+        "multiplier": 43,
+        "delay": 1376,
+        "line": 13
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "name": "A-0",
+    "rendered": {
+      "count": 1407,
+      "reasoningFieldPresent": false,
+      "reasoningRendered": null
+    },
+    "elapsedMs": 47939,
+    "steps": [
+      {
+        "elapsedMs": 2058,
+        "usage": {
+          "prompt_tokens": 1407,
+          "completion_tokens": 131,
+          "total_tokens": 1538,
+          "input_tokens": 1407,
+          "output_tokens": 131,
+          "prompt_tokens_details": {
+            "cached_tokens": 1349
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 78
+          },
+          "time_to_first_token": 0.39,
+          "total_time": 2.01,
+          "prompt_eval_duration": 0.39,
+          "generation_duration": 1.62,
+          "prompt_tokens_per_second": 148.53,
+          "generation_tokens_per_second": 80.75
+        },
+        "calls": [
+          {
+            "name": "chrono_checkpoint",
+            "arguments": "{\"purpose\": \"Inspect audit.txt and rules.txt to extract job parameters (id, rate, multiplier, delay) and locate the active job line number.\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 1573,
+        "usage": {
+          "prompt_tokens": 1563,
+          "completion_tokens": 78,
+          "total_tokens": 1641,
+          "input_tokens": 1563,
+          "output_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 1403
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 10
+          },
+          "time_to_first_token": 0.57,
+          "total_time": 1.52,
+          "prompt_eval_duration": 0.57,
+          "generation_duration": 0.95,
+          "prompt_tokens_per_second": 279.96,
+          "generation_tokens_per_second": 82.28
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/audit.txt\"}"
+          },
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/rules.txt\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 13672,
+        "usage": {
+          "prompt_tokens": 2427,
+          "completion_tokens": 705,
+          "total_tokens": 3132,
+          "input_tokens": 2427,
+          "output_tokens": 705,
+          "prompt_tokens_details": {
+            "cached_tokens": 1559
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 673
+          },
+          "time_to_first_token": 2.27,
+          "total_time": 13.64,
+          "prompt_eval_duration": 2.27,
+          "generation_duration": 11.38,
+          "prompt_tokens_per_second": 382.83,
+          "generation_tokens_per_second": 61.97
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 2811,
+        "usage": {
+          "prompt_tokens": 3148,
+          "completion_tokens": 63,
+          "total_tokens": 3211,
+          "input_tokens": 3148,
+          "output_tokens": 63,
+          "prompt_tokens_details": {
+            "cached_tokens": 2423
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 30
+          },
+          "time_to_first_token": 1.77,
+          "total_time": 2.79,
+          "prompt_eval_duration": 1.77,
+          "generation_duration": 1.02,
+          "prompt_tokens_per_second": 409.23,
+          "generation_tokens_per_second": 61.57
+        },
+        "calls": [
+          {
+            "name": "read",
+            "arguments": "{\"path\": \"/tmp/chrono-kATLDq/fixture/\"}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 24444,
+        "usage": {
+          "prompt_tokens": 3227,
+          "completion_tokens": 1469,
+          "total_tokens": 4696,
+          "input_tokens": 3227,
+          "output_tokens": 1469,
+          "prompt_tokens_details": {
+            "cached_tokens": 3144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1454
+          },
+          "time_to_first_token": 0.54,
+          "total_time": 24.43,
+          "prompt_eval_duration": 0.54,
+          "generation_duration": 23.89,
+          "prompt_tokens_per_second": 154,
+          "generation_tokens_per_second": 61.49
+        },
+        "calls": [
+          {
+            "name": "chrono_commit",
+            "arguments": "{}"
+          }
+        ]
+      },
+      {
+        "elapsedMs": 3381,
+        "usage": {
+          "prompt_tokens": 4715,
+          "completion_tokens": 116,
+          "total_tokens": 4831,
+          "input_tokens": 4715,
+          "output_tokens": 116,
+          "prompt_tokens_details": {
+            "cached_tokens": 4096
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 56
+          },
+          "time_to_first_token": 1.65,
+          "total_time": 3.36,
+          "prompt_eval_duration": 1.65,
+          "generation_duration": 1.71,
+          "prompt_tokens_per_second": 374.69,
+          "generation_tokens_per_second": 67.77
+        },
+        "calls": []
+      }
+    ],
+    "answer": "```json\n{\n  \"id\": \"JOB-7043\",\n  \"rate\": 32,\n  \"multiplier\": 43,\n  \"delay\": 1376,\n  \"line\": 13\n}\n```",
+    "grade": {
+      "correct": true,
+      "fields": {
+        "id": true,
+        "rate": true,
+        "multiplier": true,
+        "delay": true,
+        "line": true
+      },
+      "answer": {
+        "id": "JOB-7043",
+        "rate": 32,
+        "multiplier": 43,
+        "delay": 1376,
+        "line": 13
+      }
+    }
+  }
+]

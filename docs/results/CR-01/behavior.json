@@ -1,0 +1,42 @@
+[
+  {
+    "name": "20261216T193201Z-B96",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T194057Z-B64",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T195032Z-B48",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T200200Z-R96",
+    "early_rewind_attempts": 3,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  }
+]

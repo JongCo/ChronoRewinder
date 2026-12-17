@@ -1,0 +1,16 @@
+{
+  "name": "fix-Rauto",
+  "kind": "fix",
+  "seed": 71,
+  "output": "docs/results/CR-09/fix-Rauto",
+  "requestTimeoutMs": 600000,
+  "turnTimeoutMs": 720000,
+  "plugin": true,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": true,
+  "requireRead": true,
+  "context": 96000,
+  "realWorld": true,
+  "guardRepeat": true,
+  "delivery": "note"
+}

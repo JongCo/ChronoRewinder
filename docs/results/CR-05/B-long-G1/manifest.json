@@ -1,0 +1,362 @@
+{
+  "spec": {
+    "name": "B-long-G1",
+    "kind": "long",
+    "seed": 32,
+    "output": "docs/results/CR-05/B-long-G1",
+    "requestTimeoutMs": 360000,
+    "turnTimeoutMs": 420000,
+    "plugin": true,
+    "force": true,
+    "pluginRoot": ".lab/variants/judgment",
+    "systemReview": true,
+    "requireRead": true
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 2530,
+      "usage": {
+        "prompt_tokens": 1654,
+        "completion_tokens": 137,
+        "total_tokens": 1791,
+        "input_tokens": 1654,
+        "output_tokens": 137,
+        "prompt_tokens_details": {
+          "cached_tokens": 1229
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "time_to_first_token": 0.96,
+        "time_to_first_visible_token": 0.96,
+        "total_time": 2.51,
+        "prompt_eval_duration": 0.96,
+        "generation_duration": 1.55,
+        "prompt_tokens_per_second": 443.05,
+        "generation_tokens_per_second": 88.55
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "chrono_checkpoint",
+          "arguments": "{\"purpose\": \"Investigate audit.txt and rules.txt to find active job, its rate, and multiplier before computing delay.\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 1497,
+      "usage": {
+        "prompt_tokens": 1858,
+        "completion_tokens": 89,
+        "total_tokens": 1947,
+        "input_tokens": 1858,
+        "output_tokens": 89,
+        "prompt_tokens_details": {
+          "cached_tokens": 1650
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 19
+        },
+        "time_to_first_token": 0.61,
+        "time_to_first_visible_token": 0.61,
+        "total_time": 1.49,
+        "prompt_eval_duration": 0.61,
+        "generation_duration": 0.87,
+        "prompt_tokens_per_second": 339.14,
+        "generation_tokens_per_second": 102.08
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-wL3TOt/fixture/audit.txt\"}"
+        },
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-wL3TOt/fixture/rules.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "elapsedMs": 26699,
+      "usage": {
+        "prompt_tokens": 11658,
+        "completion_tokens": 538,
+        "total_tokens": 12196,
+        "input_tokens": 11658,
+        "output_tokens": 538,
+        "prompt_tokens_details": {
+          "cached_tokens": 1854
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 523
+        },
+        "time_to_first_token": 17.85,
+        "time_to_first_visible_token": 17.85,
+        "total_time": 26.68,
+        "prompt_eval_duration": 17.85,
+        "generation_duration": 8.84,
+        "prompt_tokens_per_second": 549.36,
+        "generation_tokens_per_second": 60.88
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "chrono_commit",
+          "arguments": "{}"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "elapsedMs": 3485,
+      "usage": {
+        "prompt_tokens": 12215,
+        "completion_tokens": 96,
+        "total_tokens": 12311,
+        "input_tokens": 12215,
+        "output_tokens": 96,
+        "prompt_tokens_details": {
+          "cached_tokens": 11654
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 75
+        },
+        "time_to_first_token": 1.88,
+        "time_to_first_visible_token": 1.88,
+        "total_time": 3.47,
+        "prompt_eval_duration": 1.88,
+        "generation_duration": 1.59,
+        "prompt_tokens_per_second": 297.71,
+        "generation_tokens_per_second": 60.52
+      },
+      "finish": "stop",
+      "calls": []
+    }
+  ],
+  "turns": [
+    {
+      "prompt": "First call chrono_checkpoint alone. After investigating, choose chrono_rewind or chrono_commit before completing the task. Find the active job in audit.txt and its rate. Apply the multiplier from rules.txt. Return only JSON with id and delay in milliseconds.",
+      "answer": "{\"id\": \"JOB-7032\", \"delay\": 1972}",
+      "grade": {
+        "correct": true,
+        "fields": {
+          "id": true,
+          "delay": true
+        },
+        "answer": {
+          "id": "JOB-7032",
+          "delay": 1972
+        }
+      },
+      "elapsedMs": 36525
+    }
+  ],
+  "start": 1797460691418,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1068,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 21294661,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "rows": [
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": false,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.4214710000001105,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 258,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6537,
+        "estimatedTokens": 1635
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 258,
+          "assistant": 0,
+          "reasoning": 0,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 0,
+          "other": 0
+        },
+        "total": 6537,
+        "estimatedTokens": 1635
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": false,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "approved": false,
+      "awaitingRead": true,
+      "remaining": 6,
+      "projectionMs": 1.2495570000000953,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 258,
+          "assistant": 0,
+          "reasoning": 403,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 289,
+          "other": 0
+        },
+        "total": 7229,
+        "estimatedTokens": 1808
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 258,
+          "assistant": 0,
+          "reasoning": 403,
+          "call": 0,
+          "result": 0,
+          "future": 0,
+          "control": 289,
+          "other": 0
+        },
+        "total": 7229,
+        "estimatedTokens": 1808
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": false,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": true,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.71110200000021,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 258,
+          "assistant": 0,
+          "reasoning": 488,
+          "call": 112,
+          "result": 20289,
+          "future": 0,
+          "control": 289,
+          "other": 0
+        },
+        "total": 27715,
+        "estimatedTokens": 6929
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 258,
+          "assistant": 0,
+          "reasoning": 488,
+          "call": 112,
+          "result": 20289,
+          "future": 0,
+          "control": 289,
+          "other": 0
+        },
+        "total": 27715,
+        "estimatedTokens": 6929
+      }
+    },
+    {
+      "kind": "context",
+      "delivery": "note",
+      "guardRepeat": false,
+      "rewinds": 0,
+      "streak": 0,
+      "blocked": 0,
+      "strikes": 0,
+      "active": false,
+      "approved": false,
+      "awaitingRead": false,
+      "remaining": 6,
+      "projectionMs": 0.20896700000594137,
+      "before": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 258,
+          "assistant": 0,
+          "reasoning": 2508,
+          "call": 112,
+          "result": 20289,
+          "future": 0,
+          "control": 345,
+          "other": 0
+        },
+        "total": 29791,
+        "estimatedTokens": 7448
+      },
+      "after": {
+        "bytes": {
+          "system": 3201,
+          "definitions": 3078,
+          "user": 258,
+          "assistant": 0,
+          "reasoning": 2508,
+          "call": 112,
+          "result": 20289,
+          "future": 0,
+          "control": 345,
+          "other": 0
+        },
+        "total": 29791,
+        "estimatedTokens": 7448
+      }
+    }
+  ],
+  "status": "COMPLETED",
+  "end": 1797460727979
+}

@@ -1,0 +1,13 @@
+{
+  "name": "corrected-feature-N",
+  "kind": "feature",
+  "seed": 34,
+  "output": "docs/results/CR-05/corrected-feature-N",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": false,
+  "force": false,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": false,
+  "requireRead": true
+}

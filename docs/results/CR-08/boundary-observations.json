@@ -1,0 +1,1014 @@
+{
+  "boundary-C1": [
+    {
+      "request": 0,
+      "summary": false,
+      "input": 1384,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 1,
+      "summary": false,
+      "input": 1544,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 2,
+      "summary": false,
+      "input": 13796,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 3,
+      "summary": false,
+      "input": 26396,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 4,
+      "summary": false,
+      "input": 1644,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 5,
+      "summary": false,
+      "input": 14160,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 6,
+      "summary": false,
+      "input": 14556,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 7,
+      "summary": false,
+      "input": 14882,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 8,
+      "summary": false,
+      "input": 15104,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 9,
+      "summary": false,
+      "input": 15246,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    }
+  ],
+  "boundary-C3": [
+    {
+      "request": 0,
+      "summary": false,
+      "input": 1380,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 1,
+      "summary": false,
+      "input": 1530,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 2,
+      "summary": false,
+      "input": 13809,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 3,
+      "summary": false,
+      "input": 26276,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 4,
+      "summary": false,
+      "input": 1648,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 5,
+      "summary": false,
+      "input": 26482,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 6,
+      "summary": false,
+      "input": 28103,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 7,
+      "summary": false,
+      "input": 28709,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 8,
+      "summary": false,
+      "input": 29114,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    }
+  ],
+  "boundary-C4": [
+    {
+      "request": 0,
+      "summary": false,
+      "input": 1387,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 1,
+      "summary": false,
+      "input": 1562,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 2,
+      "summary": false,
+      "input": 13828,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 3,
+      "summary": false,
+      "input": 26473,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 4,
+      "summary": false,
+      "input": 1671,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 5,
+      "summary": false,
+      "input": 14209,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 6,
+      "summary": false,
+      "input": 26923,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 7,
+      "summary": true,
+      "input": 3093,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 8,
+      "summary": false,
+      "input": 2123,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 9,
+      "summary": false,
+      "input": 3741,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 10,
+      "summary": false,
+      "input": 3971,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 11,
+      "summary": false,
+      "input": 3843,
+      "noteHeaders": 2,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 12,
+      "summary": false,
+      "input": 4571,
+      "noteHeaders": 2,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 13,
+      "summary": false,
+      "input": 4837,
+      "noteHeaders": 2,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 14,
+      "summary": false,
+      "input": 5068,
+      "noteHeaders": 2,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 15,
+      "summary": false,
+      "input": 5343,
+      "noteHeaders": 2,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 16,
+      "summary": false,
+      "input": 5508,
+      "noteHeaders": 2,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 17,
+      "summary": false,
+      "input": 5698,
+      "noteHeaders": 2,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind",
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 18,
+      "summary": false,
+      "input": 5882,
+      "noteHeaders": 2,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind",
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 19,
+      "summary": false,
+      "input": 5800,
+      "noteHeaders": 3,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind",
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 20,
+      "summary": false,
+      "input": 6478,
+      "noteHeaders": 3,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind",
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 21,
+      "summary": false,
+      "input": 6745,
+      "noteHeaders": 3,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind",
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 22,
+      "summary": false,
+      "input": 6976,
+      "noteHeaders": 3,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind",
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 23,
+      "summary": false,
+      "input": 7251,
+      "noteHeaders": 3,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind",
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    }
+  ],
+  "forced-C1": [
+    {
+      "request": 0,
+      "summary": false,
+      "input": 1396,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 1,
+      "summary": false,
+      "input": 1570,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 2,
+      "summary": false,
+      "input": 4325,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 3,
+      "summary": false,
+      "input": 1676,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 4,
+      "summary": false,
+      "input": 4734,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 5,
+      "summary": false,
+      "input": 4990,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 6,
+      "summary": false,
+      "input": 5335,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 7,
+      "summary": false,
+      "input": 17766,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 8,
+      "summary": true,
+      "input": 5301,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 9,
+      "summary": false,
+      "input": 2779,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 10,
+      "summary": false,
+      "input": 3807,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    }
+  ],
+  "forced-C3": [
+    {
+      "request": 0,
+      "summary": false,
+      "input": 1385,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 1,
+      "summary": false,
+      "input": 1544,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 2,
+      "summary": false,
+      "input": 13811,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 3,
+      "summary": false,
+      "input": 1627,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 4,
+      "summary": false,
+      "input": 14143,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 5,
+      "summary": false,
+      "input": 14696,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 6,
+      "summary": false,
+      "input": 15009,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 7,
+      "summary": true,
+      "input": 27513,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 8,
+      "summary": false,
+      "input": 2452,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    }
+  ],
+  "forced-C4": [
+    {
+      "request": 0,
+      "summary": false,
+      "input": 1394,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 1,
+      "summary": false,
+      "input": 1569,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 2,
+      "summary": false,
+      "input": 4324,
+      "noteHeaders": 0,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 3,
+      "summary": false,
+      "input": 1668,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 4,
+      "summary": false,
+      "input": 4699,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 5,
+      "summary": false,
+      "input": 4969,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 6,
+      "summary": false,
+      "input": 5305,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 7,
+      "summary": false,
+      "input": 17728,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 8,
+      "summary": true,
+      "input": 5271,
+      "noteHeaders": 1,
+      "recentContext": false,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 9,
+      "summary": false,
+      "input": 2737,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 10,
+      "summary": false,
+      "input": 16267,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": true,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 11,
+      "summary": true,
+      "input": 29633,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": true,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 12,
+      "summary": false,
+      "input": 2737,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 13,
+      "summary": false,
+      "input": 6255,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 14,
+      "summary": false,
+      "input": 6541,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 15,
+      "summary": false,
+      "input": 6738,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 16,
+      "summary": false,
+      "input": 9527,
+      "noteHeaders": 1,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 17,
+      "summary": false,
+      "input": 6837,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 18,
+      "summary": false,
+      "input": 9677,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint"
+      ]
+    },
+    {
+      "request": 19,
+      "summary": false,
+      "input": 9905,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 20,
+      "summary": false,
+      "input": 10097,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 21,
+      "summary": false,
+      "input": 22758,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 22,
+      "summary": true,
+      "input": 10181,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": [
+        "chrono_checkpoint",
+        "chrono_rewind"
+      ]
+    },
+    {
+      "request": 23,
+      "summary": false,
+      "input": 2914,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 24,
+      "summary": false,
+      "input": 16404,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": true,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 25,
+      "summary": true,
+      "input": 29748,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": true,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 26,
+      "summary": false,
+      "input": 2897,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    },
+    {
+      "request": 27,
+      "summary": false,
+      "input": 6318,
+      "noteHeaders": 2,
+      "recentContext": true,
+      "archiveMarkerPresent": false,
+      "visibleControlCalls": []
+    }
+  ]
+}

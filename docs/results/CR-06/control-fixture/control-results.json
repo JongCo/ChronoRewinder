@@ -1,0 +1,320 @@
+{
+  "C0_same": {
+    "cuts": 1,
+    "trace": [
+      {
+        "i": 0,
+        "accepted": true,
+        "receipt": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 1,
+        "strikes": 0
+      },
+      {
+        "i": 1,
+        "accepted": false,
+        "receipt": "[chrono:m6] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 1,
+        "strikes": 1
+      },
+      {
+        "i": 2,
+        "accepted": false,
+        "receipt": "[chrono:m9] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 1,
+        "strikes": 2
+      },
+      {
+        "i": 3,
+        "checkpoint": "Chrono refused: turn safety limit reached. Timeline kept. Continue normally."
+      },
+      {
+        "i": 4,
+        "checkpoint": "Chrono refused: turn safety limit reached. Timeline kept. Continue normally."
+      },
+      {
+        "i": 5,
+        "checkpoint": "Chrono refused: turn safety limit reached. Timeline kept. Continue normally."
+      },
+      {
+        "i": 6,
+        "checkpoint": "Chrono refused: turn safety limit reached. Timeline kept. Continue normally."
+      },
+      {
+        "i": 7,
+        "checkpoint": "Chrono refused: turn safety limit reached. Timeline kept. Continue normally."
+      }
+    ]
+  },
+  "C1_same": {
+    "cuts": 6,
+    "trace": [
+      {
+        "i": 0,
+        "accepted": true,
+        "receipt": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 1,
+        "strikes": 0
+      },
+      {
+        "i": 1,
+        "accepted": true,
+        "receipt": "[chrono:m6] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 2,
+        "strikes": 0
+      },
+      {
+        "i": 2,
+        "accepted": true,
+        "receipt": "[chrono:m9] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 3,
+        "strikes": 0
+      },
+      {
+        "i": 3,
+        "accepted": true,
+        "receipt": "[chrono:m12] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 4,
+        "strikes": 0
+      },
+      {
+        "i": 4,
+        "accepted": true,
+        "receipt": "[chrono:m15] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 5,
+        "strikes": 0
+      },
+      {
+        "i": 5,
+        "accepted": true,
+        "receipt": "[chrono:m18] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 6,
+        "strikes": 0
+      },
+      {
+        "i": 6,
+        "checkpoint": "Chrono refused: session rewind budget exhausted. Timeline kept. Continue normally."
+      },
+      {
+        "i": 7,
+        "checkpoint": "Chrono refused: session rewind budget exhausted. Timeline kept. Continue normally."
+      }
+    ]
+  },
+  "C0_normalized": {
+    "cuts": 1,
+    "trace": [
+      {
+        "i": 0,
+        "accepted": true,
+        "receipt": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 1,
+        "strikes": 0
+      },
+      {
+        "i": 1,
+        "accepted": false,
+        "receipt": "Chrono refused: repeated knowledge. Timeline kept. Continue normally.",
+        "cuts": 1,
+        "strikes": 1
+      },
+      {
+        "i": 2,
+        "accepted": false,
+        "receipt": "Chrono refused: repeated knowledge. Timeline kept. Continue normally.",
+        "cuts": 1,
+        "strikes": 2
+      },
+      {
+        "i": 3,
+        "checkpoint": "Chrono refused: turn safety limit reached. Timeline kept. Continue normally."
+      },
+      {
+        "i": 4,
+        "checkpoint": "Chrono refused: turn safety limit reached. Timeline kept. Continue normally."
+      },
+      {
+        "i": 5,
+        "checkpoint": "Chrono refused: turn safety limit reached. Timeline kept. Continue normally."
+      },
+      {
+        "i": 6,
+        "checkpoint": "Chrono refused: turn safety limit reached. Timeline kept. Continue normally."
+      },
+      {
+        "i": 7,
+        "checkpoint": "Chrono refused: turn safety limit reached. Timeline kept. Continue normally."
+      }
+    ]
+  },
+  "C0_new_evidence": {
+    "cuts": 6,
+    "trace": [
+      {
+        "i": 0,
+        "accepted": true,
+        "receipt": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 1,
+        "strikes": 0
+      },
+      {
+        "i": 1,
+        "accepted": true,
+        "receipt": "[chrono:m6] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 2,
+        "strikes": 0
+      },
+      {
+        "i": 2,
+        "accepted": true,
+        "receipt": "[chrono:m9] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 3,
+        "strikes": 0
+      },
+      {
+        "i": 3,
+        "accepted": true,
+        "receipt": "[chrono:m12] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 4,
+        "strikes": 0
+      },
+      {
+        "i": 4,
+        "accepted": true,
+        "receipt": "[chrono:m15] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 5,
+        "strikes": 0
+      },
+      {
+        "i": 5,
+        "accepted": true,
+        "receipt": "[chrono:m18] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 6,
+        "strikes": 0
+      },
+      {
+        "i": 6,
+        "checkpoint": "Chrono refused: session rewind budget exhausted. Timeline kept. Continue normally."
+      },
+      {
+        "i": 7,
+        "checkpoint": "Chrono refused: session rewind budget exhausted. Timeline kept. Continue normally."
+      }
+    ]
+  },
+  "C0_budget6": {
+    "cuts": 6,
+    "trace": [
+      {
+        "i": 0,
+        "accepted": true,
+        "receipt": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 1,
+        "strikes": 0
+      },
+      {
+        "i": 1,
+        "accepted": true,
+        "receipt": "[chrono:m6] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 2,
+        "strikes": 0
+      },
+      {
+        "i": 2,
+        "accepted": true,
+        "receipt": "[chrono:m9] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 3,
+        "strikes": 0
+      },
+      {
+        "i": 3,
+        "accepted": true,
+        "receipt": "[chrono:m12] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 4,
+        "strikes": 0
+      },
+      {
+        "i": 4,
+        "accepted": true,
+        "receipt": "[chrono:m15] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 5,
+        "strikes": 0
+      },
+      {
+        "i": 5,
+        "accepted": true,
+        "receipt": "[chrono:m18] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 6,
+        "strikes": 0
+      },
+      {
+        "i": 6,
+        "checkpoint": "Chrono refused: session rewind budget exhausted. Timeline kept. Continue normally."
+      },
+      {
+        "i": 7,
+        "checkpoint": "Chrono refused: session rewind budget exhausted. Timeline kept. Continue normally."
+      }
+    ]
+  },
+  "C2_budget12": {
+    "cuts": 8,
+    "trace": [
+      {
+        "i": 0,
+        "accepted": true,
+        "receipt": "[chrono:m3] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 1,
+        "strikes": 0
+      },
+      {
+        "i": 1,
+        "accepted": true,
+        "receipt": "[chrono:m6] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 2,
+        "strikes": 0
+      },
+      {
+        "i": 2,
+        "accepted": true,
+        "receipt": "[chrono:m9] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 3,
+        "strikes": 0
+      },
+      {
+        "i": 3,
+        "accepted": true,
+        "receipt": "[chrono:m12] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 4,
+        "strikes": 0
+      },
+      {
+        "i": 4,
+        "accepted": true,
+        "receipt": "[chrono:m15] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 5,
+        "strikes": 0
+      },
+      {
+        "i": 5,
+        "accepted": true,
+        "receipt": "[chrono:m18] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 6,
+        "strikes": 0
+      },
+      {
+        "i": 6,
+        "accepted": true,
+        "receipt": "[chrono:m21] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 7,
+        "strikes": 0
+      },
+      {
+        "i": 7,
+        "accepted": true,
+        "receipt": "[chrono:m24] Rewind requested. If this result remains visible, history was kept. Do not retry.",
+        "cuts": 8,
+        "strikes": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "spec": {
+    "name": "stable-baseline",
+    "kind": "ledger",
+    "seed": 60,
+    "output": "docs/results/CR-08/stable-baseline",
+    "requestTimeoutMs": 360000,
+    "turnTimeoutMs": 420000,
+    "plugin": false,
+    "pluginRoot": ".lab/variants/static",
+    "stableLedger": true,
+    "ledgerForce": false,
+    "delivery": "receipt",
+    "requireRead": true
+  },
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "effort": "xhigh",
+  "temperature": 0,
+  "steps": [
+    {
+      "index": 0,
+      "elapsedMs": 2221,
+      "usage": {
+        "prompt_tokens": 1104,
+        "completion_tokens": 44,
+        "total_tokens": 1148,
+        "input_tokens": 1104,
+        "output_tokens": 44,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "time_to_first_token": 1.62,
+        "time_to_first_visible_token": 1.62,
+        "total_time": 2.13,
+        "prompt_eval_duration": 1.62,
+        "generation_duration": 0.51,
+        "prompt_tokens_per_second": 682.29,
+        "generation_tokens_per_second": 86.12
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-vUGClO/fixture/current.txt\"}"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "elapsedMs": 29590,
+      "usage": {
+        "prompt_tokens": 13495,
+        "completion_tokens": 502,
+        "total_tokens": 13997,
+        "input_tokens": 13495,
+        "output_tokens": 502,
+        "prompt_tokens_details": {
+          "cached_tokens": 1100
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 454
+        },
+        "time_to_first_token": 21.91,
+        "time_to_first_visible_token": 21.91,
+        "total_time": 29.57,
+        "prompt_eval_duration": 21.91,
+        "generation_duration": 7.65,
+        "prompt_tokens_per_second": 565.62,
+        "generation_tokens_per_second": 65.59
+      },
+      "finish": "tool_calls",
+      "calls": [
+        {
+          "name": "read",
+          "arguments": "{\"path\": \"/tmp/chrono-vUGClO/fixture/current.txt\", \"offset\": 435}"
+        }
+      ]
+    }
+  ],
+  "turns": [],
+  "start": 1797469378228,
+  "before": {
+    "version": "0.8.6rc2",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 1503,
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "total_cached_tokens": 26866952,
+    "model_memory_used": 18964973952,
+    "model_memory_used_formatted": "17.66GB"
+  },
+  "status": "FAILED",
+  "error": "AbortError: This operation was aborted",
+  "end": 1797469440294
+}

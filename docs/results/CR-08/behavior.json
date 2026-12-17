@@ -1,0 +1,245 @@
+[
+  {
+    "name": "baseline",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": "AbortError: This operation was aborted"
+  },
+  {
+    "name": "boundary-C1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 1,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      false,
+      false,
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "boundary-C3",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 1,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      false,
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "boundary-C4",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 3,
+    "blocked": 2,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 3,
+    "turn_grades": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "forced-C1",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 1,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      false,
+      false,
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "forced-C3",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 1,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      false,
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "forced-C4",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 2,
+    "blocked": 2,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 2,
+    "turn_grades": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "note",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 1,
+    "turn_grades": [],
+    "error": "AbortError: This operation was aborted"
+  },
+  {
+    "name": "receipt",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 3,
+    "blocked": 0,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 3,
+    "turn_grades": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "recovered-baseline",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "recovered-note",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 3,
+    "blocked": 3,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 3,
+    "turn_grades": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "recovered-stable-baseline",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "error": null
+  },
+  {
+    "name": "stable-baseline",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": null,
+    "blocked": null,
+    "commits": 0,
+    "valid_open_commit": null,
+    "checkpoints": 0,
+    "turn_grades": [],
+    "error": "AbortError: This operation was aborted"
+  },
+  {
+    "name": "stable-receipt",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 3,
+    "blocked": 1,
+    "commits": 0,
+    "valid_open_commit": 0,
+    "checkpoints": 3,
+    "turn_grades": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "error": null
+  }
+]

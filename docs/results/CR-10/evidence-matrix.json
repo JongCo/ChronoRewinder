@@ -1,0 +1,877 @@
+[
+  {
+    "chapter": "CR-00",
+    "report": "docs/research/CR-00-report.md",
+    "runs": 0,
+    "summary": null,
+    "observations": [],
+    "decision": "기존 유지",
+    "reason": "서버 모델과 XHigh 계측을 확인했다. 모델 파일 리비전과 KV 메모리는 미확인이다."
+  },
+  {
+    "chapter": "CR-01",
+    "report": "docs/research/CR-01-report.md",
+    "runs": 4,
+    "summary": "docs/results/CR-01/summary.json",
+    "observations": [
+      {
+        "name": "20261216T193201Z-B96",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 534.726,
+        "requests": 20,
+        "summaries": 2
+      },
+      {
+        "name": "20261216T194057Z-B64",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 574.231,
+        "requests": 21,
+        "summaries": 3
+      },
+      {
+        "name": "20261216T195032Z-B48",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 686.737,
+        "requests": 28,
+        "summaries": 5
+      },
+      {
+        "name": "20261216T200200Z-R96",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 741.641,
+        "requests": 34,
+        "summaries": 1
+      }
+    ],
+    "decision": "채택",
+    "reason": "정답을 완료한 기존 기준군 중 가장 빠른 컨텍스트를 B-best로 고정했다."
+  },
+  {
+    "chapter": "CR-02",
+    "report": "docs/research/CR-02-report.md",
+    "runs": 3,
+    "summary": "docs/results/CR-02/summary.json",
+    "observations": [
+      {
+        "name": "20261216T203126Z-B-DYNAMIC",
+        "status": "COMPLETED",
+        "grade": "5/6",
+        "seconds": 704.181,
+        "requests": 40,
+        "summaries": 1
+      },
+      {
+        "name": "20261216T204311Z-B-STATIC",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 809.707,
+        "requests": 40,
+        "summaries": 2
+      },
+      {
+        "name": "seed",
+        "status": "COMPLETED",
+        "grade": "0/1",
+        "seconds": 45.959,
+        "requests": 8,
+        "summaries": 0
+      }
+    ],
+    "decision": "조건부 사용",
+    "reason": "고정 입력에서 도구 정의 변경에 따른 prefix 손실이 확인됐다. 실제 작업 총비용 이득은 불확실하다."
+  },
+  {
+    "chapter": "CR-03",
+    "report": "docs/research/CR-03-report.md",
+    "runs": 6,
+    "summary": "docs/results/CR-03/summary.json",
+    "observations": [
+      {
+        "name": "20261216T205937Z-C-R",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 664.337,
+        "requests": 35,
+        "summaries": 1
+      },
+      {
+        "name": "20261216T211043Z-C-N",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 434.707,
+        "requests": 30,
+        "summaries": 0
+      },
+      {
+        "name": "20261216T211758Z-C-F",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 405.282,
+        "requests": 42,
+        "summaries": 0
+      },
+      {
+        "name": "20261216T212445Z-C-E",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 429.528,
+        "requests": 42,
+        "summaries": 0
+      },
+      {
+        "name": "seed",
+        "status": "COMPLETED",
+        "grade": "0/1",
+        "seconds": 23.208,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "seed-candidate-24",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 27.888,
+        "requests": 5,
+        "summaries": 0
+      }
+    ],
+    "decision": "조건부 사용",
+    "reason": "정답과 시간의 사전 규칙으로 Note 또는 Receipt를 고정했다. 전달 역할과 문구가 함께 달라진다."
+  },
+  {
+    "chapter": "CR-04",
+    "report": "docs/research/CR-04-report.md",
+    "runs": 9,
+    "summary": "docs/results/CR-04/summary.json",
+    "observations": [
+      {
+        "name": "20261216T214906Z-E-R",
+        "status": "COMPLETED",
+        "grade": "3/6",
+        "seconds": 248.131,
+        "requests": 29,
+        "summaries": 0
+      },
+      {
+        "name": "20261216T215315Z-E-N",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 485.04,
+        "requests": 31,
+        "summaries": 0
+      },
+      {
+        "name": "20261216T220121Z-E-C",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 591.03,
+        "requests": 34,
+        "summaries": 1
+      },
+      {
+        "name": "20261216T221113Z-B-Permuted",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 783.461,
+        "requests": 32,
+        "summaries": 0
+      },
+      {
+        "name": "20261216T222418Z-B-Causal",
+        "status": "COMPLETED",
+        "grade": "2/6",
+        "seconds": 157.091,
+        "requests": 26,
+        "summaries": 0
+      },
+      {
+        "name": "20261216T222656Z-B-Fresh",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 490.724,
+        "requests": 39,
+        "summaries": 0
+      },
+      {
+        "name": "reject-seed",
+        "status": "COMPLETED",
+        "grade": "0/1",
+        "seconds": 46.201,
+        "requests": 6,
+        "summaries": 0
+      },
+      {
+        "name": "seed",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 26.449,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "seed2",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 26.812,
+        "requests": 5,
+        "summaries": 0
+      }
+    ],
+    "decision": "제외",
+    "reason": "인과 기록을 추가한 고정 이력에서 일관된 이득을 확인하지 못했다."
+  },
+  {
+    "chapter": "CR-05",
+    "report": "docs/research/CR-05-report.md",
+    "runs": 29,
+    "summary": "docs/results/CR-05/summary.json",
+    "observations": [
+      {
+        "name": "20261216T225349Z-N",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 711.646,
+        "requests": 21,
+        "summaries": 2
+      },
+      {
+        "name": "20261216T230542Z-A0",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 705.772,
+        "requests": 21,
+        "summaries": 2
+      },
+      {
+        "name": "20261216T231729Z-A1",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 651.669,
+        "requests": 21,
+        "summaries": 2
+      },
+      {
+        "name": "20261216T232822Z-G1",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 1157.972,
+        "requests": 41,
+        "summaries": 1
+      },
+      {
+        "name": "A-long-G0",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 46.981,
+        "requests": 4,
+        "summaries": 0
+      },
+      {
+        "name": "A-long-G1",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 92.307,
+        "requests": 7,
+        "summaries": 0
+      },
+      {
+        "name": "A-source-G0",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 47.876,
+        "requests": 4,
+        "summaries": 0
+      },
+      {
+        "name": "A-source-G1",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 45.432,
+        "requests": 8,
+        "summaries": 0
+      },
+      {
+        "name": "B-extract-A0",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 10.162,
+        "requests": 3,
+        "summaries": 0
+      },
+      {
+        "name": "B-extract-A1",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 10.054,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "B-extract-G1",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 14.885,
+        "requests": 4,
+        "summaries": 0
+      },
+      {
+        "name": "B-extract-N",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 7.677,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "B-feature-A0",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 420.179,
+        "requests": 19,
+        "summaries": 0
+      },
+      {
+        "name": "B-feature-A1",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 166.928,
+        "requests": 24,
+        "summaries": 0
+      },
+      {
+        "name": "B-feature-G1",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 40.969,
+        "requests": 9,
+        "summaries": 0
+      },
+      {
+        "name": "B-feature-N",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 17.882,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "B-long-A0",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 44.563,
+        "requests": 3,
+        "summaries": 0
+      },
+      {
+        "name": "B-long-A1",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 31.802,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "B-long-G1",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 36.561,
+        "requests": 4,
+        "summaries": 0
+      },
+      {
+        "name": "B-long-N",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 27.11,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "B-source-A0",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 8.953,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "B-source-A1",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 9.218,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "B-source-G1",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 25.419,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "B-source-N",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 13.751,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "corrected-feature-A0",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 18.169,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "corrected-feature-A1",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 16.871,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "corrected-feature-G1",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 26.628,
+        "requests": 8,
+        "summaries": 0
+      },
+      {
+        "name": "corrected-feature-N",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 16.625,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "retry-source-G1",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 61.569,
+        "requests": 6,
+        "summaries": 0
+      }
+    ],
+    "decision": "조건부 사용",
+    "reason": "짝지은 정확도와 비용의 사전 규칙으로 지침 사용 여부를 고정했다. 자율 사용 근거는 제한적이다."
+  },
+  {
+    "chapter": "CR-06",
+    "report": "docs/research/CR-06-report.md",
+    "runs": 8,
+    "summary": "docs/results/CR-06/summary.json",
+    "observations": [
+      {
+        "name": "A0",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 32.787,
+        "requests": 4,
+        "summaries": 0
+      },
+      {
+        "name": "A1",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 348.455,
+        "requests": 4,
+        "summaries": 0
+      },
+      {
+        "name": "B1",
+        "status": "COMPLETED",
+        "grade": "0/1",
+        "seconds": 23.411,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "B2",
+        "status": "COMPLETED",
+        "grade": "0/1",
+        "seconds": 36.274,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "D-long-0",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 44.329,
+        "requests": 4,
+        "summaries": 0
+      },
+      {
+        "name": "D-long-1",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 40.744,
+        "requests": 4,
+        "summaries": 0
+      },
+      {
+        "name": "D-source-0",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 350.517,
+        "requests": 9,
+        "summaries": 0
+      },
+      {
+        "name": "D-source-1",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 420.179,
+        "requests": 3,
+        "summaries": 0
+      }
+    ],
+    "decision": "조건부 사용",
+    "reason": "조회 검사와 중복 방어를 유지하는 탐색적 후보를 사용한다. 조회는 사실성 검사가 아니다."
+  },
+  {
+    "chapter": "CR-07",
+    "report": "docs/research/CR-07-report.md",
+    "runs": 12,
+    "summary": "docs/results/CR-07/summary.json",
+    "observations": [
+      {
+        "name": "20261217T001459Z-C0",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 600.774,
+        "requests": 21,
+        "summaries": 2
+      },
+      {
+        "name": "20261217T002501Z-C1",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 422.615,
+        "requests": 34,
+        "summaries": 0
+      },
+      {
+        "name": "20261217T003205Z-C2",
+        "status": "COMPLETED",
+        "grade": "3/6",
+        "seconds": 244.987,
+        "requests": 28,
+        "summaries": 0
+      },
+      {
+        "name": "20261217T003611Z-C3",
+        "status": "COMPLETED",
+        "grade": "6/6",
+        "seconds": 1092.151,
+        "requests": 37,
+        "summaries": 1
+      },
+      {
+        "name": "diagnostic-C0",
+        "status": "COMPLETED",
+        "grade": "0/1",
+        "seconds": 7.385,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "diagnostic-C1",
+        "status": "COMPLETED",
+        "grade": "0/1",
+        "seconds": 21.383,
+        "requests": 6,
+        "summaries": 0
+      },
+      {
+        "name": "diagnostic-C2",
+        "status": "COMPLETED",
+        "grade": "0/1",
+        "seconds": 19.414,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "diagnostic-C3",
+        "status": "COMPLETED",
+        "grade": "0/1",
+        "seconds": 18.424,
+        "requests": 7,
+        "summaries": 0
+      },
+      {
+        "name": "source-C0",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 11.995,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "source-C1",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 368.859,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "source-C2",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 31.03,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "source-C3",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 32.474,
+        "requests": 5,
+        "summaries": 0
+      }
+    ],
+    "decision": "제외",
+    "reason": "간결 지침의 오답과 구조 지침의 높은 생성 비용을 고려해 별도 메모 길이 지침은 추가하지 않는다."
+  },
+  {
+    "chapter": "CR-08",
+    "report": "docs/research/CR-08-report.md",
+    "runs": 14,
+    "summary": "docs/results/CR-08/summary.json",
+    "observations": [
+      {
+        "name": "baseline",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 84.59,
+        "requests": 3,
+        "summaries": 0
+      },
+      {
+        "name": "boundary-C1",
+        "status": "COMPLETED",
+        "grade": "1/3",
+        "seconds": 104.029,
+        "requests": 10,
+        "summaries": 0
+      },
+      {
+        "name": "boundary-C3",
+        "status": "COMPLETED",
+        "grade": "0/2",
+        "seconds": 156.518,
+        "requests": 9,
+        "summaries": 0
+      },
+      {
+        "name": "boundary-C4",
+        "status": "COMPLETED",
+        "grade": "0/4",
+        "seconds": 234.713,
+        "requests": 24,
+        "summaries": 0
+      },
+      {
+        "name": "forced-C1",
+        "status": "COMPLETED",
+        "grade": "1/3",
+        "seconds": 114.707,
+        "requests": 11,
+        "summaries": 0
+      },
+      {
+        "name": "forced-C3",
+        "status": "COMPLETED",
+        "grade": "0/2",
+        "seconds": 154.768,
+        "requests": 9,
+        "summaries": 0
+      },
+      {
+        "name": "forced-C4",
+        "status": "COMPLETED",
+        "grade": "0/4",
+        "seconds": 471.367,
+        "requests": 28,
+        "summaries": 0
+      },
+      {
+        "name": "note",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 60.631,
+        "requests": 3,
+        "summaries": 0
+      },
+      {
+        "name": "receipt",
+        "status": "COMPLETED",
+        "grade": "0/12",
+        "seconds": 143.749,
+        "requests": 27,
+        "summaries": 0
+      },
+      {
+        "name": "recovered-baseline",
+        "status": "COMPLETED",
+        "grade": "0/12",
+        "seconds": 885.106,
+        "requests": 30,
+        "summaries": 0
+      },
+      {
+        "name": "recovered-note",
+        "status": "COMPLETED",
+        "grade": "0/12",
+        "seconds": 259.311,
+        "requests": 35,
+        "summaries": 0
+      },
+      {
+        "name": "recovered-stable-baseline",
+        "status": "COMPLETED",
+        "grade": "12/12",
+        "seconds": 70.35,
+        "requests": 13,
+        "summaries": 0
+      },
+      {
+        "name": "stable-baseline",
+        "status": "FAILED",
+        "grade": "0/0",
+        "seconds": 62.066,
+        "requests": 2,
+        "summaries": 0
+      },
+      {
+        "name": "stable-receipt",
+        "status": "COMPLETED",
+        "grade": "11/12",
+        "seconds": 113.163,
+        "requests": 24,
+        "summaries": 0
+      }
+    ],
+    "decision": "판단 유보",
+    "reason": "장기 정정과 Compaction 경계의 실제 경로 및 훅 검사를 구분한다."
+  },
+  {
+    "chapter": "CR-09",
+    "report": "docs/research/CR-09-report.md",
+    "runs": 12,
+    "summary": "docs/results/CR-09/summary.json",
+    "observations": [
+      {
+        "name": "analysis-B96",
+        "status": "COMPLETED",
+        "grade": "0/1",
+        "seconds": 44.708,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "analysis-Bsmall",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 25.973,
+        "requests": 6,
+        "summaries": 0
+      },
+      {
+        "name": "analysis-Rauto",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 26.446,
+        "requests": 6,
+        "summaries": 0
+      },
+      {
+        "name": "feature-B96",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 16.035,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "feature-Bsmall",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 16.991,
+        "requests": 5,
+        "summaries": 0
+      },
+      {
+        "name": "feature-Rauto",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 19.382,
+        "requests": 6,
+        "summaries": 0
+      },
+      {
+        "name": "fix-B96",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 18.778,
+        "requests": 7,
+        "summaries": 0
+      },
+      {
+        "name": "fix-Bsmall",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 17.719,
+        "requests": 6,
+        "summaries": 0
+      },
+      {
+        "name": "fix-Rauto",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 18.919,
+        "requests": 6,
+        "summaries": 0
+      },
+      {
+        "name": "source-B96",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 35.135,
+        "requests": 9,
+        "summaries": 0
+      },
+      {
+        "name": "source-Bsmall",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 41.49,
+        "requests": 8,
+        "summaries": 0
+      },
+      {
+        "name": "source-Rauto",
+        "status": "COMPLETED",
+        "grade": "1/1",
+        "seconds": 44.886,
+        "requests": 15,
+        "summaries": 0
+      }
+    ],
+    "decision": "판단 유보",
+    "reason": "작업별 결과를 기록한다. 통합 후보를 사후에 조정하지 않고 새 과제로 확인한다."
+  }
+]

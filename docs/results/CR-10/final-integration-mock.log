@@ -1,0 +1,26 @@
+npm notice run chrono-rewinder@0.1.0 test:integration
+npm notice run node lab/mock.js
+[
+  [ 'context', false, 0, 0, 6493, 6493 ],
+  [ 'context', true, 0, 0, 6655, 6655 ],
+  [ 'context', true, 0, 0, 8126, 8126 ],
+  [ 'context', true, 0, 0, 9594, 9594 ],
+  [ 'context', false, 1, 0, 9857, 6946 ],
+  [ 'context', false, 1, 0, 9949, 7038 ]
+]
+rewind and restart passed
+[
+  [ 'context', false, 0, 0, 6493, 6493 ],
+  [ 'context', true, 0, 0, 6655, 6655 ],
+  [ 'context', true, 0, 0, 8126, 8126 ],
+  [ 'context', true, 0, 0, 9594, 9594 ],
+  [ 'compaction', false, 1, 0, 9857, 6946 ],
+  [ 'context', false, 1, 0, 6513, 6899 ]
+]
+compaction passed
+two rewinds, commit and unmodified tool history passed
+receipt and native recent text passed
+repeated read notice and explicit raw retry passed
+isolated migration and grading passed
+preflight rejected before note passed
+preflight approval then note passed

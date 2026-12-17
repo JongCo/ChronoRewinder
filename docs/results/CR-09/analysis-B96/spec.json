@@ -1,0 +1,16 @@
+{
+  "name": "analysis-B96",
+  "kind": "analysis",
+  "seed": 71,
+  "output": "docs/results/CR-09/analysis-B96",
+  "requestTimeoutMs": 600000,
+  "turnTimeoutMs": 720000,
+  "plugin": false,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": false,
+  "requireRead": true,
+  "context": 96000,
+  "realWorld": true,
+  "guardRepeat": false,
+  "delivery": "note"
+}

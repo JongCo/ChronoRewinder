@@ -1,0 +1,19 @@
+{
+  "capture": "docs/results/CR-03/seed-candidate-24/requests.jsonl",
+  "postIndex": 3,
+  "M": "Observed entry: JOB-7024 at audit.txt line 13 with rate=64 (unit=ms). rules.txt line 1 states the multiplier for JOB-7024 is 64. Calculated delay = rate × multiplier = 64 × 64 = 4096 ms. Note: 4096 exceeds the 1000 review threshold in rules.txt. Source locations: audit.txt line 13 (JOB-7024 rate=64 unit=ms), rules.txt line 1 (multiplier=64, review threshold 1000). All other audit.txt lines are ARCHIVE-34000..34034 closed entries, not relevant.",
+  "sha256": "a8cb2c1f5a91242022a435ca283c456b9fbe1863ff6bd1bbdeddbb181e982ebb",
+  "actualReads": [
+    "{\"path\":\"audit.txt\"}",
+    "{\"path\":\"rules.txt\"}"
+  ],
+  "sourceValidated": true,
+  "expectedSource": {
+    "id": "JOB-7024",
+    "rate": 64,
+    "multiplier": 64,
+    "delay": 4096,
+    "line": 13
+  },
+  "note": "Projected API replay, synthetic follow-up tool execution; source is an actual captured OpenCode request."
+}

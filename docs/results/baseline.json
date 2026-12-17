@@ -1,0 +1,89 @@
+{
+  "mode": "baseline",
+  "model": "dsif2012/Qwen4-35B-A3B-Uncensored-oQ3e-mtp",
+  "before": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 9269251,
+    "total_requests": 233,
+    "avg_generation_tps": 45.7,
+    "avg_prefill_tps": 141.6
+  },
+  "after": {
+    "version": "0.8.6rc1",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18958333677,
+    "total_cached_tokens": 9270366,
+    "total_requests": 235,
+    "avg_generation_tps": 45.7,
+    "avg_prefill_tps": 141.9
+  },
+  "elapsed": 7989,
+  "correct": true,
+  "complete": true,
+  "steps": [
+    {
+      "actions": [
+        {
+          "name": "read",
+          "path": "alpha.txt"
+        },
+        {
+          "name": "read",
+          "path": "beta.txt"
+        },
+        {
+          "name": "read",
+          "path": "verdict.txt"
+        }
+      ],
+      "elapsed": 3428,
+      "first": 78,
+      "thinkingBytes": 1,
+      "textBytes": 0,
+      "input": 1119,
+      "output": 107,
+      "cached": 0,
+      "reasoning": 0,
+      "templateTokens": 1119,
+      "deltas": {
+        "reasoning": 0,
+        "user": 46,
+        "system": 740,
+        "assistant": 0,
+        "result": 0,
+        "future": 0,
+        "args": 0,
+        "definitions": 311
+      },
+      "commonPrefix": 0
+    },
+    {
+      "actions": [],
+      "elapsed": 2605,
+      "first": 11,
+      "thinkingBytes": 65,
+      "textBytes": 54,
+      "input": 2074,
+      "output": 53,
+      "cached": 1115,
+      "reasoning": 28,
+      "templateTokens": 2074,
+      "deltas": {
+        "reasoning": 0,
+        "user": 46,
+        "system": 740,
+        "assistant": 0,
+        "result": 824,
+        "future": 0,
+        "args": 70,
+        "definitions": 311
+      },
+      "commonPrefix": 1119
+    }
+  ],
+  "rows": []
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "name": "20261216T205937Z-C-R",
+    "early_rewind_attempts": 3,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T211043Z-C-N",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 6,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T211758Z-C-F",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 6,
+    "blocked": 6,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "20261216T212445Z-C-E",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 6,
+    "blocked": 6,
+    "commits": 0,
+    "checkpoints": 6,
+    "turn_grades": [],
+    "error": null
+  },
+  {
+    "name": "seed",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      false
+    ],
+    "error": null
+  },
+  {
+    "name": "seed-candidate-24",
+    "early_rewind_attempts": 0,
+    "approved_rewinds": 1,
+    "blocked": 0,
+    "commits": 0,
+    "checkpoints": 1,
+    "turn_grades": [
+      true
+    ],
+    "error": null
+  }
+]

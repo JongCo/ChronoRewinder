@@ -1,0 +1,147 @@
+{
+  "B96": 96000,
+  "Bbest": 96000,
+  "baselineSelection": [
+    {
+      "context": 96000,
+      "seconds": 534.726,
+      "source": "docs/results/CR-01/20261216T193201Z-B96/20261216T193201Z-B96-xhigh-pipeline-baseline.json"
+    },
+    {
+      "context": 64000,
+      "seconds": 574.231,
+      "source": "docs/results/CR-01/20261216T194057Z-B64/20261216T194057Z-B64-xhigh-pipeline-baseline.json"
+    },
+    {
+      "context": 48000,
+      "seconds": 686.737,
+      "source": "docs/results/CR-01/20261216T195032Z-B48/20261216T195032Z-B48-xhigh-pipeline-baseline.json"
+    }
+  ],
+  "Roriginal": {
+    "context": 96000,
+    "delivery": "receipt",
+    "visibility": "dynamic",
+    "guardRepeat": true,
+    "requireRead": false,
+    "review": false,
+    "preflight": false,
+    "mode": "directed"
+  },
+  "Rfinal": {
+    "context": 96000,
+    "serverContext": 96000,
+    "buffer": 16000,
+    "outputLimit": 32768,
+    "reasoningEffort": "xhigh",
+    "temperature": 0,
+    "visibility": "static",
+    "delivery": "note",
+    "systemGuidance": true,
+    "guardRepeat": true,
+    "requireRead": true,
+    "review": false,
+    "preflight": false,
+    "budget": 6,
+    "perTurn": 3,
+    "mode": "autonomous"
+  },
+  "policySources": {
+    "guidance": "lab/research-guidance.js",
+    "toolDefinitions": "index.js",
+    "visibilityVariant": "lab/research-variant.js",
+    "projection": "src/timeline.js"
+  },
+  "applicationScope": {
+    "candidate": "읽기 전용의 비용이 큰 탐색에서만 자율 사용을 탐색한다.",
+    "fallback": "짧거나 원문이 필요한 작업은 일반 OpenCode 또는 Commit으로 계속한다.",
+    "knowledge": "검증 사실, 출처, 불확실성과 다음 작업을 보존한다."
+  },
+  "selection": {
+    "status": "EXPLORATORY",
+    "deliveryEvidence": {
+      "receipt": {
+        "correct": 6,
+        "seconds": 664.337,
+        "source": "docs/results/CR-03/20261216T205937Z-C-R/20261216T205937Z-C-R-xhigh-pipeline-directed.json"
+      },
+      "note": {
+        "correct": 6,
+        "seconds": 434.707,
+        "source": "docs/results/CR-03/20261216T211043Z-C-N/20261216T211043Z-C-N-xhigh-pipeline-directed.json"
+      }
+    },
+    "guidancePairs": [
+      {
+        "kind": "extract",
+        "A0": {
+          "correct": 1,
+          "seconds": 10.162,
+          "source": "docs/results/CR-05/B-extract-A0/manifest.json"
+        },
+        "A1": {
+          "correct": 1,
+          "seconds": 10.054,
+          "source": "docs/results/CR-05/B-extract-A1/manifest.json"
+        }
+      },
+      {
+        "kind": "long",
+        "A0": {
+          "correct": 1,
+          "seconds": 44.563,
+          "source": "docs/results/CR-05/B-long-A0/manifest.json"
+        },
+        "A1": {
+          "correct": 1,
+          "seconds": 31.802,
+          "source": "docs/results/CR-05/B-long-A1/manifest.json"
+        }
+      },
+      {
+        "kind": "source",
+        "A0": {
+          "correct": 1,
+          "seconds": 8.953,
+          "source": "docs/results/CR-05/B-source-A0/manifest.json"
+        },
+        "A1": {
+          "correct": 1,
+          "seconds": 9.218,
+          "source": "docs/results/CR-05/B-source-A1/manifest.json"
+        }
+      },
+      {
+        "kind": "feature",
+        "A0": {
+          "correct": 1,
+          "seconds": 18.169,
+          "source": "docs/results/CR-05/corrected-feature-A0/manifest.json"
+        },
+        "A1": {
+          "correct": 1,
+          "seconds": 16.871,
+          "source": "docs/results/CR-05/corrected-feature-A1/manifest.json"
+        }
+      }
+    ],
+    "cacheEvidence": [
+      "docs/results/CR-02/cache/32000-KEEP.json",
+      "docs/results/CR-02/cache/32000-HIDE.json"
+    ],
+    "rules": "Prefer Note only for more correct stages or >=10% faster when both 6/6. Add guidance if >=3 pairs, accuracy no worse and total time <=110%. Static requires measured prefix preservation. Other choices retain conservative controls.",
+    "warning": "Single-run exploratory policy selection. No product defaults changed."
+  },
+  "codeHashes": {
+    "index.js": "5a9337924b1ec2c3d319af123232a80c070949aad9b7a8fc8322052670d6913e",
+    "src/metrics.js": "483e0f1c4c854ec2794745d66ee8fd1a703107431b164f6407a743a85810385a",
+    "src/timeline.js": "6927b8a1485082ff4e7fb799fc5ef9a583c21e529b269f997e473cc43ed2c7c7",
+    "lab/research-guidance.js": "4e760868981b97885c778c7c50bfb7fe5b96f83b930e8ee3e5bfd6275dc24c37",
+    "lab/research-variant.js": "2a8eed81880d09d47d4aa68b23c734a20beef77a4bf03c3ee3d7313865946d11",
+    "lab/research-task.js": "6847c9d7672883837624ddc693f34f8aa3d450ed0a6a19365265614e5c74417c",
+    "lab/research-tasks.js": "daf8dd1117d0b4365859b201316b71986e50e96f81697bf4442cf858919570b7",
+    "lab/host.js": "45e9b72cc1d56fcd4b6d831a49b42d70e1e3cac40b09475e76251e6e02399a48",
+    "lab/live.js": "d8fcffe5339cbafaad8060e54ef4f27264748f03ec4dcc2f7b51f0cc4c24a42b",
+    "lab/research-batch.py": "d2acacca9ed7403bd00255f0b54b2bd97a7049b459e036f49cff20073fb2a473"
+  }
+}

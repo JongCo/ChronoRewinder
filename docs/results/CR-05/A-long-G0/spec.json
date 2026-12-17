@@ -1,0 +1,13 @@
+{
+  "name": "A-long-G0",
+  "kind": "long",
+  "seed": 32,
+  "output": "docs/results/CR-05/A-long-G0",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "force": true,
+  "pluginRoot": ".lab/variants/static",
+  "systemReview": false,
+  "requireRead": true,
+  "delivery": "note"
+}

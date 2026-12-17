@@ -1,0 +1,222 @@
+{
+  "long": false,
+  "preflight": false,
+  "effort": "xhigh",
+  "maxTokens": 32768,
+  "temperature": 0,
+  "mode": "baseline",
+  "delivery": "receipt",
+  "guardRepeat": true,
+  "model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+  "before": {
+    "version": "0.8.6rc2",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18964973952,
+    "total_cached_tokens": 13446432,
+    "total_requests": 298,
+    "avg_generation_tps": 62.7,
+    "avg_prefill_tps": 313.4
+  },
+  "after": {
+    "version": "0.8.6rc2",
+    "active_requests": 0,
+    "waiting_requests": 0,
+    "model_memory_used": 18964973952,
+    "total_cached_tokens": 13450907,
+    "total_requests": 302,
+    "avg_generation_tps": 62.8,
+    "avg_prefill_tps": 314.7
+  },
+  "elapsed": 15411,
+  "correct": true,
+  "complete": true,
+  "steps": [
+    {
+      "phase": "task",
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "denied"
+        }
+      ],
+      "elapsed": 2627,
+      "first": 106,
+      "thinkingBytes": 59,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 2.04,
+        "time_to_first_visible_token": 2.04,
+        "total_time": 2.53,
+        "prompt_eval_duration": 2.04,
+        "generation_duration": 0.49
+      },
+      "input": 1118,
+      "output": 44,
+      "cached": 0,
+      "reasoning": 12,
+      "templateTokens": 1118,
+      "deltas": {
+        "reasoning": 0,
+        "user": 46,
+        "system": 738,
+        "assistant": 0,
+        "result": 0,
+        "future": 0,
+        "noteArgument": 0,
+        "args": 0,
+        "definitions": 311
+      },
+      "commonPrefix": 0
+    },
+    {
+      "phase": "task",
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "alpha.txt"
+        },
+        {
+          "name": "read",
+          "path": "beta.txt"
+        },
+        {
+          "name": "read",
+          "path": "verdict.txt"
+        }
+      ],
+      "elapsed": 1874,
+      "first": 11,
+      "thinkingBytes": 132,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 0.35,
+        "time_to_first_visible_token": 0.35,
+        "total_time": 1.86,
+        "prompt_eval_duration": 0.35,
+        "generation_duration": 1.51
+      },
+      "input": 1194,
+      "output": 133,
+      "cached": 1114,
+      "reasoning": 29,
+      "templateTokens": 1194,
+      "deltas": {
+        "reasoning": 12,
+        "user": 46,
+        "system": 738,
+        "assistant": 0,
+        "result": 20,
+        "future": 0,
+        "noteArgument": 0,
+        "args": 19,
+        "definitions": 311
+      },
+      "commonPrefix": 1118
+    },
+    {
+      "phase": "task",
+      "finish": "tool_calls",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [
+        {
+          "name": "read",
+          "path": "alpha.txt",
+          "offset": 31
+        },
+        {
+          "name": "read",
+          "path": "beta.txt",
+          "offset": 31
+        }
+      ],
+      "elapsed": 4949,
+      "first": 13,
+      "thinkingBytes": 589,
+      "textBytes": 0,
+      "timing": {
+        "time_to_first_token": 2,
+        "time_to_first_visible_token": 2,
+        "total_time": 4.94,
+        "prompt_eval_duration": 2,
+        "generation_duration": 2.93
+      },
+      "input": 2175,
+      "output": 268,
+      "cached": 1190,
+      "reasoning": 173,
+      "templateTokens": 2175,
+      "deltas": {
+        "reasoning": 41,
+        "user": 46,
+        "system": 738,
+        "assistant": 0,
+        "result": 844,
+        "future": 0,
+        "noteArgument": 0,
+        "args": 86,
+        "definitions": 311
+      },
+      "commonPrefix": 1194
+    },
+    {
+      "phase": "task",
+      "finish": "stop",
+      "effort": "xhigh",
+      "maxTokens": 32768,
+      "clientEffort": null,
+      "duplicates": 0,
+      "compacted": false,
+      "summaryRequest": false,
+      "actions": [],
+      "elapsed": 3358,
+      "first": 10,
+      "thinkingBytes": 243,
+      "textBytes": 162,
+      "timing": {
+        "time_to_first_token": 1.76,
+        "time_to_first_visible_token": 1.76,
+        "total_time": 3.35,
+        "prompt_eval_duration": 1.76,
+        "generation_duration": 1.59
+      },
+      "input": 3305,
+      "output": 144,
+      "cached": 2171,
+      "reasoning": 79,
+      "templateTokens": 3305,
+      "deltas": {
+        "reasoning": 214,
+        "user": 46,
+        "system": 738,
+        "assistant": 0,
+        "result": 1688,
+        "future": 0,
+        "noteArgument": 0,
+        "args": 156,
+        "definitions": 311
+      },
+      "commonPrefix": 2175
+    }
+  ],
+  "rows": []
+}

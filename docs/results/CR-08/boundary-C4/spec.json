@@ -1,0 +1,15 @@
+{
+  "name": "boundary-C4",
+  "kind": "ledger",
+  "seed": 62,
+  "output": "docs/results/CR-08/boundary-C4",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": true,
+  "pluginRoot": ".lab/variants/static",
+  "largeLedger": true,
+  "boundary": "C4",
+  "context": 48000,
+  "delivery": "note",
+  "requireRead": true
+}

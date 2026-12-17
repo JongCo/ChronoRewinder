@@ -1,0 +1,36 @@
+--- a/index.js
++++ b/index.js
+@@ -2,14 +2,7 @@
+ import { command, initial, project } from './src/timeline.js'
+ import { metrics, report } from './src/metrics.js'
+ 
+-const reviewQuestions = [
+-  'Before calling, check three things.',
+-  'Evidence: What did you verify and where? If deriving a new result from existing evidence, cite that source.',
+-  'Knowledge: What reusable finding, uncertainty and next action will survive?',
+-  'Benefit: Can you proceed without the raw data, and will saved work outweigh writing the note and re-reading?',
+-  'If evidence is missing, investigate first. If knowledge or benefit is too small, use chrono_commit.',
+-  'Include the evidence and finding in the note. Omit the checklist.',
+-].join(' ')
++const reviewQuestions = "Chrono tools are optional aids for completing the user's task.\nConsider a checkpoint before costly read-only exploration only when\nselectively discarding that exploration could be useful later.\nDo not create a checkpoint merely because the tool is available.\n\nBefore requesting a rewind, consider:\n- Evidence: What have you actually verified, and where? Distinguish\n  observed facts, derived conclusions, assumptions, and uncertainty.\n  If necessary evidence is missing, investigate first.\n- Knowledge: What reusable findings, source locations, unresolved\n  questions, and next actions would survive in the future message?\n- Benefit: Can subsequent work proceed with those findings rather\n  than the raw material? Is the expected saving worth the extra\n  calls, message generation, and any necessary verification?\n\nRewind only when all three considerations support it. If an open\ncheckpoint is no longer worthwhile, commit when appropriate. If\nraw evidence is needed later, retain it. Never invent observations\nor treat a previous future message as evidence for a new task.\nUse the tools only when they help complete the actual task.\nDo not output a separate checklist or request another approval\njust to demonstrate that you considered these questions."
+ 
+ const tools = {
+   checkpoint: [
+@@ -143,17 +136,7 @@
+         })
+         const projectionMs = performance.now() - start
+         const before = diagnostics && metrics(e, e.messages)
+-        if (
+-          !projected || projected.strikes >= 2 || projected.remaining === 0 ||
+-          projected.streak >= options.perTurn
+-        ) {
+-          for (const action of Object.keys(controls)) delete e.tools['chrono_' + action]
+-        }
+         if (!projected) return
+-        if (preflight) {
+-          if (!projected.approved) delete e.tools.chrono_send
+-          else delete e.tools.chrono_rewind
+-        } else if (projected.awaitingRead) delete e.tools.chrono_rewind
+         const { messages, ...counts } = projected
+         e.messages = messages
+         if (diagnostics) {

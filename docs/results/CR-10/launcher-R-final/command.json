@@ -1,0 +1,24 @@
+{
+  "command": [
+    "python3",
+    "lab/research-trial.py",
+    "CR-10",
+    "R-final",
+    "--mode",
+    "autonomous",
+    "--delivery",
+    "note",
+    "--seconds",
+    "1800",
+    "--capture",
+    "--context",
+    "96000",
+    "--require-read"
+  ],
+  "timeoutSeconds": 1900,
+  "environment": {
+    "CHRONO_PLUGIN_ROOT": ".lab/variants/static",
+    "CHRONO_SYSTEM_REVIEW": "1"
+  },
+  "orderTime": 1797474426.8298202
+}

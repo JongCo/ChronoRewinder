@@ -1,0 +1,13 @@
+{
+  "name": "source-C0",
+  "kind": "source",
+  "seed": 79,
+  "output": "docs/results/CR-07/source-C0",
+  "requestTimeoutMs": 360000,
+  "turnTimeoutMs": 420000,
+  "plugin": false,
+  "pluginRoot": ".lab/variants/static",
+  "delivery": "receipt",
+  "requireRead": true,
+  "forceRewind": false
+}

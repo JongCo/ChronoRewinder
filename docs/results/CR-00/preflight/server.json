@@ -1,0 +1,36 @@
+{
+  "time": "2026-12-16T19:34:26.536Z",
+  "status": {
+    "version": "0.8.6rc2",
+    "default_model": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+    "loaded_models": [
+      "Swift-Qwen4-35B-A3B-oQ3e-mtp"
+    ],
+    "total_requests": 315,
+    "active_requests": 1,
+    "waiting_requests": 0,
+    "total_cached_tokens": 13658767,
+    "model_memory_used": 18964973952,
+    "model_memory_max": 27917287424,
+    "model_memory_used_formatted": "17.66GB",
+    "model_memory_max_formatted": "26.00GB"
+  },
+  "models": [
+    {
+      "id": "Swift-Qwen4-35B-A3B-oQ3e-mtp",
+      "fields": [
+        "object",
+        "created",
+        "owned_by",
+        "model_type",
+        "max_model_len"
+      ]
+    }
+  ],
+  "tokenize": {
+    "status": 200,
+    "count": 25,
+    "rendered": "<|im_start|>system\nReasoning effort is set to xhigh.<|im_end|>\n<|im_start|>user\nReply ACK<|im_end|>\n<|im_start|>assistant\n<think>"
+  },
+  "note": "No revision, quantization configuration or KV memory exposed by these endpoints."
+}

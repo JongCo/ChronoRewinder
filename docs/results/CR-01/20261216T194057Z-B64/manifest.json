@@ -1,0 +1,20 @@
+{
+  "id": "20261216T194057Z-B64",
+  "chapter": "CR-01",
+  "context": 64000,
+  "buffer": 16000,
+  "command": [
+    "node",
+    "lab/live.js",
+    "--pipeline",
+    "--xhigh",
+    "--receipt",
+    "--guard",
+    "baseline"
+  ],
+  "secondsLimit": 1800,
+  "startUnix": 1797450057.2986207,
+  "status": "COMPLETED",
+  "endUnix": 1797450632.3823726,
+  "exitCode": 0
+}
