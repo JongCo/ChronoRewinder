@@ -49,7 +49,7 @@ OpenCode **2.5.1**에서 확인했다. 런타임 의존성이 없는 ESM 플러�
 
 ## 지식 노트 미리보기 (TUI 전용)
 
-TUI 세션에 Knowledge Note Preview가 `/chrono` 명령(명령 팔레트에도 노출)으로 토글된다. 열면 입력창 위에 전체 미리보기가 표시되고 체크포인트 노트가 스트리밍되며, 다시 `/chrono`를 실행하면 접혀 화면에서 완전히 사라진다. 전역 키바인드를 지정하지 않으므로 세션 키와 충돌이 없다. `chrono_rewind`/`chrono_send`가 실제로 생성 중인 노트를 호스트가 이미 내보내는 네이티브 도구 입력 이벤트(`session.tool.input.started/delta/ended`)에서 그대로 추출해 스트리밍한다. 재현 애니메이션, 타이머, 추가 LLM 호출이 없고, 표시된 텍스트는 모델 컨텍스트에 들어가지 않는다.
+TUI 세션에 Knowledge Note Preview가 `/chrono` 명령(명령 팔레트에도 노출)으로 토글된다. 열면 입력창 위에 전체 미리보기가 표시되고 체크포인트 노트가 스트리밍되며, 다시 `/chrono`를 실행하면 접힌다. 접혀 있어도 입력창 위에는 한 줄짜리 Chrono 표시가 남아 플러그인 활성 여부와 최신 Cut 상태를 알 수 있다. 전역 키바인드를 지정하지 않으므로 세션 키와 충돌이 없다. `chrono_rewind`/`chrono_send`가 실제로 생성 중인 노트를 호스트가 이미 내보내는 네이티브 도구 입력 이벤트(`session.tool.input.started/delta/ended`)에서 그대로 추출해 스트리밍한다. 재현 애니메이션, 타이머, 추가 LLM 호출이 없고, 표시된 텍스트는 모델 컨텍스트에 들어가지 않는다.
 
 - 상태는 Drafting → Ready → Rewind Confirmed로 진행된다. Rewind Confirmed는 서버가 `settle()`이 컷을 확정한 뒤 RPC 확인 채널로 알리는 이벤트가 도착할 때만 표시되므로, Rewind가 실제로 성공한 경우에만 본다. 거절은 `refused`, 실행 실패는 ✗로 표시되며 성공으로 바뀌지 않는다.
 - 연속 Rewind는 도구 호출 id별로 격리된다. 한 세션에서 최근 호출 3개를 표시하고 호출 이력은 8개로 제한된다.

@@ -21,6 +21,41 @@ function outcomeMark(outcome, colors) {
   return null
 }
 
+// Latest rewind/send entry for one session, newest first; null when there is none.
+function latestCut(store, sessionID) {
+  for (let i = store.order.length - 1; i >= 0; i--) {
+    const id = store.order[i]
+    const entry = store.calls[id]
+    if (!entry || entry.sessionID !== sessionID) continue
+    if (entry.name === 'chrono_rewind' || entry.name === 'chrono_send') return { id, entry }
+  }
+  return null
+}
+
+// One-row idle strip: keeps Chrono visibly active above the composer while the
+// preview is closed, showing the latest cut when there is one.
+function IdleLine(props) {
+  const cut = () => latestCut(props.store, props.sessionID)
+  const mark = () => outcomeMark(cut()?.entry.outcome, props.colors)
+  const number = () => (cut() ? props.store.numbers[cut().id] : null)
+  return (
+    <box flexDirection="row" gap={1} paddingLeft={1} flexShrink={0}>
+      <text fg={props.colors.accent}>Chrono</text>
+      <Show when={cut()}>
+        <text fg={cut().entry.status === 'Rewind Confirmed' ? props.colors.accent : props.colors.muted}>
+          Cut {number() ?? '—'} {cut().entry.status}
+        </text>
+        <Show when={mark()}>
+          <text fg={mark().color}>{mark().text}</text>
+        </Show>
+      </Show>
+      <Show when={!cut()}>
+        <text fg={props.colors.muted}>/chrono toggles the preview</text>
+      </Show>
+    </box>
+  )
+}
+
 function Entry(props) {
   const entry = () => props.store.calls[props.id]
   const latest = () => props.latest
@@ -79,20 +114,20 @@ function Preview(props) {
       .slice(-LIMITS.preview)
   const purpose = () => props.store.purposes[props.sessionID] ?? ''
   return (
-    <Show when={ids().length}>
-      <box
-        flexDirection="column"
-        border={['left']}
-        borderColor={props.colors.accent}
-        paddingRight={1}
-        flexShrink={0}
-      >
-        <box flexDirection="row" gap={1} paddingLeft={1}>
-          <text fg={props.colors.accent}>Chrono Rewinder</text>
-          <Show when={purpose()}>
-            <text fg={props.colors.muted}>{purpose()}</text>
-          </Show>
-        </box>
+    <box
+      flexDirection="column"
+      border={['left']}
+      borderColor={props.colors.accent}
+      paddingRight={1}
+      flexShrink={0}
+    >
+      <box flexDirection="row" gap={1} paddingLeft={1}>
+        <text fg={props.colors.accent}>Chrono Rewinder</text>
+        <Show when={purpose()}>
+          <text fg={props.colors.muted}>{purpose()}</text>
+        </Show>
+      </box>
+      <Show when={ids().length}>
         <For each={ids()}>
           {(id, index) => (
             <Entry
@@ -103,8 +138,11 @@ function Preview(props) {
             />
           )}
         </For>
-      </box>
-    </Show>
+      </Show>
+      <Show when={!ids().length}>
+        <text fg={props.colors.muted}>No checkpoint activity in this session yet.</text>
+      </Show>
+    </box>
   )
 }
 
@@ -162,15 +200,17 @@ export default {
     } catch {
       // No keymap support: the preview stays hidden; nothing else changes.
     }
-    // Above the session composer: the full preview while toggled open, nothing
-    // when closed. It never blocks input.
+    // Above the session composer: the full preview while toggled open, the
+    // one-row idle strip otherwise. It never blocks input.
     offs.push(
       context.ui.slot({
         prepend: 'session.composer.top',
         render: (input) =>
           ui.previewOpen ? (
             <Preview store={store} sessionID={input.sessionID} colors={colors} />
-          ) : null,
+          ) : (
+            <IdleLine store={store} sessionID={input.sessionID} colors={colors} />
+          ),
       }),
     )
     return () => {
