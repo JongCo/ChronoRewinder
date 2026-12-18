@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    {
+      "package": "/home/jongco/Developments/ChronoRewinder",
+      "options": { "delivery": "note" }
+    }
+  ],
+  "compaction": { "background": false }
+}

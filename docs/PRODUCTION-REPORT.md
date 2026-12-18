@@ -53,7 +53,7 @@ CR-00~CR-10 연구 결과를 검증해 프로덕션 기본값으로 반영한 �
 플러그인 옵션에 절대 경로를 지정한다. 상위 폴더가 미리 존재해야 하며, 파일은 0o600으로 로컬에만 쓴다.
 
 ```json
-{ "plugins": [{ "package": "…/ChronoRewinder4Qwen4", "options": { "diagnostics": "/path/to/chrono.jsonl" } }] }
+{ "plugins": [{ "package": "…/ChronoRewinder", "options": { "diagnostics": "/path/to/chrono.jsonl" } }] }
 ```
 
 주 파일에 투영 행과 제어 호출 행이 함께 남고, 같은 이름의 `*.events.jsonl`에 서버 이벤트가 남는다. 기록은 모델 입력·도구 정의·세션 상태를 바꾸지 않으며, 인증 헤더를 기록하지 않고 외부로 전송하지 않는다. 이벤트 스트림(`ctx.event.subscribe`)을 쓸 수 없으면 경고 후 비활성이다.
@@ -103,7 +103,7 @@ JSONL 행은 세션 ID·메시지 ID·도구 ID로 조인한다.
 플러그인 옵션에 budget/perTurn을 넣지 않으면 무제한이다. 호환을 위해 양수 정수, `null`, `'unlimited'`를 모두 받는다.
 
 ```json
-{ "plugins": [{ "package": "…/ChronoRewinder4Qwen4", "options": { "delivery": "note" } }] }
+{ "plugins": [{ "package": "…/ChronoRewinder", "options": { "delivery": "note" } }] }
 ```
 
 진단은 `"diagnostics": "/절대/경로/chrono.jsonl"`로 opt-in한다.
