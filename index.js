@@ -2,6 +2,7 @@ import { isAbsolute } from 'node:path'
 import { categoryOf, command, initial, project } from './src/timeline.js'
 import { metrics, report } from './src/metrics.js'
 import { watch } from './src/diagnostics.js'
+import { confirmed } from './src/rpc.js'
 
 // Product guidance: the judgment text of the real-usage policy (section 4)
 // and the future-message text (section 3), verbatim, plus one compact
@@ -121,6 +122,40 @@ export default {
         ],
       }
       : tools
+    // UI-only confirmation channel: announce each settled cut once per
+    // projection, keyed by the rewind/send tool call that produced it. The TUI
+    // matches announcements to its pending tool calls by id, so consecutive
+    // rewinds never cross-contaminate. Registration and emission are guarded:
+    // any failure leaves the projection and rewind behavior untouched.
+    let emitConfirmed = null
+    if (ctx.rpc && typeof ctx.rpc.register === 'function') {
+      try {
+        const registration = await ctx.rpc.register(confirmed, {})
+        emitConfirmed = registration?.events?.emit ?? null
+      } catch {
+        // No RPC domain or a failed registration: the preview stays silent.
+      }
+    }
+    const announced = new Map()
+    async function announce(sessionID, projected) {
+      if (!emitConfirmed) return
+      const prior = announced.get(sessionID) ?? 0
+      const fresh = (projected?.confirmedCuts ?? []).filter((c) => c.number > prior)
+      if (!fresh.length) return
+      announced.set(sessionID, Math.max(...fresh.map((c) => c.number)))
+      for (const cut of fresh) {
+        try {
+          await emitConfirmed(['confirmed', {
+            sessionID,
+            toolCallID: cut.id,
+            number: cut.number,
+          }])
+        } catch {
+          // A failed announcement must never surface as a rewind failure.
+        }
+      }
+    }
+
     await ctx.tool.transform((editor) => {
       for (const [action, [field, description]] of Object.entries(controls)) {
         editor.add({
@@ -193,6 +228,9 @@ export default {
             remaining: options.budget == null ? null : Math.max(0, options.budget - s.cuts.length),
             lastRepeat: s.lastRepeat ?? null,
             lastEvidence: s.cuts.at(-1)?.evidence ?? null,
+            // Read-only capture for the confirmation announcement; each cut's
+            // end names the tool call the TUI should mark confirmed.
+            confirmedCuts: s.cuts.map((c) => ({ id: c.end.id, number: c.number })),
             cuts: diagnostics
               ? s.cuts.map((c) => ({
                 number: c.number,
@@ -265,6 +303,9 @@ export default {
             after: metrics(e, messages),
           })
         } else e.messages = messages
+        // Announce settled cuts after the projection is applied; announce()
+        // swallows every failure so the projection above is never affected.
+        await announce(e.sessionID, projected)
       })
     }
   },
