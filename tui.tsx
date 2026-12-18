@@ -1,14 +1,13 @@
-// TUI-only entry: a compact one-line status above the session composer plus
-// the full Knowledge Note Preview in a bottom strip under the composer
-// (/chrono toggles). It subscribes to the native tool input events
-// (session.tool.input.*) and the RPC confirmation channel, and renders what
-// the model is actually streaming — no replay, no timers, no extra LLM calls.
-// All state transitions live in src/preview.js (pure, tested); this file is
-// JSX and subscriptions only. Every subscription is keyed by the tool-call id,
-// so consecutive rewinds never cross-contaminate. Failures stay inside this
-// file: the preview is display-only and cannot affect rewind behavior. Types
-// are erased by the Solid transform, so no runtime imports beyond solid-js are
-// needed here.
+// TUI-only entry: the Knowledge Note Preview above the session composer —
+// the full preview when /chrono toggles it open, hidden when closed. It
+// subscribes to the native tool input events (session.tool.input.*) and the
+// RPC confirmation channel, and renders what the model is actually streaming
+// — no replay, no timers, no extra LLM calls. All state transitions live in
+// src/preview.js (pure, tested); this file is JSX and subscriptions only.
+// Every subscription is keyed by the tool-call id, so consecutive rewinds
+// never cross-contaminate. Failures stay inside this file: the preview is
+// display-only and cannot affect rewind behavior. Types are erased by the
+// Solid transform, so no runtime imports beyond solid-js are needed here.
 import { createEffect, For, Show } from 'solid-js'
 import { createStore } from 'solid-js/store'
 import type { Context } from '@opencode/plugin/tui'
@@ -19,22 +18,6 @@ function outcomeMark(outcome, colors) {
   if (outcome === 'done') return { text: '✓', color: colors.accent }
   if (outcome === 'refused') return { text: 'refused', color: colors.muted }
   if (outcome === 'failed') return { text: '✗', color: colors.bad }
-  return null
-}
-
-function clip(text, width) {
-  const value = String(text ?? '')
-  return value.length > width ? value.slice(0, width - 1) + '…' : value
-}
-
-// Latest rewind/send entry for one session, newest first; null when there is none.
-function latestCut(store, sessionID) {
-  for (let i = store.order.length - 1; i >= 0; i--) {
-    const id = store.order[i]
-    const entry = store.calls[id]
-    if (!entry || entry.sessionID !== sessionID) continue
-    if (entry.name === 'chrono_rewind' || entry.name === 'chrono_send') return { id, entry }
-  }
   return null
 }
 
@@ -96,25 +79,20 @@ function Preview(props) {
       .slice(-LIMITS.preview)
   const purpose = () => props.store.purposes[props.sessionID] ?? ''
   return (
-    // The shell always renders so the strip never looks empty; entries stream
-    // in when the model drafts a checkpoint.
-    <box
-      flexDirection="column"
-      border={['top']}
-      borderColor={props.colors.accent}
-      paddingLeft={1}
-      flexShrink={0}
-    >
-      <box flexDirection="row" gap={1}>
-        <text fg={props.colors.accent}>Chrono Rewinder</text>
-        <Show when={purpose()}>
-          <text fg={props.colors.muted}>{purpose()}</text>
-        </Show>
-        <Show when={props.hint}>
-          <text fg={props.colors.muted}>{props.hint}</text>
-        </Show>
-      </box>
-      <Show when={ids().length}>
+    <Show when={ids().length}>
+      <box
+        flexDirection="column"
+        border={['left']}
+        borderColor={props.colors.accent}
+        paddingRight={1}
+        flexShrink={0}
+      >
+        <box flexDirection="row" gap={1} paddingLeft={1}>
+          <text fg={props.colors.accent}>Chrono Rewinder</text>
+          <Show when={purpose()}>
+            <text fg={props.colors.muted}>{purpose()}</text>
+          </Show>
+        </box>
         <For each={ids()}>
           {(id, index) => (
             <Entry
@@ -122,43 +100,9 @@ function Preview(props) {
               latest={index() === ids().length - 1}
               store={props.store}
               colors={props.colors}
-              width={props.width}
             />
           )}
         </For>
-      </Show>
-      <Show when={!ids().length}>
-        <text fg={props.colors.muted}>No checkpoint activity in this session yet.</text>
-        <text fg={props.colors.muted}>
-          Ask the model to call chrono_checkpoint — the note streams here while it drafts.
-        </text>
-      </Show>
-    </box>
-  )
-}
-
-// One-line composer status: checkpoint purpose plus the newest cut state. The
-// full preview lives in the bottom strip; this line never blocks the composer.
-function StatusLine(props) {
-  const purpose = () => props.store.purposes[props.sessionID] ?? ''
-  const cut = () => latestCut(props.store, props.sessionID)
-  const mark = () => outcomeMark(cut()?.entry.outcome, props.colors)
-  const number = () => (cut() ? props.store.numbers[cut().id] : null)
-  return (
-    <Show when={purpose() || cut()}>
-      <box flexDirection="row" gap={1} paddingLeft={1} flexShrink={0}>
-        <text fg={props.colors.accent}>Chrono</text>
-        <Show when={purpose()}>
-          <text fg={props.colors.muted}>Checkpoint: {clip(purpose(), 100)}</text>
-        </Show>
-        <Show when={cut()}>
-          <text fg={cut().entry.status === 'Rewind Confirmed' ? props.colors.accent : props.colors.muted}>
-            Cut {number() ?? '—'} {cut().entry.status}
-          </text>
-        </Show>
-        <Show when={mark()}>
-          <text fg={mark().color}>{mark().text}</text>
-        </Show>
       </box>
     </Show>
   )
@@ -175,8 +119,9 @@ export default {
       text: theme.text?.base ?? 'white',
     }
     const [store, setStore] = createStore(initial())
-    // Client-local open/closed flag for the bottom strip. Pure display state
-    // owned by this file, so the tested state machine stays untouched.
+    // Client-local open/closed flag for the preview above the composer. Pure
+    // display state owned by this file, so the tested state machine stays
+    // untouched.
     const [ui, setUi] = createStore({ previewOpen: false })
     const offs = []
     // One subscription per native event type; apply() is pure and ignores
@@ -195,8 +140,9 @@ export default {
     } catch {
       // Subscription failures stay silent.
     }
-    // Toggle: /chrono (command palette included) opens/closes the bottom strip.
-    // No global keybind is claimed, so session keys never clash.
+    // Toggle: /chrono (command palette included) shows/hides the full preview
+    // above the composer. No global keybind is claimed, so session keys never
+    // clash.
     try {
       context.keymap.layer(() => ({
         mode: 'global',
@@ -204,7 +150,7 @@ export default {
           {
             id: 'chrono.preview',
             title: 'Chrono preview',
-            description: 'Toggle the Knowledge Note preview strip under the composer',
+            description: 'Toggle the Knowledge Note preview above the composer',
             group: 'Chrono',
             bind: false,
             palette: true,
@@ -214,32 +160,17 @@ export default {
         ],
       }))
     } catch {
-      // No keymap support: the strip stays closed; the status line still shows.
+      // No keymap support: the preview stays hidden; nothing else changes.
     }
-    // Bottom strip: appended to the prompt footer, under the composer, only
-    // while toggled open and a session is selected.
-    offs.push(
-      context.ui.slot({
-        append: 'prompt.footer',
-        render: (input) => (
-          <Show when={ui.previewOpen && input.sessionID}>
-            <Preview
-              store={store}
-              sessionID={input.sessionID}
-              colors={colors}
-              hint="/chrono to close"
-            />
-          </Show>
-        ),
-      }),
-    )
-    // One-line status above the composer; it never blocks input.
+    // Above the session composer: the full preview while toggled open, nothing
+    // when closed. It never blocks input.
     offs.push(
       context.ui.slot({
         prepend: 'session.composer.top',
-        render: (input) => (
-          <StatusLine store={store} sessionID={input.sessionID} colors={colors} />
-        ),
+        render: (input) =>
+          ui.previewOpen ? (
+            <Preview store={store} sessionID={input.sessionID} colors={colors} />
+          ) : null,
       }),
     )
     return () => {
