@@ -1,14 +1,14 @@
-// TUI-only entry: a compact one-line status above the session composer plus the
-// full Knowledge Note Preview in a host-managed session panel (/chrono toggles).
-// It subscribes to the native tool input events (session.tool.input.*) and the
-// RPC confirmation channel, and renders what the model is actually streaming —
-// no replay, no timers, no extra LLM calls. All state transitions live in
-// src/preview.js (pure, tested); this file is JSX and subscriptions only.
-// Every subscription is keyed by the tool-call id, so consecutive rewinds never
-// cross-contaminate. Failures stay inside this file: the preview is display-only
-// and cannot affect rewind behavior. On hosts without the panel API the legacy
-// full preview stays above the composer. Types are erased by the Solid
-// transform, so no runtime imports beyond solid-js are needed here.
+// TUI-only entry: a compact one-line status above the session composer plus
+// the full Knowledge Note Preview in a bottom strip under the composer
+// (/chrono toggles). It subscribes to the native tool input events
+// (session.tool.input.*) and the RPC confirmation channel, and renders what
+// the model is actually streaming — no replay, no timers, no extra LLM calls.
+// All state transitions live in src/preview.js (pure, tested); this file is
+// JSX and subscriptions only. Every subscription is keyed by the tool-call id,
+// so consecutive rewinds never cross-contaminate. Failures stay inside this
+// file: the preview is display-only and cannot affect rewind behavior. Types
+// are erased by the Solid transform, so no runtime imports beyond solid-js are
+// needed here.
 import { createEffect, For, Show } from 'solid-js'
 import { createStore } from 'solid-js/store'
 import type { Context } from '@opencode/plugin/tui'
@@ -96,16 +96,16 @@ function Preview(props) {
       .slice(-LIMITS.preview)
   const purpose = () => props.store.purposes[props.sessionID] ?? ''
   return (
-    // The shell always renders so the panel never looks empty/black; entries
-    // stream in when the model drafts a checkpoint.
+    // The shell always renders so the strip never looks empty; entries stream
+    // in when the model drafts a checkpoint.
     <box
       flexDirection="column"
-      border={['left']}
+      border={['top']}
       borderColor={props.colors.accent}
-      paddingRight={1}
+      paddingLeft={1}
       flexShrink={0}
     >
-      <box flexDirection="row" gap={1} paddingLeft={1}>
+      <box flexDirection="row" gap={1}>
         <text fg={props.colors.accent}>Chrono Rewinder</text>
         <Show when={purpose()}>
           <text fg={props.colors.muted}>{purpose()}</text>
@@ -137,47 +137,8 @@ function Preview(props) {
   )
 }
 
-// Panel-scoped keys, registered from inside the panel contribution so they
-// dispatch only while the preview panel owns input: Escape closes it and f
-// toggles fullscreen. They cannot clash with session keys elsewhere.
-function PanelBody(props) {
-  try {
-    props.context.keymap.layer(() => ({
-      mode: 'global',
-      commands: [
-        {
-          id: 'chrono.preview.close',
-          title: 'Close Chrono preview',
-          group: 'Chrono',
-          bind: 'escape',
-          run: () => props.panel.close(),
-        },
-        {
-          id: 'chrono.preview.fullscreen',
-          title: 'Toggle Chrono preview fullscreen',
-          group: 'Chrono',
-          bind: 'f',
-          run: () => props.panel.toggleFullscreen(),
-        },
-      ],
-    }))
-  } catch {
-    // No panel-scoped keymap support: close the panel with /chrono from the
-    // composer after regaining focus, or restart the TUI.
-  }
-  return (
-    <Preview
-      store={props.store}
-      sessionID={props.panel.sessionID}
-      colors={props.colors}
-      hint="Esc close · f fullscreen"
-      width={Math.min(LIMITS.wrapWidth, Math.max(20, (props.panel.width ?? LIMITS.wrapWidth) - 4))}
-    />
-  )
-}
-
 // One-line composer status: checkpoint purpose plus the newest cut state. The
-// full preview lives in the session panel; this line never blocks the composer.
+// full preview lives in the bottom strip; this line never blocks the composer.
 function StatusLine(props) {
   const purpose = () => props.store.purposes[props.sessionID] ?? ''
   const cut = () => latestCut(props.store, props.sessionID)
@@ -214,6 +175,9 @@ export default {
       text: theme.text?.base ?? 'white',
     }
     const [store, setStore] = createStore(initial())
+    // Client-local open/closed flag for the bottom strip. Pure display state
+    // owned by this file, so the tested state machine stays untouched.
+    const [ui, setUi] = createStore({ previewOpen: false })
     const offs = []
     // One subscription per native event type; apply() is pure and ignores
     // anything the preview does not track.
@@ -231,66 +195,51 @@ export default {
     } catch {
       // Subscription failures stay silent.
     }
-    // Panel support: hosts without ui.panel keep the legacy full preview above
-    // the composer. Everything below is display-only; failures stay silent.
-    const panels =
-      context.ui && typeof context.ui.panel?.open === 'function' ? context.ui.panel : null
-    if (panels) {
-      try {
-        context.keymap.layer(() => ({
-          mode: 'global',
-          commands: [
-            {
-              id: 'chrono.preview',
-              title: 'Chrono preview panel',
-              description: 'Toggle the Knowledge Note preview panel for this session',
-              group: 'Chrono',
-              bind: false,
-              palette: true,
-              slash: { name: 'chrono' },
-              run: () => {
-                const current = panels.current()
-                if (current && current.name === 'chrono.preview') {
-                  panels.close()
-                  return
-                }
-                if (!panels.open('chrono.preview')) {
-                  context.ui.toast.show({
-                    message: 'Chrono preview needs an open session',
-                    variant: 'info',
-                  })
-                }
-              },
-            },
-          ],
-        }))
-      } catch {
-        // No keymap support: the panel stays closed; the status line still shows.
-      }
+    // Toggle: /chrono (command palette included) opens/closes the bottom strip.
+    // No global keybind is claimed, so session keys never clash.
+    try {
+      context.keymap.layer(() => ({
+        mode: 'global',
+        commands: [
+          {
+            id: 'chrono.preview',
+            title: 'Chrono preview',
+            description: 'Toggle the Knowledge Note preview strip under the composer',
+            group: 'Chrono',
+            bind: false,
+            palette: true,
+            slash: { name: 'chrono' },
+            run: () => setUi('previewOpen', !ui.previewOpen),
+          },
+        ],
+      }))
+    } catch {
+      // No keymap support: the strip stays closed; the status line still shows.
     }
-    if (panels) {
-      offs.push(
-        context.ui.slot({
-          append: 'session.panel',
-          render: (panel) => (
-            <Show when={panel.name === 'chrono.preview'}>
-              <PanelBody panel={panel} store={store} colors={colors} context={context} />
-            </Show>
-          ),
-        }),
-      )
-    }
-    // Placement: one-line status above the composer when panels exist; the
-    // legacy full preview stays there otherwise.
+    // Bottom strip: appended to the prompt footer, under the composer, only
+    // while toggled open and a session is selected.
+    offs.push(
+      context.ui.slot({
+        append: 'prompt.footer',
+        render: (input) => (
+          <Show when={ui.previewOpen && input.sessionID}>
+            <Preview
+              store={store}
+              sessionID={input.sessionID}
+              colors={colors}
+              hint="/chrono to close"
+            />
+          </Show>
+        ),
+      }),
+    )
+    // One-line status above the composer; it never blocks input.
     offs.push(
       context.ui.slot({
         prepend: 'session.composer.top',
-        render: (input) =>
-          panels ? (
-            <StatusLine store={store} sessionID={input.sessionID} colors={colors} />
-          ) : (
-            <Preview store={store} sessionID={input.sessionID} colors={colors} />
-          ),
+        render: (input) => (
+          <StatusLine store={store} sessionID={input.sessionID} colors={colors} />
+        ),
       }),
     )
     return () => {
